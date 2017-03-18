@@ -60,13 +60,15 @@ Cada atividade terá como medida de progresso três estados: **Não iniciado**, 
 #### 3.7.2 Medição de desempenho
 Segundo o PMBOK, as medições de desempenho são usadas para avaliar a magnitude de variação à linha de base do cronograma original (PMI, 2013, p. 149). Para tal iremos utilizar o cálculo do Índice de desempenho de Custo(IDC), da Variação de Prazo(VPR) e o Índice de Desempenho de Prazo(IDP) que são calculados por:
 
-IDC = VA / CR
-VPR = VA - VP
-IDP = VA / VP
+<a href="https://www.codecogs.com/eqnedit.php?latex=\fn_jvn&space;IDC&space;=&space;\frac{VA}{CR}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\fn_jvn&space;IDC&space;=&space;\frac{VA}{CR}" title="IDC = \frac{VA}{CR}" /></a>
 
-VA trata-se de valor agregado
-VP trata-se de valor planejado
-CR trata-se de custo real
+<a href="https://www.codecogs.com/eqnedit.php?latex=\fn_jvn&space;VPR&space;=&space;VA&space;-&space;VP" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\fn_jvn&space;VPR&space;=&space;VA&space;-&space;VP" title="VPR = VA - VP" /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\fn_jvn&space;IDP&space;=&space;\frac{VA}{VP}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\fn_jvn&space;IDP&space;=&space;\frac{VA}{VP}" title="IDP = \frac{VA}{VP}" /></a>
+
+* VA trata-se de valor agregado
+* VP trata-se de valor planejado
+* CR trata-se de custo real
 
 O IDC irá mostrar se em questão de custo, o projeto cumpriu com o orçamento. O cálculo do VPR mostra o estado do projeto em questão de prazos e o IDP mostra um índice que se pode extrair porcentagem de progresso, da relação prazo/taxa planejada.
 
