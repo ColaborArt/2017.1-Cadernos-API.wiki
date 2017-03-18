@@ -11,7 +11,7 @@ O principal benefício deste processo é o fornecimento de orientação e instru
 
 ### 2. Gerenciamento do tempo de projeto
 
-O PMBOK fornece uma visão geral dos processos de gerenciamento de tempo, suas ferramentas e técnicas associadas, que são documentados neste plano de gerenciamento de cronograma. Esses processos são:
+O PMBOK fornece uma visão geral dos processos de gerenciamento de tempo, suas ferramentas e técnicas associadas. Esses processos são:
 
 1. Planejar o gerenciamento do cronograma
 2. Definir as atividades
@@ -21,7 +21,7 @@ O PMBOK fornece uma visão geral dos processos de gerenciamento de tempo, suas f
 6. Desenvolver o cronograma
 7. Controlar o cronograma
 
-Abaixo serão discutidas e explicadas as escolhas feitas que remetem a cada um desses processos, de forma que ao final seja possível ter um guia sobre como será gerenciado o cronograma no projeto.
+Abaixo serão discutidas e explicitadas escolhas feitas que afetam cada um desses processos, de forma que ao final seja possível ter um guia sobre como será gerenciado o cronograma no projeto.
 
 ### 3. Planejamento do gerenciamento do projeto
 
