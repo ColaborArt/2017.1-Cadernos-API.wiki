@@ -1,5 +1,7 @@
 ## Histórico de versões
-
+| Versão| Data| Descrição| Ator|
+|-------|---------|-----------|------------|
+|0.1| 18/03/2017| Criação do documento| Phelipe Wener|
 
 ### 1. Introdução
 
@@ -7,9 +9,53 @@ Segundo o PMBOK, o plano de gerenciamento do cronograma identifica um método e 
 
 O principal benefício deste processo é o fornecimento de orientação e instruções sobre como o cronograma do projeto será gerenciado ao longo de todo o projeto (PMI, 2013, 145). Todos os gerentes de projeto, bem como os envolvidos na gerência, devem estar a par desse documento, não somente para atualizar o cronograma, mas também para entender sua gerência, abordagem e organização. 
 
+### 2. Gerenciamento do tempo de projeto
+
+O PMBOK fornece uma visão geral dos processos de gerenciamento de tempo, suas ferramentas e técnicas associadas, que são documentados neste plano de gerenciamento de cronograma. Esses processos são:
+
+1. Planejar o gerenciamento do cronograma
+2. Definir as atividades
+3. Sequenciar as atividades
+4. Estimar os recursos das atividades
+5. Estimar as durações das atividades
+6. Desenvolver o cronograma
+7. Controlar o cronograma
+
+Abaixo serão discutidas e explicadas as escolhas feitas que remetem a cada um desses processos, de forma que ao final seja possível ter um guia sobre como será gerenciado o cronograma no projeto.
+
+### 3. Planejamento do gerenciamento do projeto
+
+O cronograma será fomentado por atividades derivadas da EAP, ainda que outros artefatos de escopo do projeto e gerenciamento de projeto, como relativos a riscos e custos, também fazem parte do que o PMBOK cita por linha de base do escopo. Portanto para criação de cada atividade deve-se levar em conta a relação dessa com a linha de base do escopo.
+
+#### 3.1. Metodologia de cronograma
+#### 3.2. Ferramentas e técnicas de cronograma
+Para controle de produção ao longo de intervalos de tempo, será utilizado a ferramenta [Gantter for Google Drive](https://www.smartapp.com/gantterforgoogledrive/) o qual será mantido o cronograma e também o diagrama de gantter para uma analise gráfica das relações de custo e tempo de cada atividade no projeto.
+
+Apesar de a versão mais atualizada se encontrar na plataforma [Gantter for Google Drive](https://www.smartapp.com/gantterforgoogledrive/), a versão oficial deverá estar sempre na plataforma wiki do github.
+
+#### 3.3. Unidade de medida
+Basicamente temos uma medida temporal para estimar a duração de uma tarefa, que será mensurada apenas em dias, tal que as horas trabalhadas serão mantidas fora dele.
+
+#### 3.5. Manutenção do cronograma
+A manutenção do cronograma se dá por vários motivos, dentre eles a atualização do progresso do projeto, mudança de atividades ou recursos. Para tal os gerentes de projeto envolvidos devem continuamente verificar os desvios entre o planejado e o real afim de tomar ações corretivas, sempre informando as partes interessadas. Portanto, deve-se seguir as seguintes recomendações de acordo com os seguintes cenários:
+
+1. Mudança de atividade
+   a. Informar todos envolvidos
+   b. Avaliar riscos e discutir impactos na linha de base dos custos
+   c. Avaliar impacto na linha de base do cronograma
+2. Mudança de recursos
+   a. Notificar envolvidos na atividade correspondente
+3. Atraso de prazos (está contida em 1 também)
+   a. Repactuar novos prazos com todos interessados
+   b. Revisitar riscos para possíveis atualizações
+   c. Avaliar atualização no plano de gerenciamento de cronograma
+
+A mudança de cronograma deve corresponder em sua maioria a esses pontos, ainda que caso algum cenário fuja disso, a solução deve ser abordada em reuniões tal que a equipe de gerentes decida juntamente qual ação tomar.
+
+#### 3.7. Regras de medição
 
 
 
-### Referências
+### 4. Referências
 
 PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a.ed. EUA: Project Management Institute, 2013.
