@@ -54,7 +54,21 @@ A mudança de cronograma deve corresponder em sua maioria a esses pontos, ainda 
 
 #### 3.7. Regras de medição
 
+#### 3.7.1 Medição de progresso de atividade
+Cada atividade terá como medida de progresso três estados: **Não iniciado**, **Em progresso** e **Concluído**. Para cada um desses estados atribuiremos um percentual correspondente: 0%, 50% e 100%, que será utilizado no cronograma para gerenciar o andamento das atividades. A granularidade escolhida é uma decisão que busca objetividade, não aceitando valores indiscretos e que precisam de parâmetros mais complexos, aumentando a complexidade da avaliação de progresso dentro de um projeto em que os recursos não são suficientes para tal.
 
+#### 3.7.2 Medição de desempenho
+Segundo o PMBOK, as medições de desempenho são usadas para avaliar a magnitude de variação à linha de base do cronograma original (PMI, 2013, p. 149). Para tal iremos utilizar o cálculo do Índice de desempenho de Custo(IDC), da Variação de Prazo(VPR) e o Índice de Desempenho de Prazo(IDP) que são calculados por:
+
+IDC = VA / CR
+VPR = VA - VP
+IDP = VA / VP
+
+VA trata-se de valor agregado
+VP trata-se de valor planejado
+CR trata-se de custo real
+
+O IDC irá mostrar se em questão de custo, o projeto cumpriu com o orçamento. O cálculo do VPR mostra o estado do projeto em questão de prazos e o IDP mostra um índice que se pode extrair porcentagem de progresso, da relação prazo/taxa planejada.
 
 ### 4. Referências
 
