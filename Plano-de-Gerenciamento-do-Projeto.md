@@ -2,9 +2,10 @@
 
 ## Histórico de Revisão
 
-| Data       | Versão | Modificação          | Autor          |
-| :---------:|:------:|:---------------------|:---------------|
-| 15/03/2017 | 0.0.1  | Criação do documento | Fábio Teixeira |
+| Data       | Versão | Modificação             | Autor          |
+| :---------:|:------:|:------------------------|:---------------|
+| 15/03/2017 | 0.0.1  | Criação do documento    | Fábio Teixeira |
+| 19/03/2017 | 0.1.0  | Adição de Ciclo de Vida | Fábio Teixeira |
 
 
 ***
@@ -20,4 +21,50 @@ que visa auxiliar no desenvolvimento e colaboração de projetos artisticos mult
 
 
 ## 2. Ciclo de Vida do Projeto
+
+Este projeto será desenvolvido com a utilização de duas metodologias de desenvolvimento de software distintas,
+sendo elas, o RUP(Rational Unified Process) e o XP(Extreme Programming), além do auxilio das praticas
+estabelecidas pelo PMBOK(Project Management Body of Knowledge) no gerencimento do mesmo. Onde, em um primeiro
+momento, estaremos guiando o projeto pela perpectiva do RUP até a primeira release, para então seguirmos na segunda metade do projeto pela metodologia XP.
+
+Porém, devido a necessidade da utilização de duas metodologias distintas e a escassez de tempo para um
+melhor aprofundamento, não esteremos utilizando de todo o ferramental disponibilizado pelo RUP bem como uma de suas fases, a fase de transição.
+
+### 2.1 Rational Unified Process
+
+"O Rational Unified Process® (também chamado de processo RUP®) é um processo de engenharia de software.  Ele oferece uma abordagem baseada em disciplinas para atribuir tarefas e responsabilidades dentro de uma organização de desenvolvimento.  Sua meta é garantir a produção de software de alta qualidade que atenda às necessidades dos usuários dentro de um cronograma e de um orçamento previsíveis." (Rational Unified Process)
+
+O RUP é defino em quatro fases, sendo elas:
+* Iniciação: A meta dominante da fase de iniciação é atingir o consenso entre todos os envolvidos sobre os objetivos do ciclo de vida do projeto.
+* Elaboração: A meta da fase de elaboração é criar a baseline para a arquitetura do sistema a fim de fornecer uma base estável para o esforço da fase de construção.
+* Construção: A meta da fase de construção é esclarecer os requisitos restantes e concluir o desenvolvimento do sistema com base na arquitetura da baseline.
+* Transição: O foco da Fase de Transição é assegurar que o software esteja disponível para seus usuários finais.
+
+### 2.1 Extreme Programming
+
+"XP é um apelido carinhoso de uma nova metodologia de desenvolvimento designada Extreme Programming, com foco em agilidade de equipes e qualidade de projetos, apoiada em valores como simplicidade, comunicação, feedback e coragem que nos submetem ao reconhecimento de que XP é uma metodologia baseada em comportamentos e atitudes. Dessa forma, ela propicia que o projeto seja executado dentro do prazo e do orçamento, fazendo então com que o cliente fique satisfeito e a equipe de desenvolvimento não fique maluca por causa do projeto." (Extreme Programming – Conceitos e Práticas)
+
+O Extreme Programming se utiliza do Manifesto Ágil para se basear das suas atividades.
+O Manifesto Ágil:
+
+* **Indivíduos e interações entre eles** mais que processos e ferramentas;
+* **Software em funcionamento** mais que documentação abrangente;
+* **Colaboração com o cliente** mais que negociação de contratos;
+* **Responder a mudanças** mais que seguir um plano.
+
+Dentre as boas práticas do XP, estão:
+
+* Manter contato constante com o cliente para colaborar em dúvidas, alterações, e prioridades em um escopo.
+* Facilitar a comunicação da equipe a fim de mitigar erros gerados pela falta desta.
+* Reuniões usando quadros brancos, com o objetivo de captar e definir as "user stories".
+* Distribuir pequenas versões/releases do sistema, visando com que seja colocado em prática e validado aquilo que está sendo implementado.
+* O cliente defini testes de aceitação na fase inicial do projeto.
+* Testar continuamente.
+
+
+
+
+## Referências
+- Rational Unified Process. Disponível em:<http://www.funpar.ufpr.br:8080/rup/process/ovu_proc.htm>
+- Extreme Programming – Conceitos e Práticas. Disponível em:<http://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498>
 
