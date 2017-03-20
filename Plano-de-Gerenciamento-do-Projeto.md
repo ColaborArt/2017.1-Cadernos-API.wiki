@@ -14,10 +14,10 @@
 ## Sumário
 1. [Ciclo de Vida do Projeto](#1-ciclo-de-vida-do-projeto)
 2. [Ciclo de Vida do Projeto](#2-ciclo-de-vida-do-projeto)
-3. [Rational Unified Process](#21-rational-unified-process)
-4. [Extreme Programming](#22-extreme-programming)
-5. [Planos de Gerenciamento](#3-planos-de-gerenciamento)
-6. [Referências](#4-referências)
+    1. [Rational Unified Process](#21-rational-unified-process)
+    2. [Extreme Programming](#22-extreme-programming)
+3. [Planos de Gerenciamento](#3-planos-de-gerenciamento)
+4. [Referências](#4-referências)
 
 
 
