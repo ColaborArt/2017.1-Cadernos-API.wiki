@@ -12,28 +12,24 @@
 ***
 
 ## Sumário
-* 1. [Ciclo de Vida do Projeto](#1-ciclo-de-vida-do-projeto)
-* 2. [Ciclo de Vida do Projeto](#2-ciclo-de-vida-do-projeto)
-* 2.1. [Rational Unified Process](#21-rational-unified-process)
-* 2.2. [Extreme Programming](#22-extreme-programming)
-* 3. [Planos de Gerenciamento](#3-planos-de-gerenciamento)
-* 4. [Referências](#4-referências)
+1. [Ciclo de Vida do Projeto](#1-ciclo-de-vida-do-projeto)
+2. [Ciclo de Vida do Projeto](#2-ciclo-de-vida-do-projeto)
+3. [Rational Unified Process](#21-rational-unified-process)
+4. [Extreme Programming](#22-extreme-programming)
+5. [Planos de Gerenciamento](#3-planos-de-gerenciamento)
+6. [Referências](#4-referências)
 
 
 
 
 ## 1. Introdução
 
-Este documento tem como objetivo, apresentar o plano de gerenciamento do projeto **Caderno**, projeto este
-que visa auxiliar no desenvolvimento e colaboração de projetos artisticos multidisciplinares, por meio de um ambiente colaborativoe dinamico para o gerenciamento de destes projetos.
+Este documento tem como objetivo, apresentar o plano de gerenciamento do projeto **Caderno**, projeto este que visa auxiliar no desenvolvimento e colaboração de projetos artísticos multidisciplinares, por meio de um ambiente colaborativo e dinâmico para o gerenciamento de destes projetos.
 
 
 ## 2. Ciclo de Vida do Projeto
 
-Este projeto será desenvolvido com a utilização de duas metodologias de desenvolvimento de software distintas,
-sendo elas, o RUP(Rational Unified Process) e o XP(Extreme Programming), além do auxilio das praticas
-estabelecidas pelo PMBOK(Project Management Body of Knowledge) no gerencimento do mesmo. Onde, em um primeiro
-momento, estaremos guiando o projeto pela perpectiva do RUP até a primeira release, para então seguirmos na segunda metade do projeto pela metodologia XP.
+Este projeto será desenvolvido com a utilização de duas metodologias de desenvolvimento de software distintas, sendo elas, o RUP(Rational Unified Process) e o XP(Extreme Programming), além do auxilio das praticas estabelecidas pelo PMBOK(Project Management Body of Knowledge) no gerenciamento do mesmo. Onde, em um primeiro momento, estaremos guiando o projeto pela perspectiva do RUP até a primeira release, para então seguirmos na segunda metade do projeto pela metodologia XP.
 
 Porém, devido a necessidade da utilização de duas metodologias distintas e a escassez de tempo para um
 melhor aprofundamento, não esteremos utilizando de todo o ferramental disponibilizado pelo RUP bem como uma de suas fases, a fase de transição.
