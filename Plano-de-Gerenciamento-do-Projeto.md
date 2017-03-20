@@ -5,7 +5,8 @@
 | Data       | Versão | Modificação             | Autor          |
 | :---------:|:------:|:------------------------|:---------------|
 | 15/03/2017 | 0.0.1  | Criação do documento    | Fábio Teixeira |
-| 19/03/2017 | 0.1.0  | Adição de Ciclo de Vida | Fábio Teixeira |
+| 19/03/2017 | 0.1.0  | Adição de Ciclo de Vida e Planos de Gerenciamento | Fábio Teixeira |
+
 
 
 ***
@@ -61,7 +62,20 @@ Dentre as boas práticas do XP, estão:
 * O cliente defini testes de aceitação na fase inicial do projeto.
 * Testar continuamente.
 
+## 3. Planos de Gerenciamento
 
+Os planos de gerenciamento que serão utilizados nesse projeto são:
+
+* [Plano de gerenciamento de escopo](#)
+* [Plano de gerenciamento de riscos](#)
+* [Plano de gerenciamento de custos](#)
+* [Plano de gerenciamento de requisitos](#)
+* [Plano de gerenciamento de comunicação](#)
+* [Plano de gerenciamento das partes interessadas](#)
+* [Plano de gerenciamento de qualidade](#)
+* [Plano de gerenciamento de configuração de software](#)
+* [Plano de gerenciamento de recursos humanos](#)
+* [Plano de gerenciamento de aquisições](#)
 
 
 ## Referências
