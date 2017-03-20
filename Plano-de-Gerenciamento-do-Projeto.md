@@ -6,6 +6,7 @@
 | :---------:|:------:|:------------------------|:---------------|
 | 15/03/2017 | 0.0.1  | Criação do documento    | Fábio Teixeira |
 | 19/03/2017 | 0.1.0  | Adição de Ciclo de Vida e Planos de Gerenciamento | Fábio Teixeira |
+| 20/03/2017 | 0.1.1  | Adição de baseline (em andamento) | Fábio Teixeira |
 
 
 ***
@@ -67,6 +68,7 @@ Dentre as boas práticas do XP, estão:
 
  O projeto Caderno terá um foco maior em dispositivos móveis mas já planejando o seu crescimento e uma possível plataforma web e/ou desktop para o mesmo, este utilizara de uma API que irá possibilitar o seu crescimento independente de plataforma. Devido ao tempo dado durante as disciplinas de GPP/MDS será dado um maior foco na API e uma aplicação mobile.
 
+![Base line 0.0.1](http://imgur.com/a/LcLUq)
 
 ## 4. Planos de Gerenciamento
 
