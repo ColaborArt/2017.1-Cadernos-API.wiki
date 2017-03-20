@@ -12,7 +12,14 @@
 ***
 
 ## Sumário
-1. [Ciclo de Vida do Projeto](#1-ciclo-de-vida-do-projeto)
+* 1. [Ciclo de Vida do Projeto](#1-ciclo-de-vida-do-projeto)
+* 2. [Ciclo de Vida do Projeto](#2-ciclo-de-vida-do-projeto)
+* 2.1. [Rational Unified Process](#21-rational-unified-process)
+* 2.2. [Extreme Programming](#22-extreme-programming)
+* 3. [Planos de Gerenciamento](#3-planos-de-gerenciamento)
+* 4. [Referências](#4-referências)
+
+
 
 
 ## 1. Introdução
@@ -41,7 +48,7 @@ O RUP é defino em quatro fases, sendo elas:
 * Construção: A meta da fase de construção é esclarecer os requisitos restantes e concluir o desenvolvimento do sistema com base na arquitetura da baseline.
 * Transição: O foco da Fase de Transição é assegurar que o software esteja disponível para seus usuários finais.
 
-### 2.1 Extreme Programming
+### 2.2 Extreme Programming
 
 "XP é um apelido carinhoso de uma nova metodologia de desenvolvimento designada Extreme Programming, com foco em agilidade de equipes e qualidade de projetos, apoiada em valores como simplicidade, comunicação, feedback e coragem que nos submetem ao reconhecimento de que XP é uma metodologia baseada em comportamentos e atitudes. Dessa forma, ela propicia que o projeto seja executado dentro do prazo e do orçamento, fazendo então com que o cliente fique satisfeito e a equipe de desenvolvimento não fique maluca por causa do projeto." (Extreme Programming – Conceitos e Práticas)
 
@@ -78,7 +85,7 @@ Os planos de gerenciamento que serão utilizados nesse projeto são:
 * [Plano de gerenciamento de aquisições](#)
 
 
-## Referências
+## 4. Referências
 - Rational Unified Process. Disponível em:<http://www.funpar.ufpr.br:8080/rup/process/ovu_proc.htm>
 - Extreme Programming – Conceitos e Práticas. Disponível em:<http://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498>
 
