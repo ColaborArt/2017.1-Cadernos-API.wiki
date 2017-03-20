@@ -8,7 +8,6 @@
 | 19/03/2017 | 0.1.0  | Adição de Ciclo de Vida e Planos de Gerenciamento | Fábio Teixeira |
 
 
-
 ***
 
 ## Sumário
@@ -16,7 +15,7 @@
 2. [Ciclo de Vida do Projeto](#2-ciclo-de-vida-do-projeto)
     1. [Rational Unified Process](#21-rational-unified-process)
     2. [Extreme Programming](#22-extreme-programming)
-3. [Base Line](#)
+3. [Base Line](#3-base-line)
 4. [Planos de Gerenciamento](#4-planos-de-gerenciamento)
 5. [Referências](#5-referências)
 
@@ -67,7 +66,6 @@ Dentre as boas práticas do XP, estão:
 ## 3. Base Line
 
  O projeto Caderno terá um foco maior em dispositivos móveis mas já planejando o seu crescimento e uma possível plataforma web e/ou desktop para o mesmo, este utilizara de uma API que irá possibilitar o seu crescimento independente de plataforma. Devido ao tempo dado durante as disciplinas de GPP/MDS será dado um maior foco na API e uma aplicação mobile.
-
 
 
 ## 4. Planos de Gerenciamento
