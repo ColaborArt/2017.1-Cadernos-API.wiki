@@ -16,10 +16,9 @@
 2. [Ciclo de Vida do Projeto](#2-ciclo-de-vida-do-projeto)
     1. [Rational Unified Process](#21-rational-unified-process)
     2. [Extreme Programming](#22-extreme-programming)
-3. [Planos de Gerenciamento](#3-planos-de-gerenciamento)
-4. [Referências](#4-referências)
-
-
+3. [Base Line](#)
+4. [Planos de Gerenciamento](#4-planos-de-gerenciamento)
+5. [Referências](#5-referências)
 
 
 ## 1. Introdução
@@ -65,7 +64,13 @@ Dentre as boas práticas do XP, estão:
 * O cliente defini testes de aceitação na fase inicial do projeto.
 * Testar continuamente.
 
-## 3. Planos de Gerenciamento
+## 3. Base Line
+
+ O projeto Caderno terá um foco maior em dispositivos móveis mas já planejando o seu crescimento e uma possível plataforma web e/ou desktop para o mesmo, este utilizara de uma API que irá possibilitar o seu crescimento independente de plataforma. Devido ao tempo dado durante as disciplinas de GPP/MDS será dado um maior foco na API e uma aplicação mobile.
+
+
+
+## 4. Planos de Gerenciamento
 
 Os planos de gerenciamento que serão utilizados nesse projeto são:
 
@@ -81,7 +86,7 @@ Os planos de gerenciamento que serão utilizados nesse projeto são:
 * [Plano de gerenciamento de aquisições](#)
 
 
-## 4. Referências
+## 5. Referências
 - Rational Unified Process. Disponível em:<http://www.funpar.ufpr.br:8080/rup/process/ovu_proc.htm>
 - Extreme Programming – Conceitos e Práticas. Disponível em:<http://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498>
 
