@@ -103,17 +103,19 @@ chmod +x install-part-2-rails.sh
 
 O primeiro script(install-part-1-pacotes.sh) irá lhe perguntar seu nome e email para configuração do GIT e chave ssh
 
-### Para sair da BOX, basta fazer
+## Utilizando a box
+
+### Sair da BOX:
 ```bash
 exit
 ```
 
-### Para desligar a BOX, basta fazer
+### Desligar a BOX:
 ```bash
-vagrant halt rails5
+vagrant halt mdsgpp
 ```
 
-### Para usar a BOX depois:
+### Usar a BOX depois:
 ```bash
 vagrant up mdsgpp
 
