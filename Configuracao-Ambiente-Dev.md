@@ -1,5 +1,11 @@
 # Ambiente de desenvolvimento MDS/GPP
 
+## Histórico de Revisão
+
+| Data       | Versão | Modificação             | Autor           |
+| :---------:|:------:|:------------------------|:----------------|
+| 21/03/2017 | 0.1.0  | Passo a passo ambiente de desenvolvimento | Fábio Teixeira |
+
 ## Box vagrant
 
 Uma box com Ruby on Rails 5.0.2 e Nodejs 7.x foi criada e está disponível. Bastando apenas ter o virtualbox e o vagrant instalados.
