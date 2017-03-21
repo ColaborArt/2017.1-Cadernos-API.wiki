@@ -26,6 +26,8 @@ vagrant ssh mdsgpp
 
 Na primeira vez que a box for montada o vagrant irá fazer o download, mas em futuras inicializações com a mesma box o vagrant não irá baixa-la novamente.
 
+***
+
 ## Instalação manual
 Caso prefira montar o ambiente em vez de usar a box criada.
 Os passos abaixo são os mesmos que foram utilizados para criar a box do vagrant
@@ -48,7 +50,7 @@ cd vagrant_folder
 vagrant init
 ```
 
-# Abra o Vagrantfile gerado com um editor de sua preferencia e adicione:
+### Abra o Vagrantfile gerado com um editor de sua preferencia e adicione:
 ```ruby
 config.vm.define "mdsgpp" do |xenial|
   xenial.vm.box = "ubuntu/xenial64"
@@ -62,50 +64,50 @@ config.vm.provider "virtualbox" do |vb|
 end
 ```
 
-# Inicialize a VM. O vagrant vai baixar a box, mas só na 1ª vez
+### Inicialize a VM. O vagrant vai baixar a box, mas só na 1ª vez
 ```bash
 vagrant up mdsgpp
 ```
 
-# Entre na box
+### Entre na box
 ```bash
 vagrant ssh mdsgpp
 ```
 
-# baixe os scripts de instalação do ambiente
+### baixe os scripts de instalação do ambiente
 ```bash
 curl https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Cadernos-API/ambiente/install-part-1-pacotes.sh > install-part-1-pacotes.sh
 
 curl https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Cadernos-API/ambiente/install-part-2-rails.sh > install-part-2-rails.sh
 ```
 
-# Deixe os arquivos baixados como executáveis
+### Deixe os arquivos baixados como executáveis
 ```bash
 chmod +x install-part-1-pacotes.sh
 
 chmod +x install-part-2-rails.sh
 ```
 
-# Execute eles nessa ordem:
+### Execute eles nessa ordem:
 ```bash
 ./install-part-1-pacotes.sh
 
 ./install-part-2-rails.sh
 ```
 
-Oo primeiro script(install-part-1-pacotes.sh) irá lhe perguntar seu nome e email para configuração do GIT e chave ssh
+O primeiro script(install-part-1-pacotes.sh) irá lhe perguntar seu nome e email para configuração do GIT e chave ssh
 
-# Para sair da BOX, basta fazer
+### Para sair da BOX, basta fazer
 ```bash
 exit
 ```
 
-# Para desligar a BOX, basta fazer
+### Para desligar a BOX, basta fazer
 ```bash
 vagrant halt rails5
 ```
 
-# Para usar a BOX depois:
+### Para usar a BOX depois:
 ```bash
 vagrant up mdsgpp
 
