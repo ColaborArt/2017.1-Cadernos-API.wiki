@@ -113,6 +113,8 @@ chmod +x install-part-2-rails.sh
 
 O primeiro script(install-part-1-pacotes.sh) irá lhe perguntar seu nome e email para configuração do GIT e chave ssh
 
+***
+
 ## Utilizando a box
 
 ### Sair da BOX:
