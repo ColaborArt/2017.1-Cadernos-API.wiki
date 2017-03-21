@@ -9,8 +9,8 @@
 ## Summary
 
 1. [Box vagrant](#box-vagrant)
-    1. [Instalação da box pronta para uso](#instala%C3%A7%C3%A3o) 
-    2. [Instalação manual do rails em uma box](#instala%C3%A7%C3%A3o-manual)
+    1. [Instalação da box pronta para uso](#instala%C3%A7%C3%A3o-da-box-pronta-para-uso) 
+    2. [Instalação manual do rails em uma box](#instala%C3%A7%C3%A3o-manual-do-rails-em-uma-box)
     3. [Utilizando a box](#utilizando-a-box)
 
 ***
