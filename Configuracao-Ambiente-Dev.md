@@ -1,0 +1,113 @@
+# Ambiente de desenvolvimento MDS/GPP
+
+## Box vagrant
+
+Uma box com Ruby on Rails 5.0.2 e Nodejs 7.x foi criada e está disponível. Bastando apenas ter o virtualbox e o vagrant instalados.
+
+## Instalação
+
+### Crie uma pasta para o seu vagrant, sugestão:
+```bash
+mkdir vagrant_folder
+```
+
+### Entre na sua pasta do vagrant e baixe o nosso [Vagrantfile](#):
+
+```bash
+cd vagrant_folder
+wget https://github.com/dakjsdas
+```
+
+### Inicie o vagrant
+```bash
+vagrant up mdsgpp
+vagrant ssh mdsgpp
+```
+
+Na primeira vez que a box for montada o vagrant irá fazer o download, mas em futuras inicializações com a mesma box o vagrant não irá baixa-la novamente.
+
+## Instalação manual
+Caso prefira montar o ambiente em vez de usar a box criada.
+Os passos abaxo são os mesmos que foram utilizados para criar a box do vagrant
+
+### Instale o virtualbox e o vagrant
+```bash
+sudo apt-get update --fix-missing
+sudo apt-get install virtualbox vagrant
+```
+
+### Crie uma pasta para o seu vagrant e entrem nela
+
+```bash
+mkdir vagrant_folder
+cd vagrant_folder
+```
+
+### Inicialize o vagrant
+```bash
+vagrant init
+```
+
+# Abra o Vagrantfile gerado com um editor de sua preferencia e adicione:
+```ruby
+config.vm.define "mdsgpp" do |xenial|
+  xenial.vm.box = "ubuntu/xenial64"
+  xenial.vm.network "forwarded_port", guest: 3000, host: 3000
+  xenial.vm.network "forwarded_port", guest: 8000, host: 8000
+  xenial.vm.network "forwarded_port", guest: 8080, host: 8080
+end
+
+config.vm.provider "virtualbox" do |vb|
+  vb.memory = "1024"
+end
+```
+
+# Inicialize a VM. O vagrant vai baixar a box, mas só na 1ª vez
+```bash
+vagrant up mdsgpp
+```
+
+# Entre na box
+```bash
+vagrant ssh mdsgpp
+```
+
+# baixe os scripts de instalação do ambiente
+```bash
+curl https://gist.githubusercontent.com/fabio1079/cd015177b3c31b359a2205be809c2d10/raw/7515746da8f3716edbeefedc50462561c67586bd/install-part-1-pacotes.sh > install-part-1-pacotes.sh
+
+curl https://gist.githubusercontent.com/fabio1079/cd015177b3c31b359a2205be809c2d10/raw/7afba2426806fa1b470094ade70c2e1a785b5219/install-part-2-rails.sh > install-part-2-rails.sh
+```
+
+# Deixe os arquivos baixados como executáveis
+```bash
+chmod +x install-part-1-pacotes.sh
+
+chmod +x install-part-2-rails.sh
+```
+
+# Execute eles nessa ordem:
+```bash
+./install-part-1-pacotes.sh
+
+./install-part-2-rails.sh
+```
+
+Oo primeiro script(install-part-1-pacotes.sh) irá lhe perguntar seu nome e email para configuração do GIT e chave ssh
+
+# Para sair da BOX, basta fazer
+```bash
+exit
+```
+
+# Para desligar a BOX, basta fazer
+```bash
+vagrant halt rails5
+```
+
+# Para usar a BOX depois:
+```bash
+vagrant up mdsgpp
+
+vagrant ssh mdsgpp
+```
