@@ -9,8 +9,8 @@
 ## Summary
 
 1. [Box vagrant](#box-vagrant)
-    1. [Instalação](#instala%C3%A7%C3%A3o) 
-    2. [Instalação manual](#instala%C3%A7%C3%A3o-manual)
+    1. [Instalação da box pronta para uso](#instala%C3%A7%C3%A3o) 
+    2. [Instalação manual do rails em uma box](#instala%C3%A7%C3%A3o-manual)
     3. [Utilizando a box](#utilizando-a-box)
 
 ***
@@ -19,7 +19,7 @@
 
 Uma box com Ruby on Rails 5.0.2 e Nodejs 7.x foi criada e está disponível. Bastando apenas ter o virtualbox e o vagrant instalados.
 
-## Instalação
+## Instalação da box pronta para uso
 
 ### Crie uma pasta para o seu vagrant, sugestão:
 ```bash
@@ -43,7 +43,8 @@ Na primeira vez que a box for montada o vagrant irá fazer o download, mas em fu
 
 ***
 
-## Instalação manual
+## Instalação manual do rails em uma box
+
 Caso prefira montar o ambiente em vez de usar a box criada.
 Os passos abaixo são os mesmos que foram utilizados para criar a box do vagrant
 
