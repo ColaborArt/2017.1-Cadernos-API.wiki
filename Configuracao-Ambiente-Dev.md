@@ -11,11 +11,11 @@ Uma box com Ruby on Rails 5.0.2 e Nodejs 7.x foi criada e está disponível. Bas
 mkdir vagrant_folder
 ```
 
-### Entre na sua pasta do vagrant e baixe o nosso [Vagrantfile](#):
+### Entre na sua pasta do vagrant e baixe o nosso [Vagrantfile](#https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Cadernos-API/ambiente/Vagrantfile):
 
 ```bash
 cd vagrant_folder
-wget https://github.com/dakjsdas
+wget https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Cadernos-API/ambiente/Vagrantfile
 ```
 
 ### Inicie o vagrant
@@ -28,7 +28,7 @@ Na primeira vez que a box for montada o vagrant irá fazer o download, mas em fu
 
 ## Instalação manual
 Caso prefira montar o ambiente em vez de usar a box criada.
-Os passos abaxo são os mesmos que foram utilizados para criar a box do vagrant
+Os passos abaixo são os mesmos que foram utilizados para criar a box do vagrant
 
 ### Instale o virtualbox e o vagrant
 ```bash
@@ -74,9 +74,9 @@ vagrant ssh mdsgpp
 
 # baixe os scripts de instalação do ambiente
 ```bash
-curl https://gist.githubusercontent.com/fabio1079/cd015177b3c31b359a2205be809c2d10/raw/7515746da8f3716edbeefedc50462561c67586bd/install-part-1-pacotes.sh > install-part-1-pacotes.sh
+curl https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Cadernos-API/ambiente/install-part-1-pacotes.sh > install-part-1-pacotes.sh
 
-curl https://gist.githubusercontent.com/fabio1079/cd015177b3c31b359a2205be809c2d10/raw/7afba2426806fa1b470094ade70c2e1a785b5219/install-part-2-rails.sh > install-part-2-rails.sh
+curl https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Cadernos-API/ambiente/install-part-2-rails.sh > install-part-2-rails.sh
 ```
 
 # Deixe os arquivos baixados como executáveis
