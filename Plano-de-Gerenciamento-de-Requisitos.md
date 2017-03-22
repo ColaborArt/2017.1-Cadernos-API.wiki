@@ -1,9 +1,10 @@
 ## Histórico de Revisão
 
- | Data       | Versão | Modificação             | Autor          |
- | :---------:|:------:|:------------------------|:---------------| 
- | 21/03/2017 | 0.0.1  | Criação do documento    | Filipe Ribeiro |
- | 21/03/2017 | 0.0.2  | Adicionando Introdução  | Filipe Ribeiro |
+ | Data       | Versão | Modificação                     | Autor          |
+ | :---------:|:------:|:--------------------------------|:---------------| 
+ | 21/03/2017 | 0.0.1  | Criação do documento            | Filipe Ribeiro |
+ | 21/03/2017 | 0.0.2  | Adicionando Introdução          | Filipe Ribeiro |
+ | 21/03/2017 | 0.0.3  | Adicionando Processo de Coleta  | Filipe Ribeiro |
 
 
 ***
@@ -25,6 +26,32 @@ analisados, documentados e gerenciados.
 
 ### 2. Processo de coleta e de documentação dos requisitos
 
+Levando em conta que existem pessoas externas ao desenvolvimento interessadas
+no bom andamento do projeto, os chamados _stakeholders_, faz-se necessário que
+seja estabelecida uma interação com os mesmos para elicitação dos requisitos, 
+assumindo os mesmos como clientes, pessoas com interesse no produto final. 
+
+Para coletar esses requisitos, se faz necessário o uso das chamadas técnicas de
+elicitação. Para melhor definir a técnica a ser utilizada, deve-se estudar as
+técnicas que se encaixam melhor de acordo com a interação entre a equipe e o 
+cliente e de acordo com os níveis de conhecimento e de abstração dos requisitos 
+a serem obtidos (FALBO, 2012).
+
+Serão realizadas entrevistas para elicitação de requisitos, visto que esse tipo 
+de técnica permite uma compreensão das necessidades e dos requisitos em visões 
+mais específicas, e em um menor nível de abstração. No contexto deste projeto é
+uma boa técnica dada a interação que foi estabelecida com os clientes.
+
+As entrevistas podem ser fechadas, abertas ou mistas. As entrevistas fechadas 
+possuem perguntas predefinidas. Já nas entrevistas abertas as perguntas são 
+criadas de acordo com os tópicos explorados. As entrevistas mistas combinam os 
+dois tipos, ou seja, algumas perguntas são definidas anteriormente e de acordo 
+com os assuntos levantados nas reuniões novas perguntas são criadas (SOMMERVILLE, 2007).
+
+Serão realizadas entrevistas mistas, pois como esta técnica será combinada com 
+outras duas, algumas perguntas podem ser predefinidas baseadas nas elicitações 
+realizadas anteriormente e há a possibilidade de criação de novas perguntas.
+
 ### 3. Gerenciamento de priorização e configuração dos requisitos
 
 ### 4. Matriz de Rastreabilidade
@@ -32,3 +59,8 @@ analisados, documentados e gerenciados.
 ### 5. Especificação de Requisitos
 
 ### 6. Referências Bibliográficas
+
+* FALBO, R. A. Engenharia de Requisitos: Notas de Aula. UFES - Universidade Federal do Espírito Santo. 2012.
+
+* SOMMERVILLE, I. Engenharia de Software, 8ª. edição. Capítulo 7. 2007.
+
