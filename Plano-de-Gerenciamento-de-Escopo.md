@@ -45,5 +45,12 @@ Este sub-processo é responsável por manter a rastreabilidade e consistência
 |       Saídas      |                                                       Artefatos Atualizados                                                       |
 | Papel Responsável |                                                         Gerente de projeto                                                        |
 
+### 4. Desenvolvimento e Manutenção da EAP
 
+A viabilidade do desenvolvimento da EAP é diretamente proporcional à definição do escopo, ou seja, para o a cronstrução da EAP é necessario um escopo definido e uma vez que o escopo sofre alteração, a EAP deve ser atualizada para representar o novo escopo. 
 
+A EAP será desenvolvida tendo como base as macro atividades definidas no escopo. O detalhamento de cada atividade da EAP terá como base o detalhamento da macro atividade do escopo. Com isso é possivel visualizar a contribuição dos pacotes de trabalho(macro atividades) no projeto como um todo além de permitir o direcionamento da equipe, dos recursos e das resposabilidades para cada area visando concluir o projeto com sucesso.
+
+A validação da EAP se dará da mesma forma que a validação do escopo, ou seja, após o seu desenvolvimento os envolvidos no projeto deveram entrer em acordo e atestar que a EAP condiz com o escopo do projeto.
+
+Tendo em vista que a EAP tem por base o escopo e que o escopo sobre alterações, haverá a necessidade de atualização da EAP conforme o escopo for alterado, ou seja, sempre que o processo de gerência de mudança for execultado. Para ser mais detalhado, a atualização da EAP será execultada na atividade _Atualizar Artefatos_ do processo de gerenciamento de mudança. 
