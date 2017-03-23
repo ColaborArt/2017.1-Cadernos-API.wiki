@@ -26,6 +26,10 @@ A organização de projetos no LTC é feita manualmente, por meio de várias
 
 # Envolvidos
 
+## Laboratório Transdisciplinar de Cenografia
+## Equipe de Gerência
+## Equipe de Desenvolvimento
+
 # Ferramentas e Estratégias de Comunicação
 
 ## Comunicação interna
