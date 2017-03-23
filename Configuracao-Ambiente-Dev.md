@@ -6,12 +6,15 @@
 | :---------:|:------:|:------------------------|:----------------|
 | 21/03/2017 | 0.1.0  | Passo a passo ambiente de desenvolvimento | Fábio Teixeira |
 | 23/03/2017 | 0.1.1  | Instalação do virtualbox 5 | Fábio Teixeira |
+| 23/03/2017 | 0.1.2  | Instalação do vagrant | Fábio Teixeira |
 
 ## Summary
 
 1. [Vagrant e Virtualbox](#vagrant-e-virtualbox)
     1. [Instalação do virtualbox](#instalação-do-virtualbox)
     2. [Virtualbox 5](#virtualbox-5)
+    3. [Instalação do vagrant](#)
+    4. [Vagrant >= 1.8](#)
 2. [Box vagrant](#box-vagrant)
     1. [Instalação da box pronta para uso](#instala%C3%A7%C3%A3o-da-box-pronta-para-uso) 
     2. [Instalação manual do rails em uma box](#instala%C3%A7%C3%A3o-manual-do-rails-em-uma-box)
@@ -29,7 +32,11 @@ sudo apt-get update
 sudo apt-get install virtualbox
 ```
 
-Após instalado verifique a sua versão, caso ela seja menor que a 5, significa que a sua distro não possuí o pacote com a versão que precisamos. Nesse caso prossiga para a instalação da versão correta.
+Após instalado verifique a sua versão:
+```bash
+virtualbox -v
+```
+Caso ela seja menor que a 5, significa que a sua distro não possuí o pacote com a versão que precisamos. Nesse caso prossiga para a instalação da versão correta: [Virtualbox 5](#virtualbox-5).
 
 ### Virtualbox 5
 
@@ -44,6 +51,33 @@ Baixe o pacote deb da sua distro: [www.virtualbox.org](https://www.virtualbox.or
 Pelo terminal, navegue até a sua pasta de downloads e instale o pacote baixado:
 ```bash
 sudo dpkg -i NOME_DO_PACOTE.deb
+```
+
+### Instalação do vagrant
+De forma semelhante a instalação do virtualbox, instale o vagrant:
+```bash
+sudo apt-get update
+sudo apt-get install vagrant
+```
+
+Verifique a sua versão:
+```bash
+vagrant -v
+```
+
+Caso a versão instalada seja menor que a 1.8, a sua distro não possuí o pacote com a versão que precisamos(>= 1.8).
+Então prossiga para a instalação da versão correta: [vagrant >= 1.8](#)
+
+#### Vagrant >= 1.8
+
+Desinstale a sua versão atual:
+```bash
+sudo apt-get remove vagrant
+```
+Baixe o vagrant do site de seu mantenedor, [www.vagrantup.com](https://www.vagrantup.com/downloads.html)
+Pelo terminal, navegue até a sua pasta de downloads e instale a versão baixada do vagrant:
+```bash
+sudo dkpg -i NOME_DO_PACOTE_BAIXADO.db
 ```
 
 ## Box vagrant
