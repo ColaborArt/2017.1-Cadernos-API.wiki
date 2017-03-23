@@ -36,11 +36,13 @@ Após instalado verifique a sua versão:
 ```bash
 virtualbox -v
 ```
+
 Caso ela seja menor que a 5, significa que a sua distro não possuí o pacote com a versão que precisamos. Nesse caso prossiga para a instalação da versão correta: [Virtualbox 5](#virtualbox-5).
 
 ### Virtualbox 5
 
-***ATENÇÂO*** siga esses passos a não ser que a sua versão seja inferior a 5.
+***ATENÇÂO***
+Siga esses passos a não ser que a sua versão seja inferior a 5.
 
 #### Desinstale a sua versão atual e instale a do site do mantenedor
 ```bash
@@ -66,9 +68,12 @@ vagrant -v
 ```
 
 Caso a versão instalada seja menor que a 1.8, a sua distro não possuí o pacote com a versão que precisamos(>= 1.8).
-Então prossiga para a instalação da versão correta: [vagrant >= 1.8](#)
+Então prossiga para a instalação da versão correta: [vagrant >= 1.8](#vagrant--18)
 
 #### Vagrant >= 1.8
+
+***ATENÇÂO***
+siga esses passos a não ser que a sua versão seja inferior a 1.8.
 
 Desinstale a sua versão atual:
 ```bash
