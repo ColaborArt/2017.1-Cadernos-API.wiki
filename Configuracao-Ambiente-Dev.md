@@ -41,7 +41,7 @@ Caso ela seja menor que a 5, significa que a sua distro não possuí o pacote co
 
 ### Virtualbox 5
 
-***ATENÇÂO***
+***ATENÇÃO***
 Siga esses passos a não ser que a sua versão seja inferior a 5.
 
 #### Desinstale a sua versão atual e instale a do site do mantenedor
@@ -72,7 +72,7 @@ Então prossiga para a instalação da versão correta: [vagrant >= 1.8](#vagran
 
 #### Vagrant >= 1.8
 
-***ATENÇÂO***
+***ATENÇÃO***
 siga esses passos a não ser que a sua versão seja inferior a 1.8.
 
 Desinstale a sua versão atual:
