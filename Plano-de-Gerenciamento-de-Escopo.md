@@ -57,5 +57,5 @@ Tendo em vista que a EAP tem por base o escopo e que o escopo sobre alterações
 
 ### 5. Aceitação das Entregas
 
-As entregas terão data de realição definida no [cronograma](link) do projeto. Mas, para o alinhamento geral da equipe envolvida, as entregas devem ser informadas pelos meios de comunicação da equipe. A validação de cada entrega será efetuada pelos gerêntes de projeto e caso não seja consolidade devido à alguma inconsistencia a equipe de gerencia deve informa os resposáveis pela entrega os problemas econtrados e expondo um possível solução/melhoria, definindo também uma nova data de entrega no cronograma.
+As entregas terão data de realição definida no cronograma](link) do projeto. Mas, para o alinhamento geral da equipe envolvida, as entregas devem ser informadas pelos meios de comunicação da equipe. A validação de cada entrega será efetuada pelos gerêntes de projeto e caso não seja consolidade devido à alguma inconsistencia a equipe de gerencia deve informa os resposáveis pela entrega os problemas econtrados e expondo um possível solução/melhoria, definindo também uma nova data de entrega no cronograma.
 
