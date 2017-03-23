@@ -54,3 +54,8 @@ A EAP será desenvolvida tendo como base as macro atividades definidas no escopo
 A validação da EAP se dará da mesma forma que a validação do escopo, ou seja, após o seu desenvolvimento os envolvidos no projeto deveram entrer em acordo e atestar que a EAP condiz com o escopo do projeto.
 
 Tendo em vista que a EAP tem por base o escopo e que o escopo sobre alterações, haverá a necessidade de atualização da EAP conforme o escopo for alterado, ou seja, sempre que o processo de gerência de mudança for execultado. Para ser mais detalhado, a atualização da EAP será execultada na atividade _Atualizar Artefatos_ do processo de gerenciamento de mudança. 
+
+### 5. Aceitação das Entregas
+
+As entregas terão data de realição definida no [cronograma](link) do projeto. Mas, para o alinhamento geral da equipe envolvida, as entregas devem ser informadas pelos meios de comunicação da equipe. A validação de cada entrega será efetuada pelos gerêntes de projeto e caso não seja consolidade devido à alguma inconsistencia a equipe de gerencia deve informa os resposáveis pela entrega os problemas econtrados e expondo um possível solução/melhoria, definindo também uma nova data de entrega no cronograma.
+
