@@ -3,7 +3,7 @@
  | Data       | Versão | Modificação             | Autor          |
  | :---------:|:------:|:------------------------|:---------------| 
  | 23/03/2017 | 0.0.1  | Criação do documento    | Fábio Teixeira |
- | 23/03/2017 | 0.0.1  | Introdução e Gerenciamento de Configuração | Fábio Teixeira |
+ | 23/03/2017 | 0.0.2  | Introdução e Gerenciamento de Configuração | Fábio Teixeira |
 
 ***
 
