@@ -3,17 +3,16 @@
  | Data       | Versão | Modificação             | Autor          |
  | :---------:|:------:|:------------------------|:---------------| 
  | 23/03/2017 | 0.0.1  | Criação do documento    | Fábio Teixeira |
+ | 23/03/2017 | 0.0.1  | Introdução e Gerenciamento de Configuração | Fábio Teixeira |
 
 ***
 
 ## Sumário
-1. [Ciclo de Vida do Projeto](#1-ciclo-de-vida-do-projeto)
-2. [Ciclo de Vida do Projeto](#2-ciclo-de-vida-do-projeto)
-    1. [Rational Unified Process](#21-rational-unified-process)
-    2. [Extreme Programming](#22-extreme-programming)
-3. [Base Line](#3-base-line)
-4. [Planos de Gerenciamento](#4-planos-de-gerenciamento)
-5. [Referências](#5-referências)
+1. [Introdução](#introdução)
+2. [Gerenciamento de Configuração de Software](#gerenciamento-de-configuração-de-software)
+    1. [Rational Unified Process](#organização-responsabilidades-e-interfaces)
+    2. [Ferramentas, Ambiente e Infra-estrutura](#ferramentas-ambiente-e-infra-estrutura)
+
 
 ## Introdução
 
