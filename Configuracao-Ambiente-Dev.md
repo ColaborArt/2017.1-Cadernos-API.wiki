@@ -39,7 +39,7 @@ Após instalado verifique a sua versão, caso ela seja menor que a 5, significa 
 ```bash
 sudo apt-get remove virtualbox
 ```
-Baixe o pacote deb da sua distro: ![www.virtualbox.org](#https://www.virtualbox.org/wiki/Linux_Downloads)
+Baixe o pacote deb da sua distro: [www.virtualbox.org](https://www.virtualbox.org/wiki/Linux_Downloads)
 
 Pelo terminal, navegue até a sua pasta de downloads e instale o pacote baixado:
 ```bash
