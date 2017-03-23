@@ -17,7 +17,7 @@ Este sub-processo é responsável por manter a rastreabilidade e consistência
 
 * **Solicitação de Mudança**: Lista com as mudanças que necessitam ser analisadas pela gerência, a lista contém uma síntese detalhando porque a mudança foi solicitada.
 
-* **Mudanças**: Representa a rastreabilidade dessa mudança, detalhando em quais ní- veis ela irá impactar e qual será o custo para efetivar essa mudança.
+* **Mudanças**: Representa a rastreabilidade dessa mudança, detalhando em quais níveis ela irá impactar e qual será o custo para efetivar essa mudança.
 
 * **Relatório de Avaliação de mundanças**: O relatório explica o motivo e impactos da aprovação ou não de uma mudança, e serve como base para realização das mudanças.
 
@@ -25,9 +25,25 @@ Este sub-processo é responsável por manter a rastreabilidade e consistência
 
 |        Nome       |                                                                    Analisar Impacto da Mudança                                                                    |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|      Objetivo     | Caso haja mudança nos requisitos do sistema, a ativi- dade será acionada para rastrear, analisar qual o im- pacto e viabilidade para aprovação ou não da mudança. |
+|      Objetivo     | Caso haja mudança nos requisitos do sistema, a atividade será acionada para rastrear, analisar qual o impacto e viabilidade para aprovação ou não da mudança. |
 |      Entradas     |                                                                              Mudanças                                                                             |
 |       Saídas      |                                                                 Relatório de Avaliação de Mudança                                                                 |
 | Papel Responsável |                                                                         Gerente de projeto                                                                        |
+
+
+|        Nome       |                       Implementar Mudança                      |
+|:-----------------:|:--------------------------------------------------------------:|
+|      Objetivo     | Executa ações necessárias para implementar a mudança aprovada. |
+|      Entradas     |                            Mudanças                            |
+|       Saídas      |                              -----                             |
+| Papel Responsável |                       Gerente de projeto                       |
+
+|        Nome       |                                                        Atualizar Artefatos                                                        |
+|:-----------------:|:---------------------------------------------------------------------------------------------------------------------------------:|
+|      Objetivo     | Após Implementada a mudança, a documentação tem que ser atualizada para garantir a rastreabilidade e consistência dos requisitos. |
+|      Entradas     |                                                              Mudanças                                                             |
+|       Saídas      |                                                       Artefatos Atualizados                                                       |
+| Papel Responsável |                                                         Gerente de projeto                                                        |
+
 
 
