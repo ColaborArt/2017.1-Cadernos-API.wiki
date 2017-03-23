@@ -29,9 +29,7 @@ O cronograma será fomentado por atividades derivadas da EAP, ainda que outros a
 
 #### 3.1. Metodologia de cronograma
 
-Para a criação de qualquer cronograma, é necessário estimar quanto tempo será gasto em cada atividade. Tento assim um panorama geral de como o projeto será desenvolvido e os prazos de entrega de cada atividade. Para definir quanto tempo será gasto em determinada atividade, será utilizado a ferramenta [PERT](https://en.wikipedia.org/wiki/Program_evaluation_and_review_technique#cite_ref-1)(Program Evaluation and Review Techinique). O valor da estimativa, seguindo o PERT, é a média pondera de 3 possíveis durações de cada atividade, são elas: a estimativa otimista, a provável e a pessimista.
-
-Para desenvolvimento do Cronograma faz-se necessária a estimativa das durações das atividade. Para tal será utilizada a ferramenta PERT (Program Evaluation and Review Techinique), que se baseia na média ponderada de 3 possíveis durações, sendo uma otimista, uma mais provável e uma pessimista. Sendo o cálculo do mesmo baseado na seguinte fórmula: (otimista + pessimista + 4 * provável) / 6.
+Para a criação de qualquer cronograma, é necessário estimar quanto tempo será gasto em cada atividade. Tento assim um panorama geral de como o projeto será desenvolvido e os prazos de entrega de cada atividade. Para definir quanto tempo será gasto em determinada atividade, será utilizado a ferramenta [PERT](https://en.wikipedia.org/wiki/Program_evaluation_and_review_technique#cite_ref-1)(Program Evaluation and Review Techinique). O valor da estimativa, seguindo o PERT, é a média pondera de 3 possíveis durações de cada atividade, são elas: a estimativa otimista, a provável e a pessimista. Sendo o cálculo do mesmo baseado na seguinte fórmula: (otimista + pessimista + 4 * provável) / 6. 
 
 #### 3.2. Ferramentas e técnicas de cronograma
 Para controle de produção ao longo de intervalos de tempo, será utilizado a ferramenta [Gantter for Google Drive](https://www.smartapp.com/gantterforgoogledrive/) o qual será mantido o cronograma e também o diagrama de gantter para uma analise gráfica das relações de custo e tempo de cada atividade no projeto.
