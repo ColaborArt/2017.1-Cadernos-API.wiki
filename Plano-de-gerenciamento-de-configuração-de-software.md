@@ -10,7 +10,7 @@
 ## Sumário
 1. [Introdução](#introdução)
 2. [Gerenciamento de Configuração de Software](#gerenciamento-de-configuração-de-software)
-    1. [Rational Unified Process](#organização-responsabilidades-e-interfaces)
+    1. [Organização, Responsabilidades e Interfaces](#organização-responsabilidades-e-interfaces)
     2. [Ferramentas, Ambiente e Infra-estrutura](#ferramentas-ambiente-e-infra-estrutura)
 
 
