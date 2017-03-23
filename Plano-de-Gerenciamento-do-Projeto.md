@@ -7,6 +7,7 @@
 | 15/03/2017 | 0.0.1  | Criação do documento    | Fábio Teixeira |
 | 19/03/2017 | 0.1.0  | Adição de Ciclo de Vida e Planos de Gerenciamento | Fábio Teixeira |
 | 20/03/2017 | 0.1.1  | Adição de baseline (em andamento) | Fábio Teixeira |
+| 23/03/2017 | 0.1.2  | Links para os planos | Fábio Teixeira |
 
 
 ***
@@ -75,15 +76,15 @@ Dentre as boas práticas do XP, estão:
 Os planos de gerenciamento que serão utilizados nesse projeto são:
 
 * [Plano de gerenciamento de escopo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
-* [Plano de gerenciamento de riscos]()
-* [Plano de gerenciamento de custos]()
+* Plano de gerenciamento de riscos
+* Plano de gerenciamento de custos
 * [Plano de gerenciamento de requisitos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Requisitos)
-* [Plano de gerenciamento de comunicação]()
-* [Plano de gerenciamento das partes interessadas]()
+* Plano de gerenciamento de comunicação
+* Plano de gerenciamento das partes interessadas
 * [Plano de gerenciamento de qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Qualidade)
-* [Plano de gerenciamento de configuração de software]()
-* [Plano de gerenciamento de recursos humanos]()
-* [Plano de gerenciamento de aquisições]()
+* Plano de gerenciamento de configuração de software
+* Plano de gerenciamento de recursos humanos
+* Plano de gerenciamento de aquisições
 
 
 ## 5. Referências
