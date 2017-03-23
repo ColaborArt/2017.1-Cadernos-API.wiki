@@ -2,6 +2,7 @@
 | Versão| Data| Descrição| Ator|
 |-------|---------|-----------|------------|
 |0.1| 18/03/2017| Criação do documento| Phelipe Wener|
+|0.2| 23/03/2017| Definição da metodolgia | Gabriel Araújo|
 
 ### 1. Introdução
 
@@ -29,7 +30,13 @@ O cronograma será fomentado por atividades derivadas da EAP, ainda que outros a
 
 #### 3.1. Metodologia de cronograma
 
-Para a criação de qualquer cronograma, é necessário estimar quanto tempo será gasto em cada atividade. Tento assim um panorama geral de como o projeto será desenvolvido e os prazos de entrega de cada atividade. Para definir quanto tempo será gasto em determinada atividade, será utilizado a ferramenta [PERT](https://en.wikipedia.org/wiki/Program_evaluation_and_review_technique#cite_ref-1)(Program Evaluation and Review Techinique). O valor da estimativa, seguindo o PERT, é a média pondera de 3 possíveis durações de cada atividade, são elas: a estimativa otimista, a provável e a pessimista. Sendo o cálculo do mesmo baseado na seguinte fórmula: (otimista + pessimista + 4 * provável) / 6. 
+Para a criação de qualquer cronograma, é necessário estimar quanto tempo será gasto em cada atividade. Tento assim um panorama geral de como o projeto será desenvolvido e os prazos de entrega de cada atividade. Para definir quanto tempo será gasto em determinada atividade, será utilizado a ferramenta [PERT](https://en.wikipedia.org/wiki/Program_evaluation_and_review_technique#cite_ref-1)(Program Evaluation and Review Techinique). O valor da estimativa, seguindo o PERT, é a média pondera de 3 possíveis durações de cada atividade, são elas: a estimativa otimista, a provável e a pessimista. Sendo o cálculo do mesmo baseado na seguinte fórmula abaixo. 
+
+***
+
+*Estimativa do tempo = (otimista + pessimista + 4 * provável) / 6*
+
+***
 
 #### 3.2. Ferramentas e técnicas de cronograma
 Para controle de produção ao longo de intervalos de tempo, será utilizado a ferramenta [Gantter for Google Drive](https://www.smartapp.com/gantterforgoogledrive/) o qual será mantido o cronograma e também o diagrama de gantter para uma analise gráfica das relações de custo e tempo de cada atividade no projeto.
@@ -55,8 +62,6 @@ A manutenção do cronograma se dá por vários motivos, dentre eles a atualiza�
 
 A mudança de cronograma deve corresponder em sua maioria a esses pontos, ainda que caso algum cenário fuja disso, a solução deve ser abordada em reuniões tal que a equipe de gerentes decida juntamente qual ação tomar.
 
-#### 3.7. Regras de medição
-
 #### 3.7.1 Medição de progresso de atividade
 Cada atividade terá como medida de progresso três estados: **Não iniciado**, **Em progresso** e **Concluído**. Para cada um desses estados atribuiremos um percentual correspondente: 0%, 50% e 100%, que será utilizado no cronograma para gerenciar o andamento das atividades. A granularidade escolhida é uma decisão que busca objetividade, não aceitando valores indiscretos e que precisam de parâmetros mais complexos, aumentando a complexidade da avaliação de progresso dentro de um projeto em que os recursos não são suficientes para tal.
 
@@ -78,3 +83,4 @@ O IDC irá mostrar se em questão de custo, o projeto cumpriu com o orçamento. 
 ### 4. Referências
 
 PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a.ed. EUA: Project Management Institute, 2013.
+[Program evaluation and review technique](https://en.wikipedia.org/w/index.php?title=Program_evaluation_and_review_technique&oldid=768131105). (2017, March 1). In Wikipedia, The Free Encyclopedia.
