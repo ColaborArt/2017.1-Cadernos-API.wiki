@@ -5,6 +5,7 @@
 | Data       | Versão | Modificação             | Autor           |
 | :---------:|:------:|:------------------------|:----------------|
 | 21/03/2017 | 0.1.0  | Passo a passo ambiente de desenvolvimento | Fábio Teixeira |
+| 23/03/2017 | 0.1.1  | Instalação do virtualbox 5 | Fábio Teixeira |
 
 ## Summary
 
@@ -14,6 +15,33 @@
     3. [Utilizando a box](#utilizando-a-box)
 
 ***
+
+## Vagrant e Virtualbox
+
+Iremos utilizar o vagrant, uma ferramenta que nos permite subir rapidamente tudo que for necessário para o ambiente de desenvolvimento. Mas para tal é necessário que ambos o vagrant e o virtualbox estejam instalados. 
+
+### Instalação do virtualbox
+```bash
+sudo apt-get update
+sudo apt-get install virtualbox
+```
+
+Após instalado verifique a sua versão, caso ela seja menor que a 5, significa que a sua distro não possuí o pacote com a versão que precisamos. Nesse caso prossiga para a instalação da versão correta.
+
+### Virtualbox 5
+
+***ATENÇÂO*** siga esses passos a não ser que a sua versão seja inferior a 5.
+
+#### Desinstale a sua versão atual
+```bash
+sudo apt-get remove virtualbox
+```
+Baixe o pacote deb da sua distro: [www.virtualbox.org](#https://www.virtualbox.org/wiki/Linux_Downloads)
+
+Pelo terminal, navegue até a sua pasta de downloads e instale o pacote baixado:
+```bash
+sudo dpkg -i NOME_DO_PACOTE.deb
+```
 
 ## Box vagrant
 
