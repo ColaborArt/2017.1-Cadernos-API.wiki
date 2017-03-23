@@ -82,7 +82,7 @@ Os planos de gerenciamento que serão utilizados nesse projeto são:
 * Plano de gerenciamento de comunicação
 * Plano de gerenciamento das partes interessadas
 * [Plano de gerenciamento de qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Qualidade)
-* Plano de gerenciamento de configuração de software
+* [Plano de gerenciamento de configuração de software](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-gerenciamento-de-configura%C3%A7%C3%A3o-de-software)
 * Plano de gerenciamento de recursos humanos
 * Plano de gerenciamento de aquisições
 
