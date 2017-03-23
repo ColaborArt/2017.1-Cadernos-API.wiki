@@ -13,8 +13,8 @@
 1. [Vagrant e Virtualbox](#vagrant-e-virtualbox)
     1. [Instalação do virtualbox](#instalação-do-virtualbox)
     2. [Virtualbox 5](#virtualbox-5)
-    3. [Instalação do vagrant](#)
-    4. [Vagrant >= 1.8](#)
+    3. [Instalação do vagrant](#instalação-do-vagrant)
+    4. [Vagrant >= 1.8](#vagrant--18)
 2. [Box vagrant](#box-vagrant)
     1. [Instalação da box pronta para uso](#instala%C3%A7%C3%A3o-da-box-pronta-para-uso) 
     2. [Instalação manual do rails em uma box](#instala%C3%A7%C3%A3o-manual-do-rails-em-uma-box)
@@ -74,8 +74,8 @@ Desinstale a sua versão atual:
 ```bash
 sudo apt-get remove vagrant
 ```
-Baixe o vagrant do site de seu mantenedor, [www.vagrantup.com](https://www.vagrantup.com/downloads.html)
-Pelo terminal, navegue até a sua pasta de downloads e instale a versão baixada do vagrant:
+Baixe o vagrant do site de seu mantenedor, [www.vagrantup.com](https://www.vagrantup.com/downloads.html) e
+pelo terminal, navegue até a sua pasta de downloads e instale a versão baixada do vagrant:
 ```bash
 sudo dkpg -i NOME_DO_PACOTE_BAIXADO.db
 ```
