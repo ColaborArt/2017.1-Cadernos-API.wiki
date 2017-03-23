@@ -22,7 +22,7 @@ Este documento visa detalhar a configuração necessária para as tecnologias qu
 
 ### Organização, Responsabilidades e Interfaces
 
-O time de GPP será responsável por manter o ambiente de desenvolvimento de todos os membros do projeto.
+O time de GPP será responsável por manter o ambiente de desenvolvimento de todos os membros do time.
 
 ### Ferramentas, Ambiente e Infra-estrutura
 
