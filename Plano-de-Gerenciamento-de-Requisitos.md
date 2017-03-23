@@ -5,6 +5,7 @@
  | 21/03/2017 | 0.0.1  | Criação do documento            | Filipe Ribeiro |
  | 21/03/2017 | 0.0.2  | Adicionando Introdução          | Filipe Ribeiro |
  | 21/03/2017 | 0.0.3  | Adicionando Processo de Coleta  | Filipe Ribeiro |
+ | 22/03/2017 | 0.0.4  | Adicionando Rastreabilidade     | Filipe Ribeiro |
 
 
 ***
@@ -53,6 +54,25 @@ outras duas, algumas perguntas podem ser predefinidas baseadas nas elicitações
 realizadas anteriormente e há a possibilidade de criação de novas perguntas.
 
 ### 3. Gerenciamento de priorização e configuração dos requisitos
+
+A priorização de requisitos têm como objetivo apontar quais requisitos são os 
+mais cruciais no que se refere ao bom andamento do projeto, aqueles que possuem
+maior complexidade, maior valor para o cliente, que demandam maior esforço para 
+o desenvolvimento etc. Todas essas características devem ser levadas em conta 
+para o processo de priorização de requisitos.
+
+Com os requisitos já definidos e priorizados, se faz necessário a criação de uma
+forma de manter o rastreio de requisitos de modo que seja possível identificar 
+quais requisitos se comunicam entre si tendo como base a hierarquia de Problema ->
+Necessidade -> Característica -> Casos de uso, onde o requisito de mais alto grau
+de abstração é o Problema e os Casos de Uso podem ser considerados os de mais baixo
+grau hierárquico.
+
+Para estabelecer uma forma eficiente de rastreabilidade, foram criadas siglas
+para a já citada hierarquia de requisitos acompanhado de um identificador. Portanto
+o **Problema** será identificado como **P** as **Necessidades** como **N**, as **Características** 
+como **C** e os **Casos de Uso** como **UC**. Portanto um Caso de Uso 3 que é derivado
+de uma Característica 1, Necessidade 2 e do Problema 1, possui o identificador P1.N2.C1.UC3.
 
 ### 4. Matriz de Rastreabilidade
 
