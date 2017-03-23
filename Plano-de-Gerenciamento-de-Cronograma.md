@@ -34,7 +34,7 @@ Para a criação de qualquer cronograma, é necessário estimar quanto tempo ser
 
 ***
 
-*Estimativa do tempo = (otimista + pessimista + 4 * provável) / 6*
+**Estimativa do tempo = (otimista + pessimista + 4 * provável) / 6**
 
 ***
 
