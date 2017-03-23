@@ -28,4 +28,24 @@ A organização de projetos no LTC é feita manualmente, por meio de várias
 
 # Ferramentas e Estratégias de Comunicação
 
+## Comunicação interna
+A comunicação da equipe de desenvolvimento e de gerência será realizada através de reuniões presenciais previamente agendadas. O horário da reunião preferencialmente deve ser de 12 horas as 14 horas na Faculdade do Gama, uma vez que a equipe é composta de treze(13) pessoas que não possuem dedicação exclusiva para o projeto. Caso não seja possivel o agendamento para o horário recomendado, pede-se que haja uma avalição dos horários disponíveis de cada membro e que seja agendado para o horário onde a maioria possa participar. A tabela de horários dos envolvidos se encontra [aqui](https://docs.google.com/spreadsheets/d/1nv93Us0mGHGez1e6BYtks6c0S0uXOAf-SzuLRpCZMas/edit#gid=1164344471).
+
+## Comunicação com o cliente
+A comunicação com cliente será realizada com reuniões presenciais na sala BT 16 do prédio da Arte Cênicas da faculdade de Artes realizadas semanalmente as quintas-feiras as 19 horas. Além da comunicação virtual através de e-mail.
+
+## Ferramentas 
+A tabela abaixo informa as ferramentas utilizadas no meios de comunicação, versionamento e compartilhamento.
+
+|   Nome   |           Tipo          | Objetivo                                                                                                                                   |
+|:--------:|:-----------------------:|--------------------------------------------------------------------------------------------------------------------------------------------|
+|  Github  | Versionamento do código | Versionamento do código do produto, permite a contribuição de todos para o projeto                                                         |
+| Hangouts |       Comunicação       |  Reuniões não presenciais, discussões rápidas para a resolução de alguma dúvida ou problema, compartilhamento de tela e trabalho em grupo. |
+|   Drive  |     Compartilhamento    | Gerenciamento, controle e armazenamento de artefatos e informações do projeto.                                                             |
+|   Slack  |       Comunicação       | Comunicação interna, agendamento de reuniões, resolução de dúvidas                                                                         |
+|  Gantter |      Gerenciamento      | Controle do cronograma do projeto                                                                                                        |
+
+
+
 # Referências
+
