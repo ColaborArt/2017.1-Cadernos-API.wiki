@@ -9,7 +9,10 @@
 
 ## Summary
 
-1. [Box vagrant](#box-vagrant)
+1. [Vagrant e Virtualbox](#vagrant-e-virtualbox)
+    1. [Instalação do virtualbox](#instalação-do-virtualbox)
+    2. [Virtualbox 5](#virtualbox-5)
+2. [Box vagrant](#box-vagrant)
     1. [Instalação da box pronta para uso](#instala%C3%A7%C3%A3o-da-box-pronta-para-uso) 
     2. [Instalação manual do rails em uma box](#instala%C3%A7%C3%A3o-manual-do-rails-em-uma-box)
     3. [Utilizando a box](#utilizando-a-box)
@@ -32,11 +35,11 @@ Após instalado verifique a sua versão, caso ela seja menor que a 5, significa 
 
 ***ATENÇÂO*** siga esses passos a não ser que a sua versão seja inferior a 5.
 
-#### Desinstale a sua versão atual
+#### Desinstale a sua versão atual e instale a do site do mantenedor
 ```bash
 sudo apt-get remove virtualbox
 ```
-Baixe o pacote deb da sua distro: [www.virtualbox.org](#https://www.virtualbox.org/wiki/Linux_Downloads)
+Baixe o pacote deb da sua distro: ![www.virtualbox.org](#https://www.virtualbox.org/wiki/Linux_Downloads)
 
 Pelo terminal, navegue até a sua pasta de downloads e instale o pacote baixado:
 ```bash
