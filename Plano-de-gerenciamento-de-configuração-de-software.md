@@ -1,5 +1,3 @@
-# Plano de gerenciamento de configuração de software
-
 ## Histórico de Revisão
 
  | Data       | Versão | Modificação             | Autor          |
@@ -8,17 +6,26 @@
 
 ***
 
-# Introdução
+## Sumário
+1. [Ciclo de Vida do Projeto](#1-ciclo-de-vida-do-projeto)
+2. [Ciclo de Vida do Projeto](#2-ciclo-de-vida-do-projeto)
+    1. [Rational Unified Process](#21-rational-unified-process)
+    2. [Extreme Programming](#22-extreme-programming)
+3. [Base Line](#3-base-line)
+4. [Planos de Gerenciamento](#4-planos-de-gerenciamento)
+5. [Referências](#5-referências)
+
+## Introdução
 
 Este documento visa detalhar a configuração necessária para as tecnologias que serão utilizadas durante o desenvolvimento do projeto.
 
-# Gerenciamento de Configuração de Software
+## Gerenciamento de Configuração de Software
 
-## Organização, Responsabilidades e Interfaces
+### Organização, Responsabilidades e Interfaces
 
 O time de GPP será responsável por manter o ambiente de desenvolvimento de todos os membros do projeto.
 
-## Ferramentas, Ambiente e Infra-estrutura
+### Ferramentas, Ambiente e Infra-estrutura
 
 Nosso ambiente de desenvolvimento irá utilizar da ferramentas virtualbox e vagrant para manter um ambiente conciso entre todos os membros.
 
