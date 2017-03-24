@@ -24,3 +24,11 @@ Welcome to the 2017.1-Cadernos-API wiki!
 |     Victor Moura       |[@victorcmoura](https://github.com/victorcmoura)|
 |     Waysman Silva      |[@waysman](https://github.com/waysman)|
 
+## _Coaches_
+
+|     _Coaches_            |   Disciplina   |                      GitHub                              |
+|:------------------------:|:--------------:|:--------------------------------------------------------:|
+|       Igor Ribeiro       |      MDS       |[@igorribeiroduarte](https://github.com/igorribeiroduarte)|
+|     Jônnatas Lennon      |      GPP       |[@jonnatas](https://github.com/jonnatas)                  |
+
+igorribeiroduarte
