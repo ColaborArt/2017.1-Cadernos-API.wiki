@@ -26,9 +26,7 @@ Welcome to the 2017.1-Cadernos-API wiki!
 
 ## _Coaches_
 
-|     _Coaches_            |   Disciplina   |                      GitHub                              |
+|     _Coach_              |   Disciplina   |                      GitHub                              |
 |:------------------------:|:--------------:|:--------------------------------------------------------:|
 |       Igor Ribeiro       |      MDS       |[@igorribeiroduarte](https://github.com/igorribeiroduarte)|
 |     Jônnatas Lennon      |      GPP       |[@jonnatas](https://github.com/jonnatas)                  |
-
-igorribeiroduarte
