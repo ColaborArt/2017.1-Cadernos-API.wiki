@@ -78,7 +78,7 @@ Segundo Vargas (2014) o Plano de Gerenciamento de Riscos possibilita que a equip
 
 ### 3.3 Gráfico de probabilidade x impacto
 
-![](blob:http://imgur.com/7ffb7aee-a3af-4ba6-a1bc-6e0a5d96e0f5)
+![](http://i.imgur.com/sVcHZ3z.jpg)
 
 ## Frequência de avaliação dos riscos
 
