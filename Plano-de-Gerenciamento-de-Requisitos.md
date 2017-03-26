@@ -89,7 +89,7 @@ UC.1.2.3.4 -> User Case 1, da Necessidade 2, Característica 3, Problema 4
 
 ### 4. Matriz de Rastreabilidade
 
-### 5. Especificação de Requisitos
+### 5. Gerenciamento de Mudanças de Requisitos
 
 ### 6. Referências Bibliográficas
 
