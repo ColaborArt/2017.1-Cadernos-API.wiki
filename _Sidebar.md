@@ -28,5 +28,5 @@
 * :white_check_mark: [Documento de Visão](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Documento-de-Vis%C3%A3o)
 
 ## Casos de Uso
-* :white_check_mark: [#UC4 - Gerar E-book](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC04---Gerar-E-Book)
 * :white_check_mark: [#UC1 - Visualizar Caderno](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC01---Visualizar-Caderno)
+* :white_check_mark: [#UC4 - Gerar E-book](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC04---Gerar-E-Book)
