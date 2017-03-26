@@ -5,19 +5,28 @@
 
 ## Iteração 1
 
+### Finalidade
+
 Esse Plano de Iteração descreve os planos detalhados para a Iteração 1 do 
-projeto. Ao decorrer dessa iteração, o objetivo do projeto focará no entendimento
+projeto que cobre a fase de Iniciação do RUP. Ao decorrer dessa iteração, o objetivo do projeto focará no entendimento
 do mesmo pelos _stakeholders_ para que todos possuam uma visão similar do que será
 produzido, os meios de comunicações serão definidos assim como o andamento do
 projeto em geral e podem ser conferidos no [Plano de Gerência de Comunicação](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
 
-### Finalidade
-
-
-
 ### Escopo 
 
-
+O Plano de Iteração 1 insere-se ao contexto do projeto **Cadernos**.
+Este documento será utilizado pelos Gerentes de Projetos e pela equipe do projeto.
+Nesse ponto do projeto os principais objetivos estão divididos entre:
+  * **Definir o tema**: o tema a ser trabalhado durante o semestre deve estar fixado
+dentro das expectativas de todos os envolvidos no processo criativo;
+  * **Preparar treinamentos**: Com isso espera-se que a equipe tenha conhecimento
+suficiente para começar o projeto sem grandes dificuldades. Esse treinamento Envolve
+desde temas relacionados a tecnologia de trabalho, até mesmo dicas para elaboração
+de documentos como especificação de caso de uso e dovumento de visão.
+  * **Definir custos e riscos**: Nessa Atividade espera-se definir de forma eficiente
+os possíveis riscos que o projeto apresenta bem como seus custos que vão desde equipamentos
+até mesmo custo de horas trabalhadas por alunos de graduação.
 
 ## Plano 
 
