@@ -42,10 +42,16 @@ Uma máquina virtual será criada por GPP para distribuir entre todos os membros
 O nosso ambiente de homologação será lançado na plataforma [heroku](https://www.heroku.com).
 
 ## 3. Git e Github
+
 ### 3.1. Repositório do projeto
 Será utilizado para repositório remoto o github, junto com a wiki do projeto.
+
 ### 3.2. Política de branch
-Para cada evolução do código, deverá ser criado uma branch cujo nome descreva a intenção da branch, portanto devem ser usados nomes como: <feature_01>, <refactor_feat_01> ou algo que descreva o que está sendo alterado. Ao final da branch, com as devidas modificações, deve-se realizar um "pull request" para a branch master. 
+
+Para cada evolução do código, deverá ser criado uma branch cujo nome descreva a intenção da branch, portanto devem ser usados nomes como: <feature_01>, <refactor_feat_01> ou algo que descreva o que está sendo alterado. Ao final da branch, com as devidas modificações, deve-se realizar um "pull request" para a branch <homologacao>.
+
+Quando o [Travis](#5-travis) sinalizar que a build da branch de <homologacao> estiver passando, então a branch <master> será atualizada com o conteúdo de <homologacao>.
+
 ### 3.3. Commits
 
 Para realização de commits é importante que se tenha um author, em caso de um ou mais participantes, deve-se usar a flag `--author` para que seja descrito todos colaboradores envolvidos. 
