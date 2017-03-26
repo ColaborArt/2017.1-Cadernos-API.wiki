@@ -51,6 +51,7 @@ O custo de cada estudante, de acordo com o [relatório](http://www.dpo.unb.br/in
 Essa média é proveniente da média simples dos dados dos anos de 2009 à 2015, conforme tabela abaixo.
 
 Tabela em valores de R$ 1.000,00 reais
+
 | Cursos por Instituto ou Faculdade | 2009  | 2010  | 2011  | 2012  | 2013  | 2014  | 2015  |
 |-----------------------------------|-------|-------|-------|-------|-------|-------|-------|
 | FGA                               | 14,09 | 12,30 | 13,00 | 12,47 | 14,74 | 14,61 | 11,02 |
@@ -78,6 +79,7 @@ Totalizando um valor de **R$ 1,171.20** pelo serviço de consultoria.
 O projeto também conta com um aluno de design da Universidade de Brasília. 
 
 Tabela em valores de R$ 1.000,00 reais
+
 | Cursos por Instituto ou Faculdade | 2009  | 2010  | 2011  | 2012  | 2013  | 2014  | 2015  |
 |-----------------------------------|-------|-------|-------|-------|-------|-------|-------|
 | IdA                               | 15,09 | 18,90 | 17,66 | 14,18 | 17,67 | 14,18 | 12,13 |
@@ -92,11 +94,24 @@ Portanto o valor da hora do aluno de design é de `R$ 26,20`. Tendo por base que
 
 O valor do design será de **R$ 1.257,60**
 
-De acordo com o relatório de gestão da UnB de 2015, o custo, por hora, de um aluno da UnB graduando em Engenharia de Software é de R$ 15,30. Esse valor foi obtido a partir do custo por ano de um aluno de Engenharia do Campus UnB Gama (R$ 11.020,00) dividido pelo tempo médio gasto por aluno, tendo em vista o número médio de créditos por ano (48 créditos x 15 horas por crédito). O trabalho semanal estimado em horas na primeira release é de 15 horas por integrante da equipe de desenvolvimento e 12 horas por integrante da equipe de gerência, na segunda release é de 10 horas por integrante da equipe de desenvolvimento e de gerência. Em ambos os períodos de desenvolvimento, o trabalho semanal estimado é de 2 horas por coach (tempo semanal estimado de uma monitoria da UnB).
+### Equipamentos
 
-O custo dos equipamentos foi estimado em R$ 2.000,00 para cada computador pessoal da equipe capaz de executar as ferramentas de desenvolvimento - estas, gratuitas. O custo de internet foi estimado de acordo com um plano de Banda Larga de 15 Mb.
+O custo dos equipamentos foi estimado em R$ 1.500,00 para cada computador pessoal da equipe. Uma vez que o projeto é composto por 14 pessoas(5 gerência, 7 desenvolvimento, 1 design), temos que o custo de equipamento é de **R$ 21.000,00**
 
-Assim sendo, os custos totais são apresentados na tabela abaixo.
+#### Custos Geral
+
+O custo geral do projeto é composto portando pela soma dos valores de recursos humanos com os custo de equipamento conforme a tabela abaixo.
+
+| Origem                               | Valor        |
+|--------------------------------------|--------------|
+| Equipe de Desenvolvimento e Gerência | R$ 38.064,00 |
+| Consultoria                          | R$ 1,171.20  |
+| Equipe de Design                     | R$ 1.257,60  |
+| Equipamentos                         | R$ 21.000,00 |
+| Total                                | *R$ 60.322,77* |
+
+Totalizando uma valor de **R$ 60.322,77**
+
 
 ## Entregáveis Do Projeto
 Os entregáveis do projeto são baseados na Estrutura Analítica do Projeto(EAP) presente abaixo.
