@@ -53,6 +53,9 @@ Serão realizadas entrevistas mistas, pois como esta técnica será combinada co
 outras duas, algumas perguntas podem ser predefinidas baseadas nas elicitações 
 realizadas anteriormente e há a possibilidade de criação de novas perguntas.
 
+Brainstorming é uma técnica para geração de idéias. Ela consiste em uma ou várias reuniões que permitem que as pessoas sugiram e explorem idéias (BEDANI, 2008).  Essa técnica será utilizada em conjunto com a entrevista.
+
+
 ### 3. Gerenciamento de priorização e configuração dos requisitos
 
 A priorização de requisitos têm como objetivo apontar quais requisitos são os 
@@ -83,4 +86,7 @@ de uma Característica 1, Necessidade 2 e do Problema 1, possui o identificador 
 * FALBO, R. A. Engenharia de Requisitos: Notas de Aula. UFES - Universidade Federal do Espírito Santo. 2012.
 
 * SOMMERVILLE, I. Engenharia de Software, 8ª. edição. Capítulo 7. 2007.
+
+* BEDANI, Janaína. Revista engenharia de software Edição nº 2. Rio de Janeiro; 2009. Intodução a abordagens de identificação de requisitos. p 54-58.
+
 
