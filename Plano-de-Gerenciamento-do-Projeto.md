@@ -67,16 +67,15 @@ Dentre as boas práticas do XP, estão:
 
 ## 3. Base Line
 
- O projeto Caderno terá um foco maior em dispositivos móveis mas já planejando o seu crescimento e uma possível plataforma web e/ou desktop para o mesmo, este utilizara de uma API que irá possibilitar o seu crescimento independente de plataforma. Devido ao tempo dado durante as disciplinas de GPP/MDS será dado um maior foco na API e uma aplicação mobile.
+ O projeto Caderno terá um foco maior em dispositivos móveis, mas já planejando o seu crescimento e uma possível plataforma web e/ou desktop para o mesmo, este utilizara de uma API que irá possibilitar o seu crescimento independente de plataforma. Devido ao tempo dado durante as disciplinas de GPP/MDS será dado um maior foco na API e uma aplicação mobile.
 
-![Base line 0.0.1](http://i.imgur.com/PXToza1.png)
 
 ## 4. Planos de Gerenciamento
 
 Os planos de gerenciamento que serão utilizados nesse projeto são:
 
 * [Plano de gerenciamento de escopo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
-* Plano de gerenciamento de riscos
+* [Plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Risco)
 * Plano de gerenciamento de custos
 * [Plano de gerenciamento de requisitos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Requisitos)
 * Plano de gerenciamento de comunicação
