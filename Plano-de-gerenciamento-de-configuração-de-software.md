@@ -21,6 +21,7 @@
    4. [Política de aprovação de código](#34-política-de-aprovação-de-código)
 4. [Heroku](#4-heroku)
 5. [Travis](#5-travis)
+6. [Box vagrant](#6-box-vagrant)
 
 ## 1. Introdução
 
@@ -70,3 +71,7 @@ Para deploy em um ambiente de homologação, será utilizado o serviço [Heroku]
 ## 5. Travis
 
 Para teste contínuo da aplicação será utilizado o [travis-ci](https://travis-ci.org/), que conta com uma ferramenta em nuvem para acusar qualquer falha em commit.
+
+## 6. Box vagrant
+
+Como dito no tópico [Ambiente e Infra-estrutura](#22-ambiente-e-infra-estrutura) será utilizada uma box vagrant para o ambiente de desenvolvimento. Os passos necessários para a sua utilização estão descritos no nosso documento [Configuração Ambiente Dev](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Configuracao-Ambiente-Dev)
