@@ -38,11 +38,7 @@ De forma geral, os maiores ricos do cumprimento do projeto são o conhecimento t
 * Greve da Universidade de Brasília
 
 ### Riscos Externos
-
-
-Em relação a recursos externos ao desenvolvimento do aplicativo, há o risco de os recursos necessários para a confecção de dispositivos auxiliares ao projeto (tais como placas de QR Codes para a trilha) não serem disponibilizados, impossibilitando, assim, a utilização do aplicativo.
-
-Outro risco está no fato de que o desenvolvimento para Android é algo novo para todos os membros da equipe, podendo trazer dificuldade à produção da aplicação.
+Os maiores ricos externos à equipe de desenvolvimento/gerência do projeto são a alta expectativa do cliente em relação ao produto gerado, e o nível de dificuldade das funcionalidades desejadas. Outro ponto é a necessidade de um volume de armazenamento de dados muito elevado, uma vez que o LTM produz cerca de 7 teras de conteúdo.
 
 # Custos
 
