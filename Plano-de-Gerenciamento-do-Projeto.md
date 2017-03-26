@@ -18,6 +18,8 @@
     1. [Rational Unified Process](#21-rational-unified-process)
     2. [Extreme Programming](#22-extreme-programming)
 3. [Base Line](#3-base-line)
+    1. [Cronograma do projeto](#31-cronograma-do-projeto)
+    2. [Estrutura Analítica do Projeto](32-estrutura-analítica-do-projeto)
 4. [Planos de Gerenciamento](#4-planos-de-gerenciamento)
 5. [Referências](#5-referências)
 
