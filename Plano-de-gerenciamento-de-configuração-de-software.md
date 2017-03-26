@@ -5,7 +5,7 @@
  | 23/03/2017 | 0.0.1  | Criação do documento    | Fábio Teixeira |
  | 23/03/2017 | 0.0.2  | Introdução e Gerenciamento de Configuração | Fábio Teixeira |
  | 25/03/2017 | 0.0.3  | Git e Github | Phelipe Wener |
- | 26/03/2017 | 0.1.0  | Heroku  e Travis | Fábio Teixeira |
+ | 26/03/2017 | 0.1.0  | Heroku, Travis e box vagrant | Fábio Teixeira |
 
 ***
 
