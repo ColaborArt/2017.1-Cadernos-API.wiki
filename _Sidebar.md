@@ -29,4 +29,5 @@
 
 ## Casos de Uso
 * :white_check_mark: [#UC1 - Visualizar Caderno](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC01---Visualizar-Caderno)
+* :white_check_mark: [#UC2 - Manter atividade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC02---Manter-Atividade)
 * :white_check_mark: [#UC4 - Gerar E-book](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC04---Gerar-E-Book)
