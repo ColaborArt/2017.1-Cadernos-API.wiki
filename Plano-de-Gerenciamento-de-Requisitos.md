@@ -72,22 +72,20 @@ de abstração é o Problema e os Casos de Uso podem ser considerados os de mais
 grau hierárquico.
 
 Para estabelecer uma forma eficiente de rastreabilidade, foram criadas siglas
-para a já citada hierarquia de requisitos acompanhado de um identificador. Portanto
-o **Problema** será identificado como **P** as **Necessidades** como **N**, as **Características** 
+para a já citada hierarquia de requisitos acompanhado de um identificador. Portanto as 
+**Necessidades** serão identificadas como **N**, as **Características** 
 como **C** e os **Casos de Uso** como **UC**.
 
 Para gerenciar a rastreabilidade dos requisitos, vamos utilizar os seguintes padrões de código:
 
-* Problema [Px]
-* Necessidade [Nx.y]
-* Características [Cx.y.z]
-* Casos de uso [UCx.y.z.p]
+* Necessidade [Nx]
+* Características [Cy]
+* Casos de uso [UCz]
 
-Tal que (x, y, z, p) representa o código do requisito ou seu(s) pai(s) na hierarquia, por exemplo:
-
-UC.1.2.3.4 -> User Case 1, da Necessidade 2, Característica 3, Problema 4
+Tal que (x, y, z) representa o código do requisito.
 
 ### 4. Matriz de Rastreabilidade
+A matriz de rastrabilidade de requisitos é uma tabela que liga os requisitos de produto desde as suas origens até as entregas que os satisfazem(PMI, 2013).
 
 ### 5. Gerenciamento de Mudanças de Requisitos
 
@@ -99,4 +97,5 @@ UC.1.2.3.4 -> User Case 1, da Necessidade 2, Característica 3, Problema 4
 
 * BEDANI, Janaína. Revista engenharia de software Edição nº 2. Rio de Janeiro; 2009. Intodução a abordagens de identificação de requisitos. p 54-58.
 
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a.ed. EUA: Project Management Institute, 2013. Program evaluation and review technique. (2017, March 1).
 
