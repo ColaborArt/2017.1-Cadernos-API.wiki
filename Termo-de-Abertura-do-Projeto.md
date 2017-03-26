@@ -45,7 +45,7 @@ Os maiores ricos externos à equipe de desenvolvimento/gerência do projeto são
 ## Entregáveis Do Projeto
 Os entregáveis do projeto são baseados na Estrutura Analítica do Projeto(EAP) presente abaixo.
 
-
+![](./images/eap.png)
 
 ## Envolvidos
 ### Laboratório Transdisciplinar de Cenografia
