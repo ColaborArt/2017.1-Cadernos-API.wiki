@@ -5,6 +5,7 @@
 | 20/03/2017 | 0.0.1  |        Criação do documento     | Filipe Ribeiro |
 | 23/03/2017 | 0.1.0  |        Adição das ferramentas   | Filipe Ribeiro |
 | 24/03/2017 | 0.1.1  |  Refatorando comunicação interna| Filipe Ribeiro |
+| 26/03/2017 | 0.1.2  | Correção ortográfica| Gabriel Araújo |
 
 
 ***
@@ -18,7 +19,7 @@ desenvolvimento e gerência, assim como o cliente interessado na produção do s
 
 ## 2. Introdução
 
-O Plano de Gerenciamento de Comunicação têm vêm para garantir que todos os interessados
+O Plano de Gerenciamento de Comunicação vêm para garantir que todos os interessados
 no bom andamento do projeto estejam alinhados em relação as espectativas do projeto,
 tarefas, responsabilidades, tomadas de decisões e planejamento.
 
