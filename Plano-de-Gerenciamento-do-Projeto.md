@@ -6,7 +6,7 @@
 | :---------:|:------:|:------------------------|:---------------|
 | 15/03/2017 | 0.0.1  | Criação do documento    | Fábio Teixeira |
 | 19/03/2017 | 0.1.0  | Adição de Ciclo de Vida e Planos de Gerenciamento | Fábio Teixeira |
-| 20/03/2017 | 0.1.1  | Adição de baseline (em andamento) | Fábio Teixeira |
+| 20/03/2017 | 0.1.1  | Adição de baseline | Fábio Teixeira |
 | 23/03/2017 | 0.1.2  | Links para os planos | Fábio Teixeira |
 
 
@@ -69,6 +69,13 @@ Dentre as boas práticas do XP, estão:
 
  O projeto Caderno terá um foco maior em dispositivos móveis, mas já planejando o seu crescimento e uma possível plataforma web e/ou desktop para o mesmo, este utilizara de uma API que irá possibilitar o seu crescimento independente de plataforma. Devido ao tempo dado durante as disciplinas de GPP/MDS será dado um maior foco na API e uma aplicação mobile.
 
+### 3.1 Cronograma do projeto
+
+O cronograma do projeto está disponível no seguinte link: [Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Cronograma)
+
+### 3.2 Estrutura Analítica do Projeto
+
+Todas as versões podem ser encontradas no seguinte link: [Estrutura Analítica de Projeto (EAP)](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Estrutura-Anal%C3%ADtica-de-Projeto-(EAP))
 
 ## 4. Planos de Gerenciamento
 
