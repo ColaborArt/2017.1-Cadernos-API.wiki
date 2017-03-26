@@ -28,7 +28,21 @@ A seguir são apresentadas as premissas do projeto Cidade Democrática:
 * A plataforma _Cadernos_ fornecerá uma ferramenta de busca eficaz do artefatos desenvolvidos pelo LTM
 * A plataforma _Cadernos_ fornecerá, de forma prática, o caderno com os artefatos gerados no desenvolvimento do projeto
 
-# Restrições e Riscos
+## Restrições e Riscos
+
+### Riscos Internos
+De forma geral, os maiores ricos do cumprimento do projeto são o conhecimento tecnológico, uma vez que a maioria dos integrantes do projeto são alunos do quarto período do curso de Engenharia de Software, e o prazo para a entrega. Outros riscos gerais são listados a seguir: 
+
+* Desistência de algum membro da disciplina
+* Desmotivação de algum membro do projeto
+* Greve da Universidade de Brasília
+
+### Riscos Externos
+
+
+Em relação a recursos externos ao desenvolvimento do aplicativo, há o risco de os recursos necessários para a confecção de dispositivos auxiliares ao projeto (tais como placas de QR Codes para a trilha) não serem disponibilizados, impossibilitando, assim, a utilização do aplicativo.
+
+Outro risco está no fato de que o desenvolvimento para Android é algo novo para todos os membros da equipe, podendo trazer dificuldade à produção da aplicação.
 
 # Custos
 
