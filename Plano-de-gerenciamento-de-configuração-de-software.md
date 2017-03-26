@@ -20,11 +20,11 @@
 4. Heroku
 5. Travis
 
-## 1. [Introdução]
+## 1. Introdução
 
 Este documento visa detalhar a configuração necessária para as tecnologias que serão utilizadas durante o desenvolvimento do projeto.
 
-## 2. [Gerenciamento de Configuração de Software]
+## 2. Gerenciamento de Configuração de Software
 
 ### 2.1. Organização, Responsabilidades e Interfaces
 
