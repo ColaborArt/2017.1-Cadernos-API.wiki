@@ -74,8 +74,18 @@ grau hierárquico.
 Para estabelecer uma forma eficiente de rastreabilidade, foram criadas siglas
 para a já citada hierarquia de requisitos acompanhado de um identificador. Portanto
 o **Problema** será identificado como **P** as **Necessidades** como **N**, as **Características** 
-como **C** e os **Casos de Uso** como **UC**. Portanto um Caso de Uso 3 que é derivado
-de uma Característica 1, Necessidade 2 e do Problema 1, possui o identificador P1.N2.C1.UC3.
+como **C** e os **Casos de Uso** como **UC**.
+
+Para gerenciar a rastreabilidade dos requisitos, vamos utilizar os seguintes padrões de código:
+
+* Problema [Px]
+* Necessidade [Nx.y]
+* Características [Cx.y.z]
+* Casos de uso [UCx.y.z.p]
+
+Tal que (x, y, z, p) representa o código do requisito ou seu(s) pai(s) na hierarquia, por exemplo:
+
+UC.1.2.3.4 -> User Case 1, da Necessidade 2, Característica 3, Problema 4
 
 ### 4. Matriz de Rastreabilidade
 
