@@ -10,15 +10,15 @@
 ***
 
 ## Sumário
-1. [Introdução] (#1-introdução)
-2. [Gerenciamento de Configuração de Software] (#2-gerenciamento-de-configuração-de-software)
-   1. [Organização, Responsabilidades e Interfaces] (#21-organização-responsabilidades-e-interfaces)
-   2. [Ambiente e Infra-estrutura] (#22-ambiente-e-infra-estrutura)
-3. [Git e Github] (#3-git-e-github)
+1. [Introdução](#1-introdução)
+2. [Gerenciamento de Configuração de Software](#2-gerenciamento-de-configuração-de-software)
+   1. [Organização, Responsabilidades e Interfaces](#21-organização-responsabilidades-e-interfaces)
+   2. [Ambiente e Infra-estrutura](#22-ambiente-e-infra-estrutura)
+3. [Git e Github](#3-git-e-github)
    1. [Repositório do projeto](#31-repositório-do-projeto)
    2. [Política de branch](#32-política-de-branch)
    3. [Commits](#33-commits)
-   4. [Política de aprovação de código] (#34-política-de-aprovação-de-código)
+   4. [Política de aprovação de código](#34-política-de-aprovação-de-código)
 4. [Heroku](#4-heroku)
 5. [Travis](#5-travis)
 
