@@ -94,9 +94,13 @@ Portanto o valor da hora do aluno de design é de `R$ 26,20`. Tendo por base que
 
 O valor do design será de **R$ 1.257,60**
 
-### Equipamentos
+#### Equipamentos
 
-O custo dos equipamentos foi estimado em R$ 1.500,00 para cada computador pessoal da equipe. Uma vez que o projeto é composto por 14 pessoas(5 gerência, 7 desenvolvimento, 1 design), temos que o custo de equipamento é de **R$ 21.000,00**
+O custo dos equipamentos foi estimado em R$ 2.500,00 para cada os computadores pessoal de 12 integrantes e de R$ 9.000,00 para dois integrantes que possuem um Macbook Pro. Totalizando um valor de ** R$ 48.000,00 **
+
+#### Acesso à internet
+
+O custo do acesso à internet é baseado em um plano de 25mb de R$ 90,00 por integrante do grupo. Portanto o valor total do gasto com internet é de **R$ 1.260,00**.
 
 #### Custos Geral
 
@@ -107,10 +111,11 @@ O custo geral do projeto é composto portando pela soma dos valores de recursos 
 | Equipe de Desenvolvimento e Gerência | R$ 38.064,00 |
 | Consultoria                          | R$ 1,171.20  |
 | Equipe de Design                     | R$ 1.257,60  |
-| Equipamentos                         | R$ 21.000,00 |
-| Total                                | *R$ 60.322,77* |
+| Equipamentos                         | R$ 48.000,00 |
+|Acesso à internet| R$ 1.260,00|
+| Total                                | **R$ 89.752,80 ** |
 
-Totalizando uma valor de **R$ 60.322,77**
+Totalizando uma valor de **R$ 89.752,80**
 
 
 ## Entregáveis Do Projeto
