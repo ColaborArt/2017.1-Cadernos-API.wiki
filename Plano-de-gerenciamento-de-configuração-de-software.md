@@ -10,27 +10,63 @@
 ## Sumário
 1. [Introdução](#introdução)
 2. [Gerenciamento de Configuração de Software](#gerenciamento-de-configuração-de-software)
-    1. [Organização, Responsabilidades e Interfaces](#organização-responsabilidades-e-interfaces)
-    2. [Ferramentas, Ambiente e Infra-estrutura](#ferramentas-ambiente-e-infra-estrutura)
+    2.1. [Organização, Responsabilidades e Interfaces](#organização-responsabilidades-e-interfaces)
+    2.2. [Ambiente e Infra-estrutura](#ferramentas-ambiente-e-infra-estrutura)
+3. Git e Github
+       3.1. Repositório do projeto
+       3.2. Política de branch
+       3.3. Commits
+       3.4. Política de aprovação de código
+4. Heroku
+5. Travis
 
 
-## Introdução
+
+## 1. Introdução
 
 Este documento visa detalhar a configuração necessária para as tecnologias que serão utilizadas durante o desenvolvimento do projeto.
 
-## Gerenciamento de Configuração de Software
+## 2. Gerenciamento de Configuração de Software
 
-### Organização, Responsabilidades e Interfaces
+### 2.1. Organização, Responsabilidades e Interfaces
 
 O time de GPP será responsável por manter o ambiente de desenvolvimento de todos os membros do time.
 
-### Ferramentas, Ambiente e Infra-estrutura
+### 2.2. Ambiente e Infra-estrutura
 
-Nosso ambiente de desenvolvimento irá utilizar da ferramentas virtualbox e vagrant para manter um ambiente conciso entre todos os membros.
+Nosso ambiente de desenvolvimento será utilizado virtualização para manter um ambiente conciso e uniforme entre todos os membros.
 
-Uma box vagrant será criada por GPP para distribuir entre todos os membros um ambiente pronto para uso e de fácil gerenciamento. Essa box será armazenada em uma nuvem de de boxes vagrant, a [atlas.hashicorp.com](https://atlas.hashicorp.com/boxes/search).
+Uma máquina virtual será criada por GPP para distribuir entre todos os membros um ambiente pronto para uso e de fácil gerenciamento. Essa box será armazenada em uma nuvem de de boxes vagrant, a [atlas.hashicorp.com](https://atlas.hashicorp.com/boxes/search).
 
 O nosso ambiente de homologação será lançado na plataforma [heroku](https://www.heroku.com).
 
-Durante o desenvolvimento, iremos utilizar de uma ferramente de integração contínua, o [Travis CI](https://travis-ci.org/)
+## 3. Git e Github
+### 3.1. Repositório do projeto
+Será utilizado para repositório remoto o github, junto com a wiki do projeto.
+### 3.2. Política de branch
+Para cada evolução do código, deverá ser criado uma branch cujo nome descreva a intenção da branch, portanto devem ser usados nomes como: <feature_01>, <refactor_feat_01> ou algo que descreva o que está sendo alterado. Ao final da branch, com as devidas modificações, deve-se realizar um "pull request" para a branch master. 
+### 3.3. Commits
 
+Para realização de commits é importante que se tenha um author, em caso de um ou mais participantes, deve-se usar a flag `--author` para que seja descrito todos colaboradores envolvidos. 
+
+Toda mensagem de commit deve ser em inglês, tal que seja possível a compreensão do projeto em vários países.
+
+### 3.4. Política de aprovação de código
+Para um "pull request" ser aceito, deve-se atender aos seguintes critérios:
+
+* Coesão com a folha de estilo
+* Nenhum teste em falha
+* Testes da evolução implementados
+* Boas práticas em débito
+
+Caso algum destes tópicos estejam falhando, um gerente de projeto irá comentar os pontos a aperfeiçoar.
+
+**Pull request** - É um recurso do github que permite aos outros visualizarem as alterações feitas em determinada branch, para que se possa compreender as modificações, bem como discutir melhoras.
+
+## 4. Heroku
+
+Para deploy em um ambiente de homologação, será utilizado o serviço [Heroku](https://www.heroku.com/).
+
+## 5. Travis
+
+Para teste contínuo da aplicação será utilizado o [travis-ci](https://travis-ci.org/), que conta com uma ferramenta em nuvem para acusar qualquer falha em commit.
