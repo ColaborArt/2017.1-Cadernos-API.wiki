@@ -3,6 +3,8 @@
 
 * :ballot_box_with_check: [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Termo-de-Abertura-do-Projeto)
 
+* :ballot_box_with_check: [Plano de Iteração](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Itera%C3%A7%C3%A3o)
+
 ## Planos de Projeto
 
 * :white_check_mark: [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
@@ -20,8 +22,6 @@
 * :ballot_box_with_check: [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Requisitos)
 
 * :white_check_mark: [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Risco)
-
-* :ballot_box_with_check: [Plano de Iteração](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Itera%C3%A7%C3%A3o)
 
 ## Artefatos de Desenvolvimento
 
