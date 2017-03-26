@@ -44,11 +44,39 @@ Os maiores ricos externos à equipe de desenvolvimento/gerência do projeto são
 
 # Entregáveis Do Projeto
 
-# Envolvidos
+## Envolvidos
+### Laboratório Transdisciplinar de Cenografia
+O Laboratório Transdisciplinar de Cenografia é o cliente do projeto e tem como envolvidos no projeto as pessoas listadas abaixo. 
 
-## Laboratório Transdisciplinar de Cenografia
-## Equipe de Gerência
-## Equipe de Desenvolvimento
+| Envolvidos             |                                Papel                                        |
+| :---------------------:|:---------------------------------------------------------------------------------:|
+| Professora Sonia Paiva | Principal representante do LTM|
+| Rafael                 | Design do projeto e representante do LTM|
+
+### Equipe de Gerência
+Equipe responsável por gerência o projeto tanto na implementação quando no alinhamento das necessidades do cliente com aquilino que será desenvolvido.
+
+| Envolvidos             |
+| :---------------------:|
+| Eduardo Castro | 
+| Fabio Teixeira|          
+|Filipe Ribeiro|
+|Gabriel Araújo|
+|Phelipe Wener|
+
+
+### Equipe de Desenvolvimento
+Equipe responsável pela implementação do projeto
+
+| Envolvidos             |
+| :---------------------:|
+| Daniel Oda| 
+| Geovanne Saraiva|          
+|Lucas Midlhey|
+|Renato Valério|
+| Victor Moura	|
+|Victor Moura|
+|Waysman Silva|
 
 # Ferramentas e Estratégias de Comunicação
 
