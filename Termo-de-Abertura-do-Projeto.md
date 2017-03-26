@@ -96,7 +96,7 @@ O valor do design será de **R$ 1.257,60**
 
 #### Equipamentos
 
-O custo dos equipamentos foi estimado em R$ 2.500,00 para cada os computadores pessoal de 12 integrantes e de R$ 9.000,00 para dois integrantes que possuem um Macbook Pro. Totalizando um valor de ** R$ 48.000,00 **
+O custo dos equipamentos foi estimado em R$ 2.500,00 para cada os computadores pessoal de 12 integrantes e de R$ 9.000,00 para dois integrantes que possuem um Macbook Pro. Totalizando um valor de **R$ 48.000,00**
 
 #### Acesso à internet
 
@@ -113,7 +113,7 @@ O custo geral do projeto é composto portando pela soma dos valores de recursos 
 | Equipe de Design                     | R$ 1.257,60  |
 | Equipamentos                         | R$ 48.000,00 |
 |Acesso à internet| R$ 1.260,00|
-| Total                                | **R$ 89.752,80 ** |
+| Total                                | R$ 89.752,80 |
 
 Totalizando uma valor de **R$ 89.752,80**
 
