@@ -53,6 +53,9 @@ Serão realizadas entrevistas mistas, pois como esta técnica será combinada co
 outras duas, algumas perguntas podem ser predefinidas baseadas nas elicitações 
 realizadas anteriormente e há a possibilidade de criação de novas perguntas.
 
+Brainstorming é uma técnica para geração de idéias. Ela consiste em uma ou várias reuniões que permitem que as pessoas sugiram e explorem idéias (BEDANI, 2008).  Essa técnica será utilizada em conjunto com a entrevista.
+
+
 ### 3. Gerenciamento de priorização e configuração dos requisitos
 
 A priorização de requisitos têm como objetivo apontar quais requisitos são os 
@@ -71,8 +74,18 @@ grau hierárquico.
 Para estabelecer uma forma eficiente de rastreabilidade, foram criadas siglas
 para a já citada hierarquia de requisitos acompanhado de um identificador. Portanto
 o **Problema** será identificado como **P** as **Necessidades** como **N**, as **Características** 
-como **C** e os **Casos de Uso** como **UC**. Portanto um Caso de Uso 3 que é derivado
-de uma Característica 1, Necessidade 2 e do Problema 1, possui o identificador P1.N2.C1.UC3.
+como **C** e os **Casos de Uso** como **UC**.
+
+Para gerenciar a rastreabilidade dos requisitos, vamos utilizar os seguintes padrões de código:
+
+* Problema [Px]
+* Necessidade [Nx.y]
+* Características [Cx.y.z]
+* Casos de uso [UCx.y.z.p]
+
+Tal que (x, y, z, p) representa o código do requisito ou seu(s) pai(s) na hierarquia, por exemplo:
+
+UC.1.2.3.4 -> User Case 1, da Necessidade 2, Característica 3, Problema 4
 
 ### 4. Matriz de Rastreabilidade
 
@@ -83,4 +96,7 @@ de uma Característica 1, Necessidade 2 e do Problema 1, possui o identificador 
 * FALBO, R. A. Engenharia de Requisitos: Notas de Aula. UFES - Universidade Federal do Espírito Santo. 2012.
 
 * SOMMERVILLE, I. Engenharia de Software, 8ª. edição. Capítulo 7. 2007.
+
+* BEDANI, Janaína. Revista engenharia de software Edição nº 2. Rio de Janeiro; 2009. Intodução a abordagens de identificação de requisitos. p 54-58.
+
 

@@ -4,21 +4,24 @@
  | :---------:|:------:|:------------------------|:---------------| 
  | 23/03/2017 | 0.0.1  | Criação do documento    | Fábio Teixeira |
  | 23/03/2017 | 0.0.2  | Introdução e Gerenciamento de Configuração | Fábio Teixeira |
+ | 25/03/2017 | 0.0.3  | Git e Github | Phelipe Wener |
+ | 26/03/2017 | 0.1.0  | Heroku, Travis e box vagrant | Fábio Teixeira |
 
 ***
 
 ## Sumário
-1. Introdução
-2. Gerenciamento de Configuração de Software
-   1. Organização, Responsabilidades e Interfaces
-   2. Ambiente e Infra-estrutura
-3. Git e Github
-   1. Repositório do projeto
-   2. Política de branch
-   3. Commits
-   4. Política de aprovaço de código
-4. Heroku
-5. Travis
+1. [Introdução](#1-introdução)
+2. [Gerenciamento de Configuração de Software](#2-gerenciamento-de-configuração-de-software)
+   1. [Organização, Responsabilidades e Interfaces](#21-organização-responsabilidades-e-interfaces)
+   2. [Ambiente e Infra-estrutura](#22-ambiente-e-infra-estrutura)
+3. [Git e Github](#3-git-e-github)
+   1. [Repositório do projeto](#31-repositório-do-projeto)
+   2. [Política de branch](#32-política-de-branch)
+   3. [Commits](#33-commits)
+   4. [Política de aprovação de código](#34-política-de-aprovação-de-código)
+4. [Heroku](#4-heroku)
+5. [Travis](#5-travis)
+6. [Box vagrant](#6-box-vagrant)
 
 ## 1. Introdução
 
@@ -68,3 +71,7 @@ Para deploy em um ambiente de homologação, será utilizado o serviço [Heroku]
 ## 5. Travis
 
 Para teste contínuo da aplicação será utilizado o [travis-ci](https://travis-ci.org/), que conta com uma ferramenta em nuvem para acusar qualquer falha em commit.
+
+## 6. Box vagrant
+
+Como dito no tópico [Ambiente e Infra-estrutura](#22-ambiente-e-infra-estrutura) será utilizada uma box vagrant para o ambiente de desenvolvimento. Os passos necessários para a sua utilização estão descritos no nosso documento [Configuração Ambiente Dev](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Configuracao-Ambiente-Dev)
