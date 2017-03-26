@@ -30,15 +30,21 @@ até mesmo custo de horas trabalhadas por alunos de graduação.
 
 ## Plano 
 
-
+A Primeira Iteração ocorreu dos dias 07/03 até 24/03 tendo como foco o entendimento 
+do problema, estruturação da equipe e levantamento das necessidades dos envolvidos.
 
 ### Tarefas da Iteração 
 
-
+![](./images/iteracao1.png)
 
 ## Artefatos Gerados na Iteração
 
-
+* [**Termo de Abertura**](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Termo-de-Abertura-do-Projeto)
+* [**Documento de Visão**](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Documento-de-Vis%C3%A3o)
+* [**Plano de Custo**]()
+* [**Plano de Gerenciamento de Escopo**](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
+* [**Plano de Gerenciamento de Comunicação**](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
+* [**Plano de Gerenciamento de Riscos**]()
 
 ## Casos de Uso
 
