@@ -1,14 +1,26 @@
 # Release 01
 ## Artefatos de Gerência
-* [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Termo-de-Abertura-do-Projeto)
+
+* :ballot_box_with_check: [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Termo-de-Abertura-do-Projeto)
+
 ## Planos de Projeto
-* [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
-* [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-gerenciamento-de-configura%C3%A7%C3%A3o-de-software)
-* [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Cronograma)
-* [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
-* [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-do-Projeto)
-* [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Qualidade)
-* [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Requisitos)
-* [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Risco)
+
+* :white_check_mark: [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
+
+* :white_check_mark: [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-gerenciamento-de-configura%C3%A7%C3%A3o-de-software)
+
+* :white_check_mark: [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Cronograma)
+
+* :ballot_box_with_check: [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
+
+* :ballot_box_with_check: [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-do-Projeto)
+
+* :ballot_box_with_check: [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Qualidade)
+
+* :ballot_box_with_check: [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Requisitos)
+
+* :white_check_mark: [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Risco)
+
 ## Artefatos de Desenvolvimento
-* [Documento de Visão](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Documento-de-Vis%C3%A3o)
+
+* :white_check_mark: [Documento de Visão](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Documento-de-Vis%C3%A3o)
