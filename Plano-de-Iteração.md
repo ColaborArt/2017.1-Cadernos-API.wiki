@@ -1,51 +1,109 @@
+ 
+ | Data       | Versão | Modificação                     | Autor          |
+ | :---------:|:------:|:--------------------------------|:---------------| 
+ | 26/03/2017 | 0.0.1  | Criação do documento            | Filipe Ribeiro |
+
 ## Iteração 1
+
+Esse Plano de Iteração descreve os planos detalhados para a Iteração 1 do 
+projeto. Ao decorrer dessa iteração, o objetivo do projeto focará no entendimento
+do mesmo pelos _stakeholders_ para que todos possuam uma visão similar do que será
+produzido, os meios de comunicações serão definidos assim como o andamento do
+projeto em geral e podem ser conferidos no [Plano de Gerência de Comunicação](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
 
 ### Finalidade
 
+
+
 ### Escopo 
+
+
 
 ## Plano 
 
+
+
 ### Tarefas da Iteração 
+
+
 
 ## Artefatos Gerados na Iteração
 
+
+
 ## Casos de Uso
 
+
+
 ## Critérios de Avaliação
+
+
 
 ***
 
 ## Iteração 2
 
+
+
 ### Finalidade
+
+
 
 ### Escopo 
 
+
+
 ## Plano 
+
+
 
 ### Tarefas da Iteração 
 
+
+
 ## Artefatos Gerados na Iteração
+
+
 
 ## Casos de Uso
 
+
+
 ## Critérios de Avaliação
+
+
 
 ***
 
 ## Iteração 3
 
+
+
 ### Finalidade
+
+
 
 ### Escopo 
 
+
+
 ## Plano 
+
+
 
 ### Tarefas da Iteração 
 
+
+
 ## Artefatos Gerados na Iteração
+
+
 
 ## Casos de Uso
 
+
+
 ## Critérios de Avaliação
+
+
+
