@@ -8,25 +8,23 @@
 ***
 
 ## Sumário
-1. [Introdução](#introdução)
-2. [Gerenciamento de Configuração de Software](#gerenciamento-de-configuração-de-software)
-    2.1. [Organização, Responsabilidades e Interfaces](#organização-responsabilidades-e-interfaces)
-    2.2. [Ambiente e Infra-estrutura](#ferramentas-ambiente-e-infra-estrutura)
+1. Introdução
+2. Gerenciamento de Configuração de Software
+   1. Organização, Responsabilidades e Interfaces
+   2. Ambiente e Infra-estrutura
 3. Git e Github
-       3.1. Repositório do projeto
-       3.2. Política de branch
-       3.3. Commits
-       3.4. Política de aprovação de código
+   1. Repositório do projeto
+   2. Política de branch
+   3. Commits
+   4. Política de aprovaço de código
 4. Heroku
 5. Travis
 
-
-
-## 1. Introdução
+## 1. [Introdução]
 
 Este documento visa detalhar a configuração necessária para as tecnologias que serão utilizadas durante o desenvolvimento do projeto.
 
-## 2. Gerenciamento de Configuração de Software
+## 2. [Gerenciamento de Configuração de Software]
 
 ### 2.1. Organização, Responsabilidades e Interfaces
 
