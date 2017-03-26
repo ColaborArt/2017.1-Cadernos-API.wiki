@@ -40,7 +40,30 @@ De forma geral, os maiores ricos do cumprimento do projeto são o conhecimento t
 ### Riscos Externos
 Os maiores ricos externos à equipe de desenvolvimento/gerência do projeto são a alta expectativa do cliente em relação ao produto gerado, e o nível de dificuldade das funcionalidades desejadas. Outro ponto é a necessidade de um volume de armazenamento de dados muito elevado, uma vez que o LTM produz cerca de 7 teras de conteúdo.
 
-# Custos
+## Custos
+O objetivo dessa sessão é trazer uma visão geral do custo estimado do projeto. Teve-se por base o custo hora/aula do aluno da Universidade de Brasília, uma vez que o grupo é composto por estudantes da universidade. Além do custo dos materiais/ferramentas utilizadas no decorrer do projeto.
+
+O tento total disponível para o desenvolvimento do projeto são de 16 semanas. Da data inicial (07/03/2017) até a primeira entrega serão 7 semana e até a entrega final 8 semana. Totalizando 4 meses de projeto.
+
+### Custo de Recursos Humanos
+O custo de cada estudante, de acordo com o [relatório](http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&id=1&Itemid=675) da UnB de 2015, em média é de `R$ 13.170,00` reais/ano.
+Essa média é proveniente da média simples dos dados dos anos de 2009 à 2015, conforme tabela abaixo.
+
+Tabela em valores de R$ 1.000,00 reais
+| Cursos por Instituto ou Faculdade | 2009  | 2010  | 2011  | 2012  | 2013  | 2014  | 2015  |
+|-----------------------------------|-------|-------|-------|-------|-------|-------|-------|
+| FGA                               | 14,09 | 12,30 | 13,00 | 12,47 | 14,74 | 14,61 | 11,02 |
+
+Tendo por base que um estudante realiza em média `24` créditos por semestre e que a cada quatro créditos correspondem à 60 horas aula, temos:
+
+
+
+ 
+De acordo com o relatório de gestão da UnB de 2015, o custo, por hora, de um aluno da UnB graduando em Engenharia de Software é de R$ 15,30. Esse valor foi obtido a partir do custo por ano de um aluno de Engenharia do Campus UnB Gama (R$ 11.020,00) dividido pelo tempo médio gasto por aluno, tendo em vista o número médio de créditos por ano (48 créditos x 15 horas por crédito). O trabalho semanal estimado em horas na primeira release é de 15 horas por integrante da equipe de desenvolvimento e 12 horas por integrante da equipe de gerência, na segunda release é de 10 horas por integrante da equipe de desenvolvimento e de gerência. Em ambos os períodos de desenvolvimento, o trabalho semanal estimado é de 2 horas por coach (tempo semanal estimado de uma monitoria da UnB).
+
+O custo dos equipamentos foi estimado em R$ 2.000,00 para cada computador pessoal da equipe capaz de executar as ferramentas de desenvolvimento - estas, gratuitas. O custo de internet foi estimado de acordo com um plano de Banda Larga de 15 Mb.
+
+Assim sendo, os custos totais são apresentados na tabela abaixo.
 
 ## Entregáveis Do Projeto
 Os entregáveis do projeto são baseados na Estrutura Analítica do Projeto(EAP) presente abaixo.
@@ -99,7 +122,3 @@ A tabela abaixo informa as ferramentas utilizadas no meios de comunicação, ver
 |   Drive  |     Compartilhamento    | Gerenciamento, controle e armazenamento de artefatos e informações do projeto.                                                             |
 |   Slack  |       Comunicação       | Comunicação interna, agendamento de reuniões, resolução de dúvidas                                                                         |
 |  Gantter |      Gerenciamento      | Controle do cronograma do projeto                                                                                                        |
-
-
-
-# Referências
