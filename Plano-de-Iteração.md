@@ -2,6 +2,7 @@
  | Data       | Versão | Modificação                     | Autor          |
  | :---------:|:------:|:--------------------------------|:---------------| 
  | 26/03/2017 | 0.0.1  | Criação do documento            | Filipe Ribeiro |
+ | 27/03/2017 | 0.0.2  | Adicionando Iteração 1          | Filipe Ribeiro |
 
 ## Iteração 1
 
@@ -41,14 +42,22 @@ do problema, estruturação da equipe e levantamento das necessidades dos envolv
 
 * [**Termo de Abertura**](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Termo-de-Abertura-do-Projeto)
 * [**Documento de Visão**](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Documento-de-Vis%C3%A3o)
-* [**Plano de Custo**]()
+* [**Plano de Custo**](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Custo)
 * [**Plano de Gerenciamento de Escopo**](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
 * [**Plano de Gerenciamento de Comunicação**](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
-* [**Plano de Gerenciamento de Riscos**]()
+* [**Plano de Gerenciamento de Riscos**]((https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Riscos)
 
 ## Casos de Uso
 
+Durante a Iteração 1, nenhum caso de uso foi desenvolvido, mas a equipe de GPP
+encarregou-se de prover treinamentos para especificar os casos de uso e os mesmos
+podem ser conferidos nos links abaixo:
 
+* [UC 01 - Visualizar Caderno](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC01---Visualizar-Caderno)
+* [UC 02 - Manter Atividade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC02---Manter-Atividade)
+* [UC 03 - ]()
+* [Uc 04 - Gerar E-Book](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC04---Gerar-E-Book)
+* [Uc 05 - Manter Usuário](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC-05---Manter-Usu%C3%A1rio)
 
 ## Critérios de Avaliação
 
