@@ -96,7 +96,9 @@ essas mudanças. Primeiramente, será mantida a Baseline da matriz de rastreabil
 
 Quando surgir mudanças em qualquer requisito dos listados na matriz de rastreabilidade, os seguintes procedimentos devem ser tomados:
 
-![Processo de mudança](./images/process=req.png)
+![Processo de mudança](./images/process_req.png)
+
+Ferramenta utilizada: https://www.draw.io/
 
 ### 6. Referências Bibliográficas
 
