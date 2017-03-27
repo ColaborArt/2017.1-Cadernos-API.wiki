@@ -87,13 +87,18 @@ Tal que (x, y, z) representa o código do requisito.
 ### 4. Matriz de Rastreabilidade
 A matriz de rastrabilidade de requisitos é uma tabela que liga os requisitos de produto desde as suas origens até as entregas que os satisfazem(PMI, 2013).
 
+### 4.1 Versão 1
+![Primeira matriz de rastreabilidade](./images/rast01.png)
+
 ### 5. Gerenciamento de Mudanças de Requisitos
 Como em qualquer artefato, os requisitos do projeto podem mudar, para tal deve-se tomar algumas medidas para controlar bem
 essas mudanças. Primeiramente, será mantida a Baseline da matriz de rastreabilidade nos tópicos acima, de forma que seja possível mostrar grandes mudanças em interdependências dos requisitos. 
 
 Quando surgir mudanças em qualquer requisito dos listados na matriz de rastreabilidade, os seguintes procedimentos devem ser tomados:
 
-![Processo de mudança](./images/process=req.png)
+![Processo de mudança](./images/process_req.png)
+
+Ferramenta utilizada: https://www.draw.io/
 
 ### 6. Referências Bibliográficas
 
