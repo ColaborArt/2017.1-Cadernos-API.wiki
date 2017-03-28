@@ -3,6 +3,7 @@
  | :---------:|:------:|:--------------------------------|:---------------| 
  | 26/03/2017 | 0.0.1  | Criação do documento            | Filipe Ribeiro |
  | 27/03/2017 | 0.0.2  | Adicionando Iteração 1          | Filipe Ribeiro |
+ | 27/03/2017 | 0.0.2  | Adicionando Iteração 2          | Filipe Ribeiro |
 
 ## Iteração 1
 
@@ -45,7 +46,7 @@ do problema, estruturação da equipe e levantamento das necessidades dos envolv
 * [**Plano de Custo**](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Custo)
 * [**Plano de Gerenciamento de Escopo**](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
 * [**Plano de Gerenciamento de Comunicação**](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
-* [**Plano de Gerenciamento de Riscos**]((https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Riscos)
+* [**Plano de Gerenciamento de Riscos**](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Riscos)
 
 ## Casos de Uso
 
@@ -61,29 +62,44 @@ podem ser conferidos nos links abaixo:
 
 ## Critérios de Avaliação
 
-
+Não houveram critérios bem definidos para serem avaliados pois os objetivos estavam
+mais centrados no aprendizado da equipe em relação ao projeto, elaborar planos
+mais cruciais como os de custo e risco, estabelecer uma forma de trabalho produtiva e passagem de
+experiência de GPP para equipe de MDS.
 
 ***
 
 ## Iteração 2
 
-
-
 ### Finalidade
 
-
+Durente a Iteração 2, iniciará a fase de elaboração do RUP cujos principais objetivos
+se apresentam com a definição da arquitetura do projeto e priorizar os casos de uso
+junto ao Laboratório Transdisciplinar de Cenográfia. Além disso, nessa iteração
+o desenvolvimento será iniciado, criando então uma aplicação base.
 
 ### Escopo 
 
+Nesse ponto do projeto, os principais objetivos estão divididos entre:
+* **Definir Arquitetura**: nessa atividade, espera-se entender a arquitetura que
+melhor se encaixa na aplicação a ser desenvolvida obedecendo princípios de boas
+práticas de desenvolvimento. Ao final dessa atividade, será gerado o Documento
+de Arquitetura onde todos os pontos mais importantes que possuem relação com a
+arquitetura estão detalhados nesse documento.
 
+* **Priorizar Casos de Uso**: o objetivo dessa atividade é que a partir de reunião com
+o cliente, sejam definidos os principais casos de uso que serão desenvolvidos e
+sua ordem de entrega. Com isso, haverá um ponto de partida para o início do desenvolvimento
+tendo como base aquilo que vai de encontro com as espectativas do cliente.
 
 ## Plano 
 
-
+A segunda iteração ocorreu entre os dias 22/03 e 31/03 tendo como principal foco
+a definição da arquitetura do projeto e o início do desenvolvimento da aplicação
 
 ### Tarefas da Iteração 
 
-
+![](./images/iteracao2.png)  
 
 ## Artefatos Gerados na Iteração
 
