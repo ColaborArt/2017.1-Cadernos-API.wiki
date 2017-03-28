@@ -15,7 +15,7 @@
 
 * :ballot_box_with_check: [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
 
-* :ballot_box_with_check: [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-do-Projeto)
+* :ballot_box_with_check: : [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-do-Projeto)
 
 * :ballot_box_with_check: [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
@@ -25,6 +25,7 @@
 
 ## Artefatos de Desenvolvimento
 
+* :ballot_box_with_check: [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Documento-de-Arquitetura)
 * :white_check_mark: [Documento de Visão](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Documento-de-Vis%C3%A3o)
 
 ## Casos de Uso
