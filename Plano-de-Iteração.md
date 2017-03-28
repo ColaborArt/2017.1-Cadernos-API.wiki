@@ -3,7 +3,8 @@
  | :---------:|:------:|:--------------------------------|:---------------| 
  | 26/03/2017 | 0.0.1  | Criação do documento            | Filipe Ribeiro |
  | 27/03/2017 | 0.0.2  | Adicionando Iteração 1          | Filipe Ribeiro |
- | 27/03/2017 | 0.0.2  | Adicionando Iteração 2          | Filipe Ribeiro |
+ | 27/03/2017 | 0.0.3  | Adicionando Iteração 2          | Filipe Ribeiro |
+ | 27/03/2017 | 0.1.0  | Adicionando Iteração 3          | Filipe Ribeiro |
 
 ## Iteração 1
 
@@ -121,33 +122,45 @@ para que o mesmo tivesse a consistência necessária.
 
 ## Iteração 3
 
-
-
 ### Finalidade
 
-
+Durante a iteração 3, o projeto segue na fase de elaboração. Os principais objetivos
+da mesma são a geração do protótipo de alta fidelidade do produto e o desenvolvimento
+dos casos de uso base do projeto, construido então a API.
 
 ### Escopo 
 
+Nesse ponto do projeto os principais objetivos estão concentrados entre:
 
+* **Construir Protótipo de Alta Fidelidade**: Será construído junto a um aluno do
+laboratório, um protótipo daquilo que se espera do desenvolvimento do produto
+tendo como base princípios de usabilidade. Esse protótipo servirá para guiar a
+equipe de desenvolvimento quanto as decisões de _design_ a serem tomadas.
+
+* **Desenvolver os Casos de Uso 2, 4 e 5**: São os casos de uso base do projeto
+e com o desenvolvimento dos mesmos, espera-se que sejam realizados testes automatizados.
 
 ## Plano 
 
-
+A terceira iteração ocorre entre os dias 30/03 e 14/04 e seus principais objetivos são
+o desenvolvimento dos casos de uso base e a construsção de um protótipo de alta fidelidade.
 
 ### Tarefas da Iteração 
 
-
+![](./images/iteracao3.png)
 
 ## Artefatos Gerados na Iteração
 
-
+* **Protótipo de Alta Fidelidade**
 
 ## Casos de Uso
 
-
+* [UC 02 - Manter Atividade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC02---Manter-Atividade)
+* [Uc 04 - Gerar E-Book](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC04---Gerar-E-Book)
+* [UC 05 - Manter Usuário](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC-05---Manter-Usu%C3%A1rio)
 
 ## Critérios de Avaliação
 
-
-
+Ao final da iteração o código gerado será revisado tendo como base os casos de teste.
+O protótipo de alta fidelidade será validado de maneira constante pois o mesmo será
+feito em conjunto com um representante do cliente.
