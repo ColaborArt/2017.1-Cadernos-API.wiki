@@ -24,6 +24,8 @@ Este sub-processo é responsável por manter a rastreabilidade e consistência d
 
 * **Relatório de Avaliação de mundanças**: O relatório explica o motivo e impactos da aprovação ou não de uma mudança, e serve como base para realização das mudanças.
 
+* **Detalhe das Mudanças**: Relatório com as mudanças detalhadas para servir como insumo para a atualização dos artefatos.
+
 #### 3.4 Atividades
 
 |        Nome       |                                                                    Analisar Impacto da Mudança                                                                    |
@@ -61,4 +63,3 @@ Tendo em vista que a EAP tem por base o escopo e que o escopo sobre alterações
 ### 5. Aceitação das Entregas
 
 As entregas terão data de realição definida no cronograma](link) do projeto. Mas, para o alinhamento geral da equipe envolvida, as entregas devem ser informadas pelos meios de comunicação da equipe. A validação de cada entrega será efetuada pelos gerêntes de projeto e caso não seja consolidade devido à alguma inconsistencia a equipe de gerencia deve informa os resposáveis pela entrega os problemas econtrados e expondo um possível solução/melhoria, definindo também uma nova data de entrega no cronograma.
-
