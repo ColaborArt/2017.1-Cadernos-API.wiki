@@ -5,7 +5,6 @@
  | 20/03/2017 | 0.0.1  | Criação do documento    | Filipe Ribeiro |
  | 29/03/2017 | 0.0.2  | Introdução              | Fábio Teixeira |
 
-
 ***
 
 ## Introdução
@@ -16,6 +15,8 @@ Segundo o PMBOK (2015, p.227), o foco do gerenciamento de qualidade está na con
 "A qualidade deve ser definida e medida se a melhoria deve ser alcançada. No entanto, um grande problema na engenharia e gestão de qualidade é que o termo qualidade é ambíguo, de tal forma que é comumente mal compreendido. A confusão pode ser atribuída a várias razões. Primeiro, a qualidade não é uma idéia única, mas sim um conceito multidimensional. As dimensões de qualidade incluem a entidade de interesse, o ponto de vista sobre essa entidade e os atributos de qualidade dessa entidade. Em segundo lugar, para qualquer conceito existem níveis de abstração; Quando as pessoas falam sobre qualidade, uma das partes pode estar se referindo a ela em seu sentido mais amplo, enquanto outra pode estar se referindo ao seu significado específico. Em terceiro lugar, o termo qualidade é uma parte de nossa linguagem diária e os usos populares e profissionais de que pode ser muito diferente." (Stephen H. Kan, 2002)
 
 ## Métricas
+
+### Definições
 
 Segundo Stephen H. Kan (2002), as métricas de software podem ser classificadas em três categorias: métricas do produto, métricas de processo e métricas do projeto.
 
@@ -30,6 +31,27 @@ Sommerville (2008) divide as métricas de produtos em duas classes:
 * Métricas dinâmicas: são aquelas coletadas de um programa em execução. Ajudam a avaliar a eficiência e a confiabilidade de um programa. Quase sempre estão relacionadas com atributos da qualidade de software.
 * Métricas estáticas: são aquelas coletadas em representações do sistema como projeto, programa ou documentação. Ajudam a mensurar a complexidade e a facilidade de compreensão e manutenção de um sistema de software. Possuem uma relação indireta com os atributos de qualidade.
 
+### Monitoramento e Controle
+
+O monitoramento será feito a través de ferramentas que calculam indicadores e geram relatórios da evolução da qualidade do software, tais como: Code Climate, RSpec, Jest, RuboCop, Simplecov e Coveralls.
+
+| Ferramenta | Descrição |
+|:----------:|:---------:|
+| Code Climate | Verifica cobertura, complexidade e duplicação de código. |
+| RSpec | Possibilita a utilização de testes unitário e funcionais em ambientes Ruby on Rails |
+| Jest | Possibilita a utilização de testes unitário e funcionais em ambientes React, alem de gerar cobertura de código |
+| Simplecov | Ferramenta de analise de cobertura de código para Ruby on Rails. |
+| RuboCop | Um analisador de código estático Ruby, baseado no guia de estilo da comunidade Ruby |
+| Coveralls | Analisador de cobertura de código integrado ao ambiente de integração continua |
+
+
+ Com o auxilio destas ferramentas
+
+* Grade Point Average (GPA): 
+* Complexidade Ciclomática: 
+* Churn: 
+* Duplicação de Código: 
+* Cobertura de Código: 
 
 ### Percentual de Cobertura de Código
 
