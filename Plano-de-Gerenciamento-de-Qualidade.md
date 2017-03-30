@@ -4,6 +4,7 @@
  | :---------:|:------:|:------------------------|:---------------| 
  | 20/03/2017 | 0.0.1  | Criação do documento    | Filipe Ribeiro |
  | 29/03/2017 | 0.0.2  | Introdução              | Fábio Teixeira |
+ | 30/03/2017 | 0.0.3  | Métricas                | Fábio Teixeira |
 
 ***
 
@@ -35,23 +36,25 @@ Sommerville (2008) divide as métricas de produtos em duas classes:
 
 O monitoramento será feito a través de ferramentas que calculam indicadores e geram relatórios da evolução da qualidade do software, tais como: Code Climate, RSpec, Jest, RuboCop, Simplecov e Coveralls.
 
-| Ferramenta | Descrição |
-|:----------:|:---------:|
+| Ferramenta   | Descrição |
+|:------------:|:----------|
 | Code Climate | Verifica cobertura, complexidade e duplicação de código. |
-| RSpec | Possibilita a utilização de testes unitário e funcionais em ambientes Ruby on Rails |
-| Jest | Possibilita a utilização de testes unitário e funcionais em ambientes React, alem de gerar cobertura de código |
-| Simplecov | Ferramenta de analise de cobertura de código para Ruby on Rails. |
-| RuboCop | Um analisador de código estático Ruby, baseado no guia de estilo da comunidade Ruby |
-| Coveralls | Analisador de cobertura de código integrado ao ambiente de integração continua |
+| RSpec        | Possibilita a utilização de testes unitário e funcionais em ambientes Ruby on Rails |
+| Jest         | Possibilita a utilização de testes unitário e funcionais em ambientes React, além de gerar cobertura de código |
+| Simplecov    | Ferramenta de analise de cobertura de código para Ruby on Rails. |
+| RuboCop      | Um analisador de código estático Ruby, baseado no guia de estilo da comunidade Ruby |
+| Coveralls    | Analisador de cobertura de código integrado ao ambiente de integração continua |
 
 
- Com o auxilio destas ferramentas
+ Com o auxilio destas ferramentas serão coletadas as seguintes medições e seus devidos níveis de aceitação:
 
-* Grade Point Average (GPA): 
-* Complexidade Ciclomática: 
-* Churn: 
-* Duplicação de Código: 
-* Cobertura de Código: 
+| Medição | Descrição | Nível de aceitação |
+|:-------:|:----------|:-------------------|
+| Grade Point Average (GPA) | | 
+| Complexidade Ciclomática | |
+| Churn | |
+| Duplicação de Código | |
+| Cobertura de Código | |
 
 ### Percentual de Cobertura de Código
 
