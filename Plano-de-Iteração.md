@@ -55,7 +55,7 @@ podem ser conferidos nos links abaixo:
 
 * [UC 01 - Visualizar Caderno](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC01---Visualizar-Caderno)
 * [UC 02 - Manter Atividade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC02---Manter-Atividade)
-* [UC 03 - ]()
+* [UC 03 - Manter Caderno](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC03-Manter-Caderno)
 * [UC 04 - Gerar E-Book](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC04---Gerar-E-Book)
 * [UC 05 - Manter Usuário](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC-05---Manter-Usu%C3%A1rio)
 
