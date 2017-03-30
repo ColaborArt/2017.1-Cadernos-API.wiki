@@ -3,17 +3,22 @@
  | Data       | Versão | Modificação             | Autor          |
  | :---------:|:------:|:------------------------|:---------------| 
  | 20/03/2017 | 0.0.1  | Criação do documento    | Filipe Ribeiro |
+ | 29/03/2017 | 0.0.2  | Introdução              | Fábio Teixeira |
 
 
 ***
 
 
 ## Introdução
-
 Segundo o PMBOK (2015, p.227), o foco do gerenciamento de qualidade está na condução do projeto, de forma que esse, satisfaça às necessidades para as quais foi idealizado. Sendo assim, este documento tem como objetivo especificar como será feito o controle de qualidade do software para conduzir o projeto de maneira que seja satisfeito às necessidades para a quais foi concebido, mantendo um nível de qualidade satisfatório.
+
+## O que é qualidade de software
+
+"A qualidade deve ser definida e medida se a melhoria deve ser alcançada. No entanto, um grande problema na engenharia e gestão de qualidade é que o termo qualidade é ambíguo, de tal forma que é comumente mal compreendido. A confusão pode ser atribuída a várias razões. Primeiro, a qualidade não é uma idéia única, mas sim um conceito multidimensional. As dimensões de qualidade incluem a entidade de interesse, o ponto de vista sobre essa entidade e os atributos de qualidade dessa entidade. Em segundo lugar, para qualquer conceito existem níveis de abstração; Quando as pessoas falam sobre qualidade, uma das partes pode estar se referindo a ela em seu sentido mais amplo, enquanto outra pode estar se referindo ao seu significado específico. Em terceiro lugar, o termo qualidade é uma parte de nossa linguagem diária e os usos populares e profissionais de que pode ser muito diferente." (Stephen H. Kan, 2002)
 
 ## Métricas
 
+Dentro
 
 
 ### Percentual de Cobertura de Código
@@ -21,3 +26,7 @@ Segundo o PMBOK (2015, p.227), o foco do gerenciamento de qualidade está na con
 ### Replicação de Código
 
 ### Complexidade Ciclomática
+
+## Referencias
+
+* Kan, Sthepen H. Metrics and Models in Software Quality Engineering, Second Edition. Addison Wesley, 2002.
