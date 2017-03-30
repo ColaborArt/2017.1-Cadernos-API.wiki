@@ -8,7 +8,6 @@
 
 ***
 
-
 ## Introdução
 Segundo o PMBOK (2015, p.227), o foco do gerenciamento de qualidade está na condução do projeto, de forma que esse, satisfaça às necessidades para as quais foi idealizado. Sendo assim, este documento tem como objetivo especificar como será feito o controle de qualidade do software para conduzir o projeto de maneira que seja satisfeito às necessidades para a quais foi concebido, mantendo um nível de qualidade satisfatório.
 
@@ -18,8 +17,13 @@ Segundo o PMBOK (2015, p.227), o foco do gerenciamento de qualidade está na con
 
 ## Métricas
 
-Dentro
+As métricas de software podem ser classificadas em três categorias: métricas do produto, métricas de processo e métricas do projeto.
 
+* ***Métricas do produto*** descrevem as características do produto, como tamanho, complexidade, características de design, desempenho e nível de qualidade.
+
+* ***Métricas de processo*** podem ser usadas para melhorar o desenvolvimento e manutenção de software.
+
+* ***Métricas do projeto*** descrevem as características e a execução do projeto.
 
 ### Percentual de Cobertura de Código
 
