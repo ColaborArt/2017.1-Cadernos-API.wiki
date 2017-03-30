@@ -31,6 +31,6 @@ As métricas de software podem ser classificadas em três categorias: métricas 
 
 ### Complexidade Ciclomática
 
-## Referencias
+## Referências
 
 * Kan, Sthepen H. Metrics and Models in Software Quality Engineering, Second Edition. Addison Wesley, 2002.
