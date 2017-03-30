@@ -17,13 +17,19 @@ Segundo o PMBOK (2015, p.227), o foco do gerenciamento de qualidade está na con
 
 ## Métricas
 
-As métricas de software podem ser classificadas em três categorias: métricas do produto, métricas de processo e métricas do projeto.
+Segundo Stephen H. Kan (2002), as métricas de software podem ser classificadas em três categorias: métricas do produto, métricas de processo e métricas do projeto.
 
 * ***Métricas do produto*** descrevem as características do produto, como tamanho, complexidade, características de design, desempenho e nível de qualidade.
 
 * ***Métricas de processo*** podem ser usadas para melhorar o desenvolvimento e manutenção de software.
 
 * ***Métricas do projeto*** descrevem as características e a execução do projeto.
+
+Sommerville (2008) divide as métricas de produtos em duas classes:
+
+* Métricas dinâmicas: são aquelas coletadas de um programa em execução. Ajudam a avaliar a eficiência e a confiabilidade de um programa. Quase sempre estão relacionadas com atributos da qualidade de software.
+* Métricas estáticas: são aquelas coletadas em representações do sistema como projeto, programa ou documentação. Ajudam a mensurar a complexidade e a facilidade de compreensão e manutenção de um sistema de software. Possuem uma relação indireta com os atributos de qualidade.
+
 
 ### Percentual de Cobertura de Código
 
