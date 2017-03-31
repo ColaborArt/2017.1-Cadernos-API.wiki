@@ -40,8 +40,8 @@ O monitoramento será feito a través de ferramentas que calculam indicadores e 
 | Ferramenta   | Descrição |
 |:------------:|:----------|
 | Code Climate | Verifica cobertura, complexidade e duplicação de código. |
-| RSpec        | Possibilita a utilização de testes unitário e funcionais em ambientes Ruby on Rails |
-| Jest         | Possibilita a utilização de testes unitário e funcionais em ambientes React, além de gerar cobertura de código |
+| RSpec        | Possibilita a utilização de testes unitários e funcionais em ambientes Ruby on Rails |
+| Jest         | Possibilita a utilização de testes unitários e funcionais em ambientes React, além de gerar cobertura de código |
 | Simplecov    | Ferramenta de analise de cobertura de código para Ruby on Rails. |
 | RuboCop      | Um analisador de código estático Ruby, baseado no guia de estilo da comunidade Ruby |
 | Coveralls    | Analisador de cobertura de código integrado ao ambiente de integração continua |
@@ -59,9 +59,9 @@ O monitoramento será feito a través de ferramentas que calculam indicadores e 
 * Duplicação de Código: Partes idênticas, ou muito similares, de código identificadas em um mesmo arquivo ou arquivo diferente.
 * Cobertura de Código: Representa a quantidade do código que foi testada por casos de teste.
 
-| Medição                  | Nível de aceitação |
+| Medição                  | Nível de aceitação | 
 |:------------------------:|:-------------------|
-|  GPA                     |                    | 
+|  GPA projeto             | >= 3.4             | 
 | Complexidade Ciclomática |                    |
 | Churn                    |                    |
 | Duplicação de Código     |                    |
