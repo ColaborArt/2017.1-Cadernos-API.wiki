@@ -20,9 +20,8 @@
 8. Visão de implementação
 	1. Visão geral
 	2. Camadas
-9. Visão de dados (opcional)
-10. Tamanho e desempenho
-11. Qualidade
+9. Tamanho e desempenho
+10. Qualidade
 
 ## Documento de Arquitetura de Software
 ### 1. Introdução
@@ -176,11 +175,9 @@ No pacote View ficarão todos os arquivos referentes a parte visual do software,
 
 #### 8.2 Camadas
 
-### 9. Visão de dados (opcional)
-
-### 10. Tamanho e Desempenho
+### 9. Tamanho e Desempenho
 Inicialmente o aplicativo será de uso pessoal da cliente que demandou a criação do software, e dos colabores dela, por ela ser artista e estar engajada em vários projetos a quantidade de dados a ser tratada será grande, os bancos de dados poderão ter aumento de demanda, o desempenho pode ser definido pelo o aparelho celular que está sendo utilizado, pela conexão de internet, mas também pela qualidade do código, que seguirá certos padrões de programação para facilitar a manutenção.
 
-### 11. Qualidade
+### 10. Qualidade
 A arquitetura utilizada no sistema tem efeito direto em sua consistência, pois seguindo os padrões utilizados na arquitetura MVC que é bastante utilizada e testada, teremos um sistema mais confiável.
 O software suporta padrões gráficos, e fornece uma interface interativa e auto-explicativa para o usuário. Além disso, possuirá padrão de segurança HTTPS que proporcionará ao usuário a privacidade de seus dados.
