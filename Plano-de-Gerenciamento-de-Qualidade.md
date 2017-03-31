@@ -5,6 +5,7 @@
  | 20/03/2017 | 0.0.1  | Criação do documento    | Filipe Ribeiro |
  | 29/03/2017 | 0.0.2  | Introdução              | Fábio Teixeira |
  | 30/03/2017 | 0.0.3  | Métricas                | Fábio Teixeira |
+ | 31/03/2017 | 0.0.4  | Métricas                | Fábio Teixeira |
 
 ***
 
