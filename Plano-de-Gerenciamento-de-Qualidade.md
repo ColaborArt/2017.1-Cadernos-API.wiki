@@ -53,12 +53,11 @@ O monitoramento será feito a través de ferramentas que calculam indicadores e 
 
 * GPA - A a F de arquivos individuais: No caso das notas de cada arquivo, são somados todos os problemas do arquivo(churn, duplicação, complexidade, etc) e então aplicado uma média absoluta sobre eles uma nota de A a F é dada onde A é a melhor nota e F a pior. Ao longo das mudanças aplicadas sobre a aplicação o code climate indica quais arquivos pioraram e quais melhoraram e suas respectivas mudanças de notas.
 
+* Complexidade Ciclomática: É uma métrica de complexidade, representa a média da complexidade ciclomática dos métodos, que é o número de caminhos linearmente independentes dentro dele. Um valor alto revela que os métodos estão sobrecarregados e são difíceis de compreender. 
 
-* Complexidade Ciclomática: 
-
-* Churn:
-* Duplicação de Código:
-* Cobertura de Código:
+* Churn: Métrica informativa, que representa a quantidade que um mesmo arquivo foi alterado em um dado período de tempo.
+* Duplicação de Código: Partes idênticas, ou muito similares, de código identificadas em um mesmo arquivo ou arquivo diferente.
+* Cobertura de Código: Representa a quantidade do código que foi testada por casos de teste.
 
 | Medição                  | Nível de aceitação |
 |:------------------------:|:-------------------|
