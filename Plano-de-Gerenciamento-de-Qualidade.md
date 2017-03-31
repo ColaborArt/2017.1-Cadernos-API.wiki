@@ -48,19 +48,24 @@ O monitoramento será feito a través de ferramentas que calculam indicadores e 
 
  Com o auxilio destas ferramentas serão coletadas as seguintes medições e seus devidos níveis de aceitação:
 
-| Medição | Descrição | Nível de aceitação |
-|:-------:|:----------|:-------------------|
-| Grade Point Average (GPA) | | 
-| Complexidade Ciclomática | |
-| Churn | |
-| Duplicação de Código | |
-| Cobertura de Código | |
+* Grade Point Average (GPA): Medição sobre a qualidade do código dada pela ferramenta ***Code Climate*** cujo valor varia de 0.0 a 4.0, a nota é dada a todo o código do projeto como um todo, mas notas individuais de cada arquivo também são dadas pela ferramenta, variando de F a A. 
 
-### Percentual de Cobertura de Código
+* GPA - A a F de arquivos individuais: No caso das notas de cada arquivo, são somados todos os problemas do arquivo(churn, duplicação, complexidade, etc) e então aplicado uma média absoluta sobre eles uma nota de A a F é dada onde A é a melhor nota e F a pior. Ao longo das mudanças aplicadas sobre a aplicação o code climate indica quais arquivos pioraram e quais melhoraram e suas respectivas mudanças de notas.
 
-### Replicação de Código
 
-### Complexidade Ciclomática
+* Complexidade Ciclomática: 
+
+* Churn:
+* Duplicação de Código:
+* Cobertura de Código:
+
+| Medição                  | Nível de aceitação |
+|:------------------------:|:-------------------|
+|  GPA                     |                    | 
+| Complexidade Ciclomática |                    |
+| Churn                    |                    |
+| Duplicação de Código     |                    |
+| Cobertura de Código      |                    |
 
 ## Referências
 
