@@ -51,7 +51,7 @@ O monitoramento será feito a través de ferramentas que calculam indicadores e 
 
 * Grade Point Average (GPA): Medição sobre a qualidade do código dada pela ferramenta ***Code Climate*** cujo valor varia de 0.0 a 4.0, a nota é dada a todo o código do projeto como um todo, mas notas individuais de cada arquivo também são dadas pela ferramenta, variando de F a A. 
 
-* GPA - A a F de arquivos individuais: No caso das notas de cada arquivo, são somados todos os problemas do arquivo(churn, duplicação, complexidade, etc) e então aplicado uma média absoluta sobre eles uma nota de A a F é dada onde A é a melhor nota e F a pior. Ao longo das mudanças aplicadas sobre a aplicação o code climate indica quais arquivos pioraram e quais melhoraram e suas respectivas mudanças de notas.
+* Code Climate file grade: No caso das notas de cada arquivo, são somados todos os problemas do arquivo(churn, duplicação, complexidade, etc) e então aplicado uma média absoluta sobre eles uma nota de A a F é dada onde A é a melhor nota e F a pior. Ao longo das mudanças aplicadas sobre a aplicação o code climate indica quais arquivos pioraram e quais melhoraram e suas respectivas mudanças de notas.
 
 * Complexidade Ciclomática: É uma métrica de complexidade, representa a média da complexidade ciclomática dos métodos, que é o número de caminhos linearmente independentes dentro dele. Um valor alto revela que os métodos estão sobrecarregados e são difíceis de compreender. 
 
@@ -59,13 +59,15 @@ O monitoramento será feito a través de ferramentas que calculam indicadores e 
 * Duplicação de Código: Partes idênticas, ou muito similares, de código identificadas em um mesmo arquivo ou arquivo diferente.
 * Cobertura de Código: Representa a quantidade do código que foi testada por casos de teste.
 
-| Medição                  | Nível de aceitação | 
-|:------------------------:|:-------------------|
-|  GPA projeto             | >= 3.4             | 
-| Complexidade Ciclomática |                    |
-| Churn                    |                    |
-| Duplicação de Código     |                    |
-| Cobertura de Código      |                    |
+|           Nome           |                         Nível de aceitação                        |                                                                                                                          Justificativa                                                                                                                         |
+|:------------------------:|:-----------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| GPA                      | >= 3.4                                                            | Servirá de base para solucionar problemas de qualidade relacionados à outras métricas definidas.                                                                                                                                                               |
+| Code Climate file grade  | >= B. C em algumas exceções. D só em casos críticos. E e F nunca. | Para garantir a qualidade do código escrito será preferivel uma nota igual ou acima a B.                                                                                                                                                                       |
+| Complexidade Ciclomática |                                                                   | Códigos com uma alta complexidade ciclomática indicam os chamados "bad smells", um aviso de que precisam ser refatorados. Uma baixa complexidade ciclomática ajuda na manutenção e evolução do,software com funções fáceis de entender e com poucas condições. |
+| Churn                    |                                                                   | Churn por si só não diz muita coisa, mas quando adicionado junto a outras métricas ele pode dizer muito sobre o software. Por exemplo, aquivos com grande churn e complexidade são arquivos com prioridade na refatoração e etc.                               |
+| Duplicação de Código     |                                                                   | Indicador de refatoração e necessiddae de generalização de código.                                                                                                                                                                                             |
+| Cobertura de Código      | >= 30% para R1. >= 90% para R2.                                   | Coberturas exigidas pela disciplina. Cobertura de código é importante para evitar bugs em produção que podem comprometer o software como um todo.                                                                                                              |
+|                          |                                                                   |                                                                                                                                                                                                                                                                |
 
 ## Referências
 
