@@ -1,5 +1,10 @@
 # GitArt
 ## Documento de arquitetura
+### Histórico da revisão
+| Data        | Versão | Descrição                | Autor                             |
+| ----------- |:------:|:------------------------:|:--------------------------------:|
+| 24/03/2017 | 1.0    | Adicionando Introdução, finalidade e Escopo     | Lucas M    |
+|  28/03/2017  | 1.1    | Metas e restrições de arquitetura, visão de casos de Uso, Visão lógica, Referências e Qualidade | Lucas Malta, Waysman, Lucas Midlhey,Renato Valerio|
 ### Índice analítico
 1. Introdução
 	1. Finalidade
