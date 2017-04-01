@@ -17,7 +17,7 @@
 
 * :ballot_box_with_check: : [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-do-Projeto)
 
-* :ballot_box_with_check: [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Qualidade)
+* :white_check_mark: [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
 * :white_check_mark: [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Requisitos)
 
