@@ -34,9 +34,13 @@ Este documento apresenta uma visão geral do que abrange a arquitetura do sistem
 O Aplicativo Caderno-API terá sua arquitetura toda baseada neste documento. Cada expectativa de resposta do sistema terá uma especificação neste documento, assim como prevenções de inconsistência do sistema.
 
 #### 1.3 Definições, acrônimos e abreviações
-* API - Um conjunto de rotinas e padrões de programação para acesso a um aplicativo de software ou plataforma baseado na Web. A sigla API refere-se ao termo em inglês "Application Programming Interface"
-* Front-end - Etapa de um processo que é responsável por coletar a entrada do usuário em várias formas e processá-la para adequá-la a uma especificação em que o back-end possa utilizar.
-* Json - Leve formatação de trocas e dados
+
+* API - Application Program Interface  -rotinas e padrões de programação para acesso a um aplicativo de software ou plataforma baseado na Web
+* MVC - padrão de arquitetura de software, separando sua aplicação em 3 camadas. A camada de interação do usuário(view), a camada de manipulação dos dados(model) e a camada de controle(controller).
+* Frontend - etapa inicial de um projeto.
+* Framework - abstração que une códigos comuns entre vários projetos de software provendo uma funcionalidade genérica.
+* JSON -  formato de transferência/intercâmbio de dados.
+* Flux - é um modelo de arquitetura criado pelo Facebook para uso em aplicações frontend, é um design pattern que simplifica o modelo MVC.
 
 #### 1.4 Referências
 
