@@ -190,5 +190,5 @@ No pacote View ficarão todos os arquivos referentes a parte visual do software,
 Inicialmente o aplicativo será de uso pessoal da cliente que demandou a criação do software, e dos colabores dela, por ela ser artista e estar engajada em vários projetos a quantidade de dados a ser tratada será grande, os bancos de dados poderão ter aumento de demanda, o desempenho pode ser definido pelo o aparelho celular que está sendo utilizado, pela conexão de internet, mas também pela qualidade do código, que seguirá certos padrões de programação para facilitar a manutenção.
 
 ### 10. Qualidade
-A arquitetura utilizada no sistema tem efeito direto em sua consistência, pois seguindo os padrões utilizados na arquitetura MVC que é bastante utilizada e testada, teremos um sistema mais confiável.
-O software suporta padrões gráficos, e fornece uma interface interativa e auto-explicativa para o usuário. Além disso, possuirá padrão de segurança HTTPS que proporcionará ao usuário a privacidade de seus dados.
+A arquitetura utilizada no sistema tem efeito direto em sua consistência, pois seguindo os padrões utilizados na arquitetura MVC que é bastante utilizada e testada, teremos um sistema mais confiável. Além disso para evitar que qualquer tipo de interceptação tenham acesso aos dados, usaremos o protocolo HTTPS, para encriptar os dados enviados, aumentando assim a segurança do usuário.
+O software suporta padrões gráficos, e fornece uma interface interativa e auto-explicativa.
