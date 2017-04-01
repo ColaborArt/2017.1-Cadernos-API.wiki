@@ -75,7 +75,7 @@ Como o Flux é apenas o modelo arquitetural, para a aplicação será utilizada 
 
 No Redux(implementação da arquitetura Flux), os dados ficam guardados na Store, a Store passa esses dados para as Views, quando uma View precisa fazer alguma alteração nos dados da Store, ela chama por uma Action, essa Action faz as devidas mudanças e repassa os dados  para algum Reducer, os Reducers podem alterar os dados da Store e ao receber novos dados de alguma Action, eles aplicam essas mudanças na Store, uma vez alterada, a Store notifica todas as View(que tiveram seu dados alterados) sobre as mudanças.
 
-O Redux, de um modo simplificado, é a implementação do design pattern Observer:
+O Redux é basicamente a implementação do design pattern Observer, ou seja padrão de projeto de software que define uma dependência um-para-muitos entre objetos de modo que quando um objeto muda o estado, todos seus dependentes são notificados e atualizados automaticamente.
 ![Observer design pattern](http://st1.vchensubeswogfpjoq.netdna-cdn.com/wp-content/uploads/2014/10/Observer-Design-Pattern-Class-Diagram-e1414250905440.png)
 As Views são os Subscribers que observam as mudanças na Store(Publisher) e são notificados por está sempre os dados  mudam.
 
