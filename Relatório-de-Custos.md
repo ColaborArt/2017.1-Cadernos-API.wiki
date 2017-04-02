@@ -47,11 +47,11 @@ Em relação ao espaço físico utilizado para o trabalho, por se tratar de uma 
 | Desenvolvedor (MDS) | 1120 (horas) | 21,40 (hora) | 1.498,00 | 23.968 |
 | Coach | 64 (horas) | 21,40 (hora) | 85,60 | 1.369,60 |
 | Designer | 48 (horas) | 22,48 (hora) | 67,44 | 1.079,04 |
-| Computador | 15 | 2500,00 | 37.500,00 |
-| Internet | 15 | 95,90 (mensal) | 1.438,50 |
-| Energia Elétrica | 2032 (horas)| 0,05 (hora) | 101,60 |
-| Servidor | 4 | 11,99 (mensal) | 47,96 |
-| ** Custo Total: R$ 82.624,70 ** |
+| Computador | 15 | 2500,00 | - | 37.500,00 |
+| Internet | 60 | 95,90 (mensal) | 359,64 | 5.754,00 |
+| Energia Elétrica | 2032 (horas)| 0,05 (hora) | 6,35 | 101,60 |
+| Servidor | 4 | 11,99 (mensal) | 2,99 | 47,96 |
+| ** Custo Total: R$ 82.624,70 ** | | | | |
 
 ## 4. Controlar  os custos
 
