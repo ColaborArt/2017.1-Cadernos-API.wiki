@@ -43,6 +43,7 @@ Em relação ao espaço físico utilizado para o trabalho, por se tratar de uma 
 ## 3. Definir Orçamento
 
 | Descrição | Quantidade | Preço Unitário(R$) | Preço Semanal | Preço Total(R$) |
+|:----------|:-----------|:-------------------|:--------------|:----------------|
 | Gerente (GPP) | 800 (horas) | 21,40 (hora) | 1.070,00 | 17.120,00 |
 | Desenvolvedor (MDS) | 1120 (horas) | 21,40 (hora) | 1.498,00 | 23.968 |
 | Coach | 64 (horas) | 21,40 (hora) | 85,60 | 1.369,60 |
