@@ -52,7 +52,7 @@ Em relação ao espaço físico utilizado para o trabalho, por se tratar de uma 
 | Internet | 60 | 95,90 (mensal) | 359,62 | 5.754,00 |
 | Energia Elétrica | 2032 (horas)| 0,05 (hora) | 6,35 | 101,60 |
 | Servidor | 4 | 11,99 (mensal) | 2,99 | 47,96 |
-| Custo Total | | | 5.433,75 | 86.941,20 |
+| Custo Total | | | 5.433,75 | 86.940,20 |
 
 ## 4. Controlar  os custos
 
