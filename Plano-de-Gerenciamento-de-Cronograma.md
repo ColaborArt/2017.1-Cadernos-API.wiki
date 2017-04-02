@@ -44,7 +44,7 @@ Para controle de produção ao longo de intervalos de tempo, será utilizado a f
 Apesar de a versão mais atualizada se encontrar na plataforma [Gantter for Google Drive](https://www.smartapp.com/gantterforgoogledrive/), a versão oficial deverá estar sempre na plataforma wiki do github.
 
 #### 3.3. Unidade de medida
-Basicamente temos uma medida temporal para estimar a duração de uma tarefa, que será mensurada apenas em dias, tal que as horas trabalhadas serão mantidas fora dele.
+Basicamente temos uma medida temporal para estimar a duração de uma tarefa, que será mensurada em horas.
 
 #### 3.5. Manutenção do cronograma
 A manutenção do cronograma se dá por vários motivos, dentre eles a atualização do progresso do projeto, mudança de atividades ou recursos. Para tal os gerentes de projeto envolvidos devem continuamente verificar os desvios entre o planejado e o real afim de tomar ações corretivas, sempre informando as partes interessadas. Portanto, deve-se seguir as seguintes recomendações de acordo com os seguintes cenários:

@@ -13,22 +13,24 @@
 
 * :white_check_mark: [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Cronograma)
 
-* :ballot_box_with_check: [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
+* :white_check_mark: [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
 
-* :ballot_box_with_check: [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-do-Projeto)
+* :ballot_box_with_check: : [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-do-Projeto)
 
-* :ballot_box_with_check: [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Qualidade)
+* :white_check_mark: [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
-* :ballot_box_with_check: [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Requisitos)
+* :white_check_mark: [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Requisitos)
 
 * :white_check_mark: [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Risco)
 
 ## Artefatos de Desenvolvimento
 
+* :ballot_box_with_check: [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Documento-de-Arquitetura)
 * :white_check_mark: [Documento de Visão](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Documento-de-Vis%C3%A3o)
 
 ## Casos de Uso
 * :white_check_mark: [#UC1 - Visualizar Caderno](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC01---Visualizar-Caderno)
 * :white_check_mark: [#UC2 - Manter atividade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC02---Manter-Atividade)
+* :white_check_mark: [#UC3 - Manter Caderno](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC03-Manter-Caderno)
 * :white_check_mark: [#UC4 - Gerar E-book](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC04---Gerar-E-Book)
 * :white_check_mark: [#UC5 - Manter usuário](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC-05---Manter-Usu%C3%A1rio)
