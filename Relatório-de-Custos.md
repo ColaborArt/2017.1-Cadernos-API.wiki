@@ -17,7 +17,7 @@ Primeiramente precisamos determinar o custo de um aluno do curso de Engenharia d
 Tabela em valores de Reais (R$)
 
 | Cursos por Instituto ou Faculdade | 2010  | 2011  | 2012  | 2013  | 2014  | 2015  | 2016  | Médio |
-|:----------------------------------|:------|:------|:------|:------|:------|:------|:------|
+|:----------------------------------|:------|:------|:------|:------|:------|:------|:------|:------|
 | Faculdade do Gama                 | 12.300,00 | 14.710,00 | 12.460,00 | 14.490,00 | 9.610,00  | 18.260,00 | 26.040,00 | 15.410,00 |
 
 Assumindo  que uma disciplina de 4 créditos correspondem a cerca de 60 horas aula, temos que cada crédito corresponde a 15 horas aula. Se considerarmos que o curso possui 240 créditos para sua conclusão e que o aluno médio cursa cerca de 48 créditos por ano, temos que **o esforço, em horas, de um aluno do curso de Engenharia de Software da Universidade de Brasília é de 720 horas por ano.**
