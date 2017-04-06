@@ -249,16 +249,11 @@ Pelo escopo inicial do projeto, o custo que terá o aplicativo será no âmbito 
 #### 5.1 Gestão de projetos
 Criação e gestão dos projetos principais, compostos por subprojetos. O projeto deve poder ser criado, deletado, ter seus atributos modificados e ser exportado para um Caderno.
 
-#### 5.2 Gestão de subprojetos
-Criação e gestão de subprojetos dentro de um projeto já existente. O subprojeto, compondo um projeto, deve poder ser criado, deletado e ter seus atributos modificados.
+#### 5.2 Gestão de tarefas
+Criação e gestão de tarefas dentro de uma atividade existente. A tarefa, compondo uma atividade, deve poder ser criada, deletada e ter seus atributos modificados. A sua data de criação é de grande importância para a aplicação pois, a partir dela, será feita a organização dos documentos e materiais em ordem cronológica.
 
-#### 5.3 Gestão de tarefas
-Criação e gestão de tarefas dentro de um subprojeto já existente. A tarefa, compondo um subprojeto, deve poder ser criada, deletada e ter seus atributos modificados. A sua data de criação é de grande importância para a aplicação pois, a partir dela, será feita a organização dos documentos e materiais em ordem cronológica.
-
-
-
-#### 5.4 Geração de um caderno
-Criação de um caderno referente a um projeto. No caderno, devem estar listados os subprojetos existentes assim como suas respectivas tarefas. As informações do caderno devem estar separadas em capítulos. Cada capítulo contém as tarefas de um subprojeto específico dispostas em ordem cronológica para facilitar interpretação dos dados em momento posterior à finalização do projeto.
+#### 5.3 Geração de um caderno
+Criação de um caderno referente a um projeto. No caderno, devem estar listados as atividade existentes. As informações do caderno devem estar separadas em capítulos. Cada capítulo contém as tarefas de uma atividade específica dispostas em ordem cronológica para facilitar interpretação dos dados em momento posterior à finalização do projeto.
 
 ### 6. Restrições
  //todo
