@@ -40,3 +40,10 @@
 * :white_check_mark: [#UC3 - Manter Caderno](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC03-Manter-Caderno)
 * :white_check_mark: [#UC4 - Gerar E-book](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC04---Gerar-E-Book)
 * :white_check_mark: [#UC5 - Manter usuário](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/%23UC-05---Manter-Usu%C3%A1rio)
+
+## Casos de Teste
+* :white_check_mark: [TC - Visualizar Caderno](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Caso-de-Teste---Visualizar-Caderno)
+* :white_check_mark: [TC - Manter atividade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste-de-Manter-Atividade)
+* :white_check_mark: [TC - Manter Caderno](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste-de-Manter-Caderno)
+* :white_check_mark: [TC - Gerar E-book](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste-de-Gerar-E-book)
+* :white_check_mark: [TC - Manter usuário](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste-de-Manter-Usu%C3%A1rio)
