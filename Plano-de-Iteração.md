@@ -162,3 +162,23 @@ o desenvolvimento dos casos de uso base e a construsção de um protótipo de al
 Ao final da iteração o código gerado será revisado tendo como base os casos de teste.
 O protótipo de alta fidelidade será validado de maneira constante pois o mesmo será
 feito em conjunto com um representante do cliente.
+
+***
+
+## Finalização de _Release_
+
+### Finalidade
+
+Durante essa fase, o projeto segue na fase os principais objetivos
+do consistem na finalização de tarefas pendentes de outras iterações.
+O foco mais profundo estará concentrado na finalização da API e introdução do
+desenvolvimento do _frontend_ da aplicação.
+
+## Artefatos Gerados na Iteração
+
+* **API;**
+* **Revisão de todos os documentos;**
+
+## Plano 
+
+A fase de finzalização da _release_ ocorre entre os dias 15/04 e 19/04.
