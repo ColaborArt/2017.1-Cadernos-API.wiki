@@ -18,7 +18,7 @@ Segundo Vargas (2014) o Plano de Gerenciamento de Riscos possibilita que a equip
 
 ### 3.1 Estrutura Analítica de Riscos (EAR)
 
-![](http://i.imgur.com/09epNRI.png)
+![](./images/risco.png)
 
 ### 3.2 Qualificação dos riscos
 
