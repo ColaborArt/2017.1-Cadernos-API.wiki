@@ -44,10 +44,12 @@ O Aplicativo Caderno-API terá sua arquitetura toda baseada neste documento. Cad
 
 * API - Application Program Interface  -rotinas e padrões de programação para acesso a um aplicativo de software ou plataforma baseado na Web
 * MVC - padrão de arquitetura de software, separando sua aplicação em 3 camadas. A camada de interação do usuário(view), a camada de manipulação dos dados(model) e a camada de controle(controller).
-* Frontend - etapa inicial de um projeto.
+* Frontend - etapa inicial de um projeto, responsável por coletar a entrada do usuário em várias formas e processá-la para adequá-la a uma especificação em que o back-end possa utilizar.
 * Framework - abstração que une códigos comuns entre vários projetos de software provendo uma funcionalidade genérica.
-* JSON -  formato de transferência/intercâmbio de dados.
+* JSON - Javascript Object Notation - formato de transferência/intercâmbio de dados.
 * Flux - é um modelo de arquitetura criado pelo Facebook para uso em aplicações frontend, é um design pattern que simplifica o modelo MVC.
+* SPA - Single Page Application - modelo de desenvolvimento Web e mobile, onde a aplicação está contida quase toda no cliente e menos no servidor.
+
 
 #### 1.4 Referências
 
@@ -66,7 +68,7 @@ A arquitetura utilizada para a implementação da API será o MVC (model, view, 
 
 ![mvc architecture](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-web-api/_static/architecture.png)
 
-Por se tratar de uma API, o modelo MVC passa por algumas mudanças. Onde a camada da View, fica fora do escopo da API, sendo assim responsável apenas por resguardar das informações mais relevantes e suas devidas regras de negócio, e ao receber alguma requisição de dados por parte de aplicações exteriores(que são as verdadeiras Views da API), ela repassa esses dados na forma de JSON.
+Por se tratar de uma API, o modelo MVC passa por algumas mudanças na camada da View e fica fora do escopo, sendo assim responsável apenas por resguardar das informações mais relevantes e suas devidas regras de negócio, e ao receber alguma requisição de dados por parte de aplicações exteriores(que são as verdadeiras Views da API), ela repassa esses dados na forma de JSON.
 
 #### 2.2 Representação da Arquitetura do Front-End
 O modelo arquitetural utilizado para a implementação do Frontend será a Flux, que possui algumas diferenças acerca da comunicação unidirecional comparada ao MVC.
