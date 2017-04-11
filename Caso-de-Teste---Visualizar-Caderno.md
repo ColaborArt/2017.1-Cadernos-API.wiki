@@ -19,22 +19,17 @@
 
 
 
-
-
-
-
-
 ### TC 02 - Falha ao encontrar o caderno
 
 
-1. Descrição
+1. **Descrição**
 * Testa se o caderno não existe.
 
-2. Pré-condições
+2. **Pré-condições**
 * Não preencher o campo de busca, não procurar um caderno existente, não estar conectado com a internet.
 
-3. Pós-condições
+3. **Pós-condições**
 * Usuário receberá mensagem de erro indicando o problema.
 
-4. Dados necessários
+4. **Dados necessários**
 * Nome do caderno.
