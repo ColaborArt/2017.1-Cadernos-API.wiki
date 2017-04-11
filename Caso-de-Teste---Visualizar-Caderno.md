@@ -1,13 +1,11 @@
                    
-TC UC 01 – Visualizar Caderno
+# TC UC 01 – Visualizar Caderno
 
 
+ ## TC 01 – Caderno foi encontrado com sucesso
 
 
-TC 01 – Caderno foi encontrado com sucesso
-
-
-TC     01 - Descrição
+1. Descrição
     Testa se o caderno a ser procurado existe .
      2.    TC 01 - Pré-condições
      Estar conectado a internet e digitar um caderno que realmente existe.
