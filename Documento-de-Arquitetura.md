@@ -134,7 +134,7 @@ O Modelo base da arquitetura é MVC, em que todo sistema trabalha em 3 camadas, 
 #### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
 ##### 5.2.1 View (Visão)
-Relaciona Usuário com sistema, parte visual do software. Será feita com o auxílio do React, seguindo o modelo Redux.
+Relaciona Usuário com sistema, parte visual do software. Será feita com o auxílio do React, seguindo a biblioteca Redux.
 
 ##### 5.2.2 Model (Modelo)
 
@@ -189,8 +189,9 @@ No pacote View ficarão todos os arquivos referentes a parte visual do software,
 #### 8.2 Camadas
 
 ### 9. Tamanho e Desempenho
-Inicialmente o aplicativo será de uso pessoal da cliente que demandou a criação do software, e dos colabores dela, por ela ser artista e estar engajada em vários projetos a quantidade de dados a ser tratada será grande, os bancos de dados poderão ter aumento de demanda, o desempenho pode ser definido pelo o aparelho celular que está sendo utilizado, pela conexão de internet, mas também pela qualidade do código, que seguirá certos padrões de programação para facilitar a manutenção.
+Inicialmente o aplicativo será de uso pessoal da cliente, que demandou a criação do software, e dos colabores dela, por ela ser artista e estar engajada em vários projetos a quantidade de dados a ser tratada será grande, os bancos de dados poderão ter aumento de demanda, o desempenho pode ser definido pelo o aparelho celular que está sendo utilizado, pela conexão de internet, mas também pela qualidade do código, que seguirá certos padrões de programação para facilitar a manutenção, a aplicação híbrida tem um desempenho próximo das aplicações puramente ativas, como o aplicativo não demanda gráficos complexos a nossa estratégia de aplicação irá satisfazer os requisitos do usuário, sem causar maiores problemas.
+
 
 ### 10. Qualidade
 A arquitetura utilizada no sistema tem efeito direto em sua consistência, pois seguindo os padrões utilizados na arquitetura MVC que é bastante utilizada e testada, teremos um sistema mais confiável. Além disso para evitar que qualquer tipo de interceptação tenham acesso aos dados, usaremos o protocolo HTTPS, para encriptar os dados enviados, aumentando assim a segurança do usuário.
-O software suporta padrões gráficos, e fornece uma interface interativa e auto-explicativa.
+O software suporta padrões gráficos, e fornece uma interface interativa e auto-explicativa para o usuário. Além disso, possuirá padrão de segurança que proporcionará ao usuário a privacidade de seus dados.
