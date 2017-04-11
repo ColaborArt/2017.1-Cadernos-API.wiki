@@ -15,6 +15,8 @@
 	4. Referências
 	5. Visão geral
 2. Representação da Arquitetura
+	1. Representação da Arquitetura da API
+	2.Representação da Arquitetura do Frontend
 3. Metas e restrições de Arquitetura
 4. Visão de Casos de Uso
 	1. Atores
@@ -26,7 +28,6 @@
 7. Visão de implantação
 8. Visão de implementação
 	1. Visão geral
-	2. Camadas
 9. Tamanho e desempenho
 10. Qualidade
 
@@ -74,15 +75,15 @@ Por se tratar de uma API, o modelo MVC passa por algumas mudanças na camada da 
 O modelo arquitetural utilizado para a implementação do Frontend será a Flux, que possui algumas diferenças acerca da comunicação unidirecional comparada ao MVC.
 
 
-![flux architecture](/home/lucas/Documents/Caderno_MDS/flux_2.2.jpg)
+![flux architecture](https://image.slidesharecdn.com/redux-vs-alt-160427145209/95/redux-vs-alt-8-638.jpg?cb=1461935401)
 
 No Flux, a aplicação possui um estado(dados) que fica guardado no Store, os dados da Store são distribuídos entre as Views. Quando as Views precisam alterar algum valor no estado da aplicação, elas chamam pelas Actions, as actions fazem as devidas alterações e passam para os novos dados para os Dispatchers, estes por sua vez podem fazer alterações na Store, quando a Store é alterada, os seus dados são re-enviados para as Views com as suas devidas mudanças.
 
-Como o Flux é apenas o modelo arquitetural, para a aplicação será utilizada o modelo utilizado pelo Redux que por sua vez implementa a arquitetura estabelecida pelo  Flux. Segue o modelo de funcionamento do Redux:
+Como o Flux é apenas o modelo arquitetural, para a aplicação será utilizada o modelo utilizado pelo Redux que por sua vez implementa a arquitetura estabelecida pelo Flux. Segue o modelo de funcionamento do Redux:
 
 ![Redux architecture](https://onsen.io/blog/content/images/2016/Apr/onsen_redux.png)
 
-No Redux(implementação da arquitetura Flux), os dados ficam guardados na Store, a Store passa esses dados para as Views, quando uma View precisa fazer alguma alteração nos dados da Store, ela chama por uma Action, essa Action faz as devidas mudanças e repassa os dados  para algum Reducer, os Reducers podem alterar os dados da Store e ao receber novos dados de alguma Action, eles aplicam essas mudanças na Store, uma vez alterada, a Store notifica todas as View(que tiveram seu dados alterados) sobre as mudanças.
+No Redux(implementação da arquitetura Flux), os dados ficam guardados na Store, por onde passam para as Views, quando é necessário fazer alguma alteração nestes dados,é requisitado uma Action fazendo as devidas mudanças e repassando os dados para algum Reducer, que por sua vez podem alterar os dados da Store e ao receber novos dados, aplicam mudanças na Store, uma vez alterada a mesma notifica todas as View(que tiveram seu dados alterados) sobre as mudanças.
 
 O Redux é basicamente a implementação do design pattern Observer, ou seja padrão de projeto de software que define uma dependência um-para-muitos entre objetos de modo que quando um objeto muda o estado, todos seus dependentes são notificados e atualizados automaticamente.
 ![Observer design pattern](http://st1.vchensubeswogfpjoq.netdna-cdn.com/wp-content/uploads/2014/10/Observer-Design-Pattern-Class-Diagram-e1414250905440.png)
@@ -186,7 +187,6 @@ No pacote View ficarão todos os arquivos referentes a parte visual do software,
 
 * Camada de autenticação: A camada fará todo o tratamento para validar os dados correspondentes com o que foi enviado pelo usuário.
 
-#### 8.2 Camadas
 
 ### 9. Tamanho e Desempenho
 Inicialmente o aplicativo será de uso pessoal da cliente, que demandou a criação do software, e dos colabores dela, por ela ser artista e estar engajada em vários projetos a quantidade de dados a ser tratada será grande, os bancos de dados poderão ter aumento de demanda, o desempenho pode ser definido pelo o aparelho celular que está sendo utilizado, pela conexão de internet, mas também pela qualidade do código, que seguirá certos padrões de programação para facilitar a manutenção, a aplicação híbrida tem um desempenho próximo das aplicações puramente ativas, como o aplicativo não demanda gráficos complexos a nossa estratégia de aplicação irá satisfazer os requisitos do usuário, sem causar maiores problemas.
