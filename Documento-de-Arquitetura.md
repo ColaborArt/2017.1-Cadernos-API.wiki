@@ -130,7 +130,7 @@ O Modelo base da arquitetura é MVC, em que todo sistema trabalha em 3 camadas, 
 
 #### 5.1 Visão geral
 
-	-- Imagem a inserir --
+	![Diagram Class](https://github.com/lucasmidlhey/ImageCadernoAPI/blob/master/diagrama_classe_arquitetura_5.1.png)
 
 #### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
