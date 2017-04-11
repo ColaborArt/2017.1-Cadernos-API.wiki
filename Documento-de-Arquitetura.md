@@ -81,7 +81,8 @@ No Flux, a aplicação possui um estado(dados) que fica guardado no Store, os da
 
 Como o Flux é apenas o modelo arquitetural, para a aplicação será utilizada o modelo utilizado pelo Redux que por sua vez implementa a arquitetura estabelecida pelo Flux. Segue o modelo de funcionamento do Redux:
 
-![Redux architecture](https://onsen.io/blog/content/images/2016/Apr/onsen_redux.png)
+![Redux architecture](http://i.imgur.com/YkGFEsV.png)
+
 
 No Redux(implementação da arquitetura Flux), os dados ficam guardados na Store, por onde passam para as Views, quando é necessário fazer alguma alteração nestes dados,é requisitado uma Action fazendo as devidas mudanças e repassando os dados para algum Reducer, que por sua vez podem alterar os dados da Store e ao receber novos dados, aplicam mudanças na Store, uma vez alterada a mesma notifica todas as View(que tiveram seu dados alterados) sobre as mudanças.
 
