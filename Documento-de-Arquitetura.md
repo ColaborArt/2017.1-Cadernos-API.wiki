@@ -74,7 +74,7 @@ Por se tratar de uma API, o modelo MVC passa por algumas mudanças na camada da 
 O modelo arquitetural utilizado para a implementação do Frontend será a Flux, que possui algumas diferenças acerca da comunicação unidirecional comparada ao MVC.
 
 
-![flux architecture](https://image.slidesharecdn.com/redux-vs-alt-160427145209/95/redux-vs-alt-8-638.jpg?cb=1461935401){:height="36px" width="36px"}.
+![flux architecture](/home/lucas/Documents/Caderno_MDS/flux_2.2.jpg)
 
 No Flux, a aplicação possui um estado(dados) que fica guardado no Store, os dados da Store são distribuídos entre as Views. Quando as Views precisam alterar algum valor no estado da aplicação, elas chamam pelas Actions, as actions fazem as devidas alterações e passam para os novos dados para os Dispatchers, estes por sua vez podem fazer alterações na Store, quando a Store é alterada, os seus dados são re-enviados para as Views com as suas devidas mudanças.
 
