@@ -5,16 +5,16 @@
  ### TC 01 – Caderno foi encontrado com sucesso
 
 
-1. Descrição
+1. **Descrição**
 * Testa se o caderno a ser procurado existe .
 
-2. Pré-condições
+2. **Pré-condições**
 * Estar conectado a internet e digitar um caderno que realmente existe.
 
-3. Pós-condições
+3. **Pós-condições**
 * O usuário poderá ver os capítulos do caderno e suas respectivas atividades.
 
-4. Dados necessários
+4. **Dados necessários**
 * Nome do caderno.
 
 
