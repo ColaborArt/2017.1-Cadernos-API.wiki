@@ -28,6 +28,7 @@
 ## Artefatos de Gerenciamento
 
 * :white_check_mark: [Relatório de Custos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relat%C3%B3rio-de-Custos)
+* :white_check_mark: [Relatório de Riscos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relat%C3%B3rio-de-Riscos)
 
 ## Artefatos de Desenvolvimento
 
