@@ -71,13 +71,18 @@ Dentre as boas práticas do XP, estão:
 
  O projeto Caderno terá um foco maior em dispositivos móveis, mas já planejando o seu crescimento e uma possível plataforma web e/ou desktop para o mesmo, este utilizara de uma API que irá possibilitar o seu crescimento independente de plataforma. Devido ao tempo dado durante as disciplinas de GPP/MDS será dado um maior foco na API e uma aplicação mobile.
 
-### 3.1 Cronograma do projeto
+### 3.1 Tempo
 
-O cronograma do projeto está disponível no seguinte link: [Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Cronograma)
+O artefato central para gerenciamento de prazos, é o cronograma do projeto que está disponível no seguinte link: [Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Cronograma).
 
-### 3.2 Estrutura Analítica do Projeto
+### 3.2 Escopo
 
-Todas as versões podem ser encontradas no seguinte link: [Estrutura Analítica de Projeto (EAP)](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Estrutura-Anal%C3%ADtica-de-Projeto-(EAP))
+O escopo, gerenciado conforme o plano de gerenciamento de escopo, é mantido nos casos de uso, de maneira mais macro ele se encontra como entregas na [Estrutura Analítica de Projeto (EAP)](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Estrutura-Anal%C3%ADtica-de-Projeto-(EAP)). Os tópicos que derivam os casos de uso de uma maneira mais completa, estão presentes no documento de visão, alguns são rastreados na [Matriz de rastreabilidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Requisitos#4-matriz-de-rastreabilidade).
+
+### 3.3 Custos
+
+Os custos são gerenciados dentro de uma tabela de custos, que calcula valor agregado, valor real, valor planejado, indices de desempenho e variações. Essa tabela tem atividades definidas no [Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Cronograma).
+
 
 ## 4. Planos de Gerenciamento
 
