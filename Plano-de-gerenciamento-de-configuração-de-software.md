@@ -48,7 +48,7 @@ Será utilizado para repositório remoto o github, junto com a wiki do projeto.
 
 ### 3.2. Política de branch
 
-Para cada evolução do código, deverá ser criado uma branch cujo nome descreva a intenção da branch, portanto devem ser usados nomes como: <feature_01>, <refactor_feat_01> ou algo que descreva o que está sendo alterado. Ao final do desenvolvimento da branch, com as devidas modificações, deve-se realizar um "pull request" para a branch <homologacao>. Assim, quando o [Travis](#5-travis) sinalizar que a build da branch de <homologacao> estiver passando, então a branch <master> será atualizada com o conteúdo de <homologacao>.
+Para cada evolução do código, deverá ser criado uma branch cujo nome descreva a intenção da branch, portanto devem ser usados nomes como: <bookImplementing>, <bookRefactoring> ou algo que descreva o que está sendo alterado e o que está sendo feito. Ao final do desenvolvimento da Branch, com as devidas modificações, deve-se realizar um "pull request" para a branch <homolog>. Assim, quando o [Travis](#5-travis) sinalizar que a build da branch de <homologacao> estiver passando, então a branch <master> será atualizada com o conteúdo de <homolog>.
 
 ### 3.3. Commits
 
