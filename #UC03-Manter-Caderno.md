@@ -94,6 +94,11 @@ Este caso de uso permite ao usuário criar, deletar ou editar um caderno.
 2. O sistema apresenta mensagem de erro notificando o usuário.[ME08]
 3. O caso de uso é encerrado.
 
+### 2.3.6 Falha ao Excluir Caderno
+1. O usuário acessa a página de caderno.
+2. O sistema apresenta mensagem de erro notificando o usuário.[ME09]
+3. O caso de uso é encerrado.
+
 
 ## 3. Condições Prévias
 ### 3.1 Condições Prévias do Fluxo Básico
@@ -125,3 +130,4 @@ Este caso de uso permite ao usuário criar, deletar ou editar um caderno.
 6. [ME06] - “Caderno inexistente”.
 7. [ME07] - “Caderno não foi gerado com sucesso”.
 8. [ME08] - “Falha ao editar caderno”.
+9. [ME09] - “Falha ao excluir caderno”.
