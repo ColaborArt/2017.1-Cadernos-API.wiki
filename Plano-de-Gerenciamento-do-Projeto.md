@@ -85,15 +85,11 @@ Os planos de gerenciamento que serão utilizados nesse projeto são:
 
 * [Plano de gerenciamento de escopo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
 * [Plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Risco)
-* Plano de gerenciamento de custos
+* [Plano de gerenciamento de custos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Custos)
 * [Plano de gerenciamento de requisitos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Requisitos)
 * [Plano de gerenciamento de comunicação](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Comunicação)
-* Plano de gerenciamento das partes interessadas
 * [Plano de gerenciamento de qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Qualidade)
 * [Plano de gerenciamento de configuração de software](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-gerenciamento-de-configura%C3%A7%C3%A3o-de-software)
-* Plano de gerenciamento de recursos humanos
-* Plano de gerenciamento de aquisições
-
 
 ## 5. Referências
 - Rational Unified Process. Disponível em:<http://www.funpar.ufpr.br:8080/rup/process/ovu_proc.htm>
