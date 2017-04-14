@@ -71,18 +71,24 @@ Este caso de uso permite ao usuário criar, deletar ou editar um caderno.
 ## 2.3 Fluxos de Exceção
 ### 2.3.1 Fluxo de Exceção do Fluxo Básico
 1. O usuário acessa a página de criação de caderno.
-2. O sistema apresenta mensagem de erro notificando o usuário.[ME03]
+2. O sistema apresenta mensagem de erro notificando o usuário.[ME04]
 3. O caso de uso é encerrado.
 
 ### 2.3.2 Falta de Permissão do Usuário ao Tentar Editar Caderno
 1. O usuário acessa a página de criação de caderno.
-2. O sistema apresenta mensagem de erro notificando o usuário.[ME03]
+2. O sistema apresenta mensagem de erro notificando o usuário.[ME05]
 3. O caso de uso é encerrado.
 
 ### 2.3.3 Caderno Inexistente em Caso de Exclusão
 1. O usuário acessa a página de criação de caderno.
-2. O sistema apresenta mensagem de erro notificando o usuário.[ME03]
+2. O sistema apresenta mensagem de erro notificando o usuário.[ME06]
 3. O caso de uso é encerrado.
+
+### 2.3.4 Caderno Não Gerado com Sucesso
+1. O usuário acessa a página de criação de caderno.
+2. O sistema apresenta mensagem de erro notificando o usuário.[ME07]
+3. O caso de uso é encerrado.
+
 
 ## 3. Condições Prévias
 ### 3.1 Condições Prévias do Fluxo Básico
@@ -102,12 +108,14 @@ Este caso de uso permite ao usuário criar, deletar ou editar um caderno.
 ### 4.2 Condições Posteriores dos Fluxos Alternativos
 #### 4.2.1 Condições Posteriores do Fluxo Editar Caderno
 1. O caderno editado deve estar atualizado no sistema.
-#### 4.2.2 Condições Posteriores dop Fluxo Excluir Caderno
+#### 4.2.2 Condições Posteriores do Fluxo Excluir Caderno
 1. O caderno excluído não deve existir no sistema.
 
 ## 5. Mensagens
 1. [ME01] - “Caderno gerado com sucesso”.
 2. [ME02] - “Caderno alterado com sucesso”.
-3. [ME03] - “Inicie uma sessão com usuário válido”.
+3. [ME03] - “Caderno excluído com sucesso”.
 4. [ME04] - “Acesso negado. Usuário não possui permissão”.
-5. [ME05] - “Caderno inexistente”.
+5. [ME05] - “Acesso negado. Usuário não possui permissão”.
+6. [ME06] - “Caderno inexistente”.
+7. [ME07] - “Caderno não foi gerado com sucesso”.
