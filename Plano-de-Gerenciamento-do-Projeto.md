@@ -67,7 +67,7 @@ Dentre as boas práticas do XP, estão:
 * O cliente defini testes de aceitação na fase inicial do projeto.
 * Testar continuamente.
 
-## 3. Base Line
+## 3. Baseline
 
  O projeto Caderno terá um foco maior em dispositivos móveis, mas já planejando o seu crescimento e uma possível plataforma web e/ou desktop para o mesmo, este utilizara de uma API que irá possibilitar o seu crescimento independente de plataforma. Devido ao tempo dado durante as disciplinas de GPP/MDS será dado um maior foco na API e uma aplicação mobile.
 
