@@ -50,3 +50,7 @@
 * :white_check_mark: [TC - Manter usuário](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste-de-Manter-Usu%C3%A1rio)
 
 * :ballot_box_with_check: [Relatório de Execução de Casos de Teste](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste)
+
+## Protótipo
+
+* :white_check_mark: [Alta fidelidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Protótipo)
