@@ -17,7 +17,7 @@
 
 * :white_check_mark: [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
 
-* :ballot_box_with_check: : [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-do-Projeto)
+* :white_check_mark: [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-do-Projeto)
 
 * :white_check_mark: [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
