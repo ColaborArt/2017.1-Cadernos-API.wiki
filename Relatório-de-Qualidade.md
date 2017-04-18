@@ -49,6 +49,8 @@ Cada ponto na imagem apresenta um arquivo, são mostrados os arquivos com impact
 
 ![Imgur](http://i.imgur.com/yiJYMJr.png)
 
+Log de _Pull Requests_ direcionados a branch homolog, estes só foram aceitos após passarem pelos testes no Travis e a devida análise de pelo menos um membros de GPP observando os parâmetros definidos no documento [Plano de gerenciamento de configuração de software](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-gerenciamento-de-configura%C3%A7%C3%A3o-de-software) no tópico [3.4. Política de aprovação de código](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-gerenciamento-de-configura%C3%A7%C3%A3o-de-software#34-pol%C3%ADtica-de-aprova%C3%A7%C3%A3o-de-c%C3%B3digo).  
+
 #### Coveralls
 
 ![Imgur](http://i.imgur.com/bLfiTiR.png)
