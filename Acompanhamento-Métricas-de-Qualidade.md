@@ -27,3 +27,43 @@ GPA:
 
 ![CvsQ](http://i.imgur.com/RdTGKTx.png)
 
+### 3ª Iteração
+
+Seguindo o nosso cronograma, na 3ª iteração deveriam ser implementado os casos de uso: Manter usuários, Manter atividades, Visualizar cadernos. Seguem os resultados obtidos pelas ferramentas indicadas no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Qualidade) para essa iteração:
+
+#### Code Climate:
+
+GPA:
+![Imgur](http://i.imgur.com/0KMtqu7.png)
+
+![Imgur](http://i.imgur.com/H65vTIb.png)
+
+![Imgur](http://i.imgur.com/daNJYHw.png)
+
+#### Tavis:
+
+![Imgur](http://i.imgur.com/DD5aqOI.png)
+
+![Imgur](http://i.imgur.com/yiJYMJr.png)
+
+#### Coveralls
+
+![Imgur](http://i.imgur.com/bLfiTiR.png)
+
+![Imgur](http://i.imgur.com/cSgJ9bg.png)
+
+#### Pull Requests
+
+PR Manter usuários
+![Imgur](http://i.imgur.com/vloEAp1.png)
+
+PR Manter atividades
+![Imgur](http://i.imgur.com/aWfIoW8.png)
+
+PR Visualizar cadernos
+![Imgur](http://i.imgur.com/ErUp67G.png)
+
+#### Heroku
+
+Deploy automático no Heroku feito pelas builds do Travis.
+![Imgur](http://i.imgur.com/aZE9ppD.png)
