@@ -2,9 +2,21 @@
 
  | Data       | Versão | Modificação             | Autor          |
  | :---------:|:------:|:------------------------|:---------------| 
- | 18/04/2017 | 0.0.1  | Resultados do acompanhamento da qualidade | Fábio Teixeira |
+ | 18/04/2017 | 1.0.0  | Resultados do acompanhamento da qualidade | Fábio Teixeira |
 
 ***
+
+## Sumário
+1. [Introdução](#1-introdução)
+2. [Resultados](#)
+   1. [2ª Iteração](#)
+      1. [Code Climate](#) 
+   2. [3ª Iteração](#)
+      1. [Code Climate](#)
+      2. [Tavis](#)
+      3. [Coveralls](#)
+      4. [Pull Requests](#)
+      5. [Heroku](#)
 
 ## 1. Introdução
 
