@@ -59,7 +59,7 @@ Toda mensagem de commit deve ser em inglês, tal que seja possível a compreens�
 ### 3.4. Política de aprovação de código
 Para um "pull request" ser aceito, deve-se atender aos seguintes critérios:
 
-* Coesão com a folha de estilo
+* [Coesão com a folha de estilo](https://github.com/bbatsov/rails-style-guide)
 * Nenhum teste em falha
 * Testes da evolução implementados
 * Boas práticas em débito
