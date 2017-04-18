@@ -31,9 +31,8 @@
 
 * :white_check_mark: [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
-   * :ballot_box_with_check: [Acompanhamento Métricas de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Acompanhamento-M%C3%A9tricas-de-Qualidade)
+   * :ballot_box_with_check: [Relatório de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Acompanhamento-M%C3%A9tricas-de-Qualidade)
 
-  * :ballot_box_with_check: [Relatório de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relat%C3%B3rio-de-Qualidade)
 
 * :white_check_mark: [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Risco)
 
