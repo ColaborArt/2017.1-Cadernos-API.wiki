@@ -256,10 +256,10 @@ Criação e gestão de tarefas dentro de uma atividade existente. A tarefa, comp
 Criação de um caderno referente a um projeto. No caderno, devem estar listados as atividade existentes. As informações do caderno devem estar separadas em capítulos. Cada capítulo contém as tarefas de uma atividade específica dispostas em ordem cronológica para facilitar interpretação dos dados em momento posterior à finalização do projeto.
 
 ### 6. Restrições
- //todo
+
 
 ### 7. Intervalos de Qualidade
- //todo
+
 
 ### 8. Precedência e Prioridade
 Em ordem de prioridade, temos:
@@ -269,32 +269,3 @@ Em ordem de prioridade, temos:
 3. Gestão de tarefas, para que seja possível organizar e documentar o processo criativo no Caderno;
 4. Geração de Caderno;
 
-### 9. Outros Requisitos do Produto
-  //todo
-
-#### 9.1 Padrões Aplicáveis
- //todo
-
-#### 9.2 Requisitos do Sistema
- //todo
-
-#### 9.3 Requisitos de Desempenho
-  //todo
-
-#### 9.4 Requisitos Ambientais
-  //todo
-
-### 10. Requisitos de Documentação
- //todo
-
-#### 10.1            Manual do Usuário
-//todo
-
-#### 10.2            Ajuda On-line
-//todo
-
-#### 10.3            Guias de Instalação e de Configuração, e Arquivo Leiame
-//todo
-
-#### 10.4            Rotulação e Embalagem
-//todo
