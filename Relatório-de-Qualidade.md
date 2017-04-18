@@ -40,7 +40,10 @@ GPA:
 
 ![Imgur](http://i.imgur.com/daNJYHw.png)
 
+Cada ponto na imagem apresenta um arquivo, são mostrados os arquivos com impacto relevante. Quanto mais acima e mais a direita, pior, consequentemente modificando a cor numa escala de verde a vermelho. O arquivo amarelo indicado no gráfico é o "db/schema.rb" onde, por ser sempre gerado automaticamente pelo rails será colocado nos ignores do code climate.
+
 #### Tavis:
+
 
 ![Imgur](http://i.imgur.com/DD5aqOI.png)
 
