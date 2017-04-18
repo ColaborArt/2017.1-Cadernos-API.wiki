@@ -70,11 +70,11 @@ Caso algum destes tópicos estejam falhando, um gerente de projeto irá comentar
 
 ## 4. Heroku
 
-Para deploy em um ambiente de homologação, será utilizado o serviço [Heroku](https://www.heroku.com/).
+Para deploy em um ambiente de homologação, será utilizado o serviço [Heroku](https://www.heroku.com/). Este deploy será feito de forma automática pelo [Travis](#5-travis) sempre que algo novo entrar na branch **homolog** e a build dessa branch passar.
 
 ## 5. Travis
 
-Para teste contínuo da aplicação será utilizado o [travis-ci](https://travis-ci.org/), que conta com uma ferramenta em nuvem para acusar qualquer falha em commit.
+Para teste contínuo da aplicação será utilizado o [travis-ci](https://travis-ci.org/), que conta com uma ferramenta em nuvem para acusar qualquer falha em commit. O Travis irá manter um tracking dos "pull request" para sempre que um for aberto possa se ter a garantia que de este PR não irá "quebrar" o ambiente de homologação. 
 
 ## 6. Box vagrant
 
