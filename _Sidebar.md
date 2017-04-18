@@ -19,6 +19,8 @@
 
 * :white_check_mark: [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Custos)
 
+   * :white_check_mark: [Relatório de Custos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relat%C3%B3rio-de-Custos)
+
 * :white_check_mark: [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
 
   * :white_check_mark: [EAP](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Estrutura-Anal%C3%ADtica-de-Projeto-(EAP))
@@ -31,10 +33,7 @@
 
 * :white_check_mark: [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Risco)
 
-## Artefatos de Gerenciamento
-
-* :white_check_mark: [Relatório de Custos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relat%C3%B3rio-de-Custos)
-* :white_check_mark: [Relatório de Riscos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relat%C3%B3rio-de-Riscos)
+   * :white_check_mark: [Relatório de Riscos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relat%C3%B3rio-de-Riscos)
 
 ## Artefatos de Desenvolvimento
 
