@@ -57,7 +57,6 @@ Cada ponto na imagem apresenta um arquivo, são mostrados os arquivos com impact
 
 #### Tavis:
 
-
 ![Imgur](http://i.imgur.com/DD5aqOI.png)
 
 ![Imgur](http://i.imgur.com/yiJYMJr.png)
@@ -71,6 +70,8 @@ Log de _Pull Requests_ direcionados a branch homolog, estes só foram aceitos ap
 ![Imgur](http://i.imgur.com/cSgJ9bg.png)
 
 #### Pull Requests
+
+_Pull requests_ devidamente avaliados pelos membros de GPP como descrito no tópico [3.4. Política de aprovação de código](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-gerenciamento-de-configura%C3%A7%C3%A3o-de-software#34-pol%C3%ADtica-de-aprova%C3%A7%C3%A3o-de-c%C3%B3digo) no [Plano de gerenciamento de configuração de software](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-gerenciamento-de-configura%C3%A7%C3%A3o-de-software).
 
 PR Manter usuários
 ![Imgur](http://i.imgur.com/vloEAp1.png)
