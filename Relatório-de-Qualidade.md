@@ -8,15 +8,15 @@
 
 ## Sumário
 1. [Introdução](#1-introdução)
-2. [Resultados](#)
-   1. [2ª Iteração](#)
-      1. [Code Climate](#) 
-   2. [3ª Iteração](#)
-      1. [Code Climate](#)
-      2. [Tavis](#)
-      3. [Coveralls](#)
-      4. [Pull Requests](#)
-      5. [Heroku](#)
+2. [Resultados](#2-resultados)
+   1. [2ª Iteração](#2%C2%AA-itera%C3%A7%C3%A3o)
+      1. [Code Climate](#code-climate) 
+   2. [3ª Iteração](#3%C2%AA-itera%C3%A7%C3%A3o)
+      1. [Code Climate](#code-climate-1)
+      2. [Tavis](#tavis)
+      3. [Coveralls](#coveralls)
+      4. [Pull Requests](#pull-requests)
+      5. [Heroku](#heroku)
 
 ## 1. Introdução
 
