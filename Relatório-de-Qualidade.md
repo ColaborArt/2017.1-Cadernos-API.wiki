@@ -70,5 +70,6 @@ PR Visualizar cadernos
 
 #### Heroku
 
-Deploy automático no Heroku feito pelas builds do Travis.
 ![Imgur](http://i.imgur.com/aZE9ppD.png)
+
+Deploy automático no Heroku feito pelas builds do Travis sobre a branch _homolog_.
