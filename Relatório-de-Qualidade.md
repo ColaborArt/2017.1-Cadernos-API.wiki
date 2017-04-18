@@ -17,6 +17,7 @@
       3. [Coveralls](#coveralls)
       4. [Pull Requests](#pull-requests)
       5. [Heroku](#heroku)
+3. [Conclusão](#)
 
 ## 1. Introdução
 
@@ -85,3 +86,9 @@ PR Visualizar cadernos
 ![Imgur](http://i.imgur.com/aZE9ppD.png)
 
 Deploy automático no Heroku feito pelas builds do Travis sobre a branch _homolog_.
+
+## 3. Conclusão
+
+Com base nos dados obtidos pelas ferramentas de qualidade definidas e nas iterações 2ª e 3ª, podemos concluir que serão necessárias algumas mudanças na configuração do code climate, visto que este está abaixando a nossa nota GPA com arquivos de deveriam ser ignorados(como pode ser observado no quadro Churn vs Quality).
+
+Um fator importante a se notar e ao mesmo tempo preocupante a longo prazo, é a falsa sensação de segurança gerada pela alta cobertura de código demostrada pelo Coveralls, já que não foram testados os uploads de arquivos, algo que é considerado de extrema importância para o aplicativo, mas que mesmo assim não deixou que a cobertura caísse ao ponto de demonstrar essa falha no desenvolvimento dos testes da API. Sendo assim, podemos entrar em consenso que pontos chave da API e do aplicativo deverão ser observados com mais cautelosidade já que não podemos confiar cegamente nos números gerados pelas ferramentas.
