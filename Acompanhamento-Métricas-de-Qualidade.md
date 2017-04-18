@@ -21,9 +21,9 @@ Ao final da 2ª iteração, foi iniciado o desenvolvimento da API em Ruby on Rai
 GPA:
 ![Code climate Iter 2](http://i.imgur.com/5Zo9oVR.png)
 
-Quality GPA:
+
 ![Q-GPA](http://i.imgur.com/MOwgZPT.png)
 
-Churn vs. Quality:
-[CvsQ](http://i.imgur.com/RdTGKTx.png)
+
+![CvsQ](http://i.imgur.com/RdTGKTx.png)
 
