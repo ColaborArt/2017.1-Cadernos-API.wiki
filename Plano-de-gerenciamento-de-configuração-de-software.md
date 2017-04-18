@@ -66,15 +66,15 @@ Para um "pull request" ser aceito, deve-se atender aos seguintes critérios:
 
 Caso algum destes tópicos estejam falhando, um gerente de projeto irá comentar os pontos a aperfeiçoar.
 
-**Pull request** - É um recurso do github que permite aos outros visualizarem as alterações feitas em determinada branch, para que se possa compreender as modificações, bem como discutir melhoras.
+**Pull request** - É um recurso do github que permite aos outros visualizarem as alterações feitas em determinada branch, para que se possa compreender as modificações, bem como discutir melhoras. Os "pull requests" deverão ser direcionado a branch **homolog** para que o [Travis](#5-travis) suba as adições em homologação.
 
 ## 4. Heroku
 
-Para deploy em um ambiente de homologação, será utilizado o serviço [Heroku](https://www.heroku.com/). Este deploy será feito de forma automática pelo [Travis](#5-travis) sempre que algo novo entrar na branch **homolog** e a build dessa branch passar.
+Para deploy em um ambiente de homologação, será utilizado o serviço [Heroku](https://www.heroku.com/). Este deploy será feito de forma automática pelo [Travis](#5-travis), onde sempre que algo novo entrar na branch **homolog** e a build dessa branch passar.
 
 ## 5. Travis
 
-Para teste contínuo da aplicação será utilizado o [travis-ci](https://travis-ci.org/), que conta com uma ferramenta em nuvem para acusar qualquer falha em commit. O Travis irá manter um tracking dos "pull request" para sempre que um for aberto possa se ter a garantia que de este PR não irá "quebrar" o ambiente de homologação. 
+Para teste contínuo da aplicação será utilizado o [travis-ci](https://travis-ci.org/), que conta com uma ferramenta em nuvem para acusar qualquer falha em commit. O Travis irá manter um tracking dos "pull requests", de forma que sempre que PR um for aberto, possa se ter a garantia que de este PR não irá "quebrar" o ambiente de homologação.
 
 ## 6. Box vagrant
 
