@@ -25,7 +25,7 @@
 
 * :white_check_mark: [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
 
-  * :ballot_box_with_check: [EAP](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Estrutura-Anal%C3%ADtica-de-Projeto-(EAP))
+  * :white_check_mark: [EAP](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Estrutura-Anal%C3%ADtica-de-Projeto-(EAP))
   * :white_check_mark: [Relatório de Mudança](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relat%C3%B3rio-de-Mudan%C3%A7a)
 
 * :white_check_mark: [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Requisitos)
