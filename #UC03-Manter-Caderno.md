@@ -8,12 +8,14 @@
 2. Fluxo de Eventos
     1. Fluxo Básico
     2. Fluxos alternativos
-             1. Editar Caderno
-             2. Editar Caderno
+        1. Editar Caderno
+        2. Excluir Caderno
     3. Fluxo de exceção
         1. Fluxo de exceção do Fluxo Básico
         2. Falta de Permissão do Usuário ao Tentar Editar Caderno
         3. Caderno Inexistente em Caso de Exclusão
+        4. Criação de Caderno com atributo inválido
+        5. Edição de Caderno com atributo inválido
 3. Condições prévias
     1. Condições prévias do fluxo básico
     2. Condições prévias do fluxo alternativo
