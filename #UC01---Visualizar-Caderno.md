@@ -28,7 +28,7 @@ Descrição - Este caso de uso permite ao usuário visualizar os cadernos que fo
 
 ### 2.1               Fluxo Básico
 1. O fluxo básico começa quando o usuário acessa a plataforma e visualiza os cadernos já criados (#UC1 - Manter cadernos) por outros artistas.
-    1. O usuário acessa o caderno
+    1. O usuário acessa o caderno [FE01]
     2. O sistema gera a visualização do caderno
     3. O usuário visualiza o caderno no formato de tópicos divididos.
 
@@ -43,7 +43,7 @@ Descrição - Este caso de uso permite ao usuário visualizar os cadernos que fo
     
 ### 2.3               Fluxos de Exceção
 1. Fluxo de Exceção 01[FE01]- Inicia-se quando o usuário tenta visualizar um caderno inexistente no sistema.
-    1. O sistema envia uma mensagem de erro.
+    1. O sistema envia uma mensagem de erro. [MES01]
     2. O sistema volta para a página anterior.
 
 ## 3.                  Requisitos Especiais
