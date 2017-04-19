@@ -41,7 +41,7 @@
 
 ## Artefatos de Desenvolvimento
 
-* :ballot_box_with_check: [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Documento-de-Arquitetura)
+* :white_check_mark: [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Documento-de-Arquitetura)
 * :white_check_mark: [Documento de Visão](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Documento-de-Vis%C3%A3o)
 
 ## Casos de Uso
