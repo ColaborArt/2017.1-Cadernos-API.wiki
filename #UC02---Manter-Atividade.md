@@ -7,8 +7,14 @@
 2. Fluxo de Eventos
     1. Fluxo Básico 
     2. Fluxos Alternativos
-        1. Fluxo Alternativo 1 
-        2. Fluxo Alternativo 2 
+        1. Edita Atividade
+        2. Exclui atividade
+    3. Fluxos de exceção
+        1. Usuário Solicita Criação de Atividade sem Possuir Permissão
+        2. Usuário Solicita Edição de Atividade sem Possuir Permissão
+        3. Usuário Solicita Exclusão de Atividade sem Possuir Permissão
+        4. Usuário Solicita Exclusão de Atividade Inexistente
+        5. Usuário Solicita Registro de Atividade com Atributos Inválidos
 3. Requesitos Especiais
     1. Primeiro Requesito Especial
 4. Condições Prévias    
@@ -58,7 +64,7 @@ Este caso de uso permite ao usuário criar, deletar ou editar uma atividade que 
 2. O usuário é alertado sobre as suas permissões no sistema. [ME03]
 3. O usuário é redirecionado à página anterior.
 
-#### 2.3.1 Usuário Solicita Edição de Atividade sem Possuir Permissão [FE02]
+#### 2.3.2 Usuário Solicita Edição de Atividade sem Possuir Permissão [FE02]
 1. O usuário solicita edição de uma atividade.
 2. O usuário é alertado sobre as suas permissões no sistema. [ME03]
 3. O usuário é redirecionado à página anterior.
@@ -73,7 +79,7 @@ Este caso de uso permite ao usuário criar, deletar ou editar uma atividade que 
 2. O sistema gera uma mensagem de erro. [ME02]
 3. O usuário retorna à página anterior.
 
-#### 2.3.4 Usuário Solicita Registro de Atividade com Atributos Inválidos [FE05]
+#### 2.3.5 Usuário Solicita Registro de Atividade com Atributos Inválidos [FE05]
 1. O usuário solicita o registro de uma atividade.
 2. O sistema gera uma mensagem de erro. [ME04]
 3. O usuário retorna à página anterior.
