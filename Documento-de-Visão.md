@@ -91,7 +91,11 @@ No estado atual, a organização de ideias no instituto de artes é feita manual
 | afeta | Todos os envolvidos no processo de criação do caderno. |
 | cujo impacto é | Ao final do projeto, há falta de rastreabilidade das ideias que originaram o produto final. |
 | uma boa solução seria | Uma solução em software que pudesse organizar os materiais, possibilitando futura consulta em ordem cronológica. |
+
+#
+
 | o problema de | Organização dos materiais físicos que compõem o processo criativo de um projeto.|
+| :--------------: |:------:|
 | afeta | Todos os envolvidos no processo de criação do caderno. |
 | cujo impacto é | Com o grande número de materiais físicos, existe dificuldade de manipulação e armazenamento. |
 | uma boa solução seria | Uma solução em software que possibilitasse o upload de arquivos e anotações para que grande parte do material possa ser digitalizado. |
