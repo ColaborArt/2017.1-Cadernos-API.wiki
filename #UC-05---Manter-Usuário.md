@@ -3,10 +3,11 @@
     1. Breve Descrição     
     2. Fluxo de Eventos
     1. Fluxo Básico     
-    2. Fluxos Alternativos     
+    2. Fluxo Alternativo    
         1. Editar Usuário
-    3. Fluxo de Exceção
-        1. Campos preenchidos incorretamente
+    3. Fluxos de Exceção
+        1. Criação de Usuário com Atributos Inválidos
+        2. Edição de Usuário com Atributos Inválidos
 3. Condições Prévias
     1.  Condições prévias do fluxo básico
     2. Condições prévias do fluxo alternativo
