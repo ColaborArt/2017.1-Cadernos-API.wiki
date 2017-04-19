@@ -40,7 +40,7 @@ Este caso de uso permite ao usuário criar, deletar ou editar um caderno.
 1. O usuário acessa a página de criação de caderno. 
 2. O usuário solicita a criação de um caderno. [FE01]
 3. O usuário preenche os campos apresentados pelo sistema.
-4. O usuário solicita o envio dos dados para o sistema. [FEO4]
+4. O usuário solicita o envio dos dados para o sistema. [FE04]
 5. O sistema valida os dados recebidos.
 6. O sistema gera um caderno.
 7. O sistema apresenta mensagem confirmando o sucesso da operação. [ME01]
@@ -84,7 +84,7 @@ Este caso de uso permite ao usuário criar, deletar ou editar um caderno.
 2. O sistema apresenta mensagem de erro notificando o usuário.[ME05]
 3. O caso de uso é encerrado.
 
-### 2.3.4 Criação de Caderno com atributo inválido [FEO4]
+### 2.3.4 Criação de Caderno com atributo inválido [FE04]
 1. O usuário solicita criação de caderno.
 2. O sistema apresenta mensagem de erro notificando o usuário.[ME06]
 3. O caso de uso é encerrado.
