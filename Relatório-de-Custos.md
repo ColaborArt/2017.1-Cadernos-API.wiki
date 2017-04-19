@@ -3,6 +3,7 @@
 | Data       | Versão |           Modificação           | Autor          |
 | :---------:|:------:|:--------------------------------|:---------------|
 | 30/03/2017 | 0.0.1  |        Criação do documento     | Eduardo Castro |
+| 19/04/2017 | 0.0.2  |        Adicionando gráficos e planilhas     | Gabriel Araújo |
 
 ## 1. Objetivo
 
@@ -78,4 +79,5 @@ Em relação ao espaço físico utilizado para o trabalho, por se tratar de uma 
 
 ## 5. Responsável pelo relatório
 
-Eduardo de Oliveira Castro.
+* Eduardo de Oliveira Castro.
+* Gabriel Araújo;
