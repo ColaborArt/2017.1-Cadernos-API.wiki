@@ -94,7 +94,7 @@ No estado atual, a organização de ideias no instituto de artes é feita manual
 | o problema de | Organização dos materiais físicos que compõem o processo criativo de um projeto.|
 | afeta | Todos os envolvidos no processo de criação do caderno. |
 | cujo impacto é | Com o grande número de materiais físicos, existe dificuldade de manipulação e armazenamento. |
-| uma boa solução seria | Uma solução em software que possibilitasse o upload de arquivos e anotações para que grande parte do material fosse digitalizada. |
+| uma boa solução seria | Uma solução em software que possibilitasse o upload de arquivos e anotações para que grande parte do material possa ser digitalizado. |
 
 #### 2.3 Sentença de Posição do Produto
 | Para  |  Instituto de Artes UnB    |
