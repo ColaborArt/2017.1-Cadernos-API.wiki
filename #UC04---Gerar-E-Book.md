@@ -27,13 +27,13 @@ Este caso de uso permitirá o usuário gerar um arquivo virtual que contém, em 
 ## 2.1 Fluxo básico
 1. O sistema apresenta a seguinte opção:
     1. Gerar Ebook
-2. O usuário faz a solicitação para gerar o Ebook.
+2. O usuário faz a solicitação para gerar o Ebook. [FE01]
 3. O sistema faz uma coleção das atividades contidas no caderno em ordem cronológica.
 4. O sistema apresenta mensagem notificando o sucesso da operação. [ME01]
 5. O caso de uso é encerrado.
 
 ## 2.2 Fluxo de exceção
-### 2.2.1 Atividades inexistentes no caderno
+### 2.2.1 Atividades inexistentes no caderno [FE01]
 Esse fluxo de exceção é iniciado pelo passo 2 do fluxo básico.
 1. O sistema identifica a solicitação de formação de Ebook.
 2. O sistema apresenta mensagem de erro notificando o usuário. [ME02]
