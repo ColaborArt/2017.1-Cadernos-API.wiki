@@ -62,7 +62,15 @@ Em relação ao espaço físico utilizado para o trabalho, por se tratar de uma 
 
 ### 4.3. Gráfico 01 (Valor Planejado, Valor Agregado e Custo Real)
 
-### 4.4. Gráfico 02 (IDP E IDC)
+![](images/arp.png)
+
+### 4.4. Gráfico 02 (SV e CV)
+
+![](images/svcv.png)
+
+### 4.5. Gráfico 04 (SPI e CPI)
+
+![](images/cpispi.png)
 
 ## 5. Responsável pelo relatório
 

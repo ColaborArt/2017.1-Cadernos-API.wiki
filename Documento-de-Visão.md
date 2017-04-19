@@ -69,12 +69,7 @@ O sistema permite a interação entre pessoas atreladas à construção de um ca
 O usuário cria um tema e compartilha com demais colaboradores em ordem cronológica de uma maneira viável capaz de buscar e encontrar cenários capazes de enriquecer sua explanação.
 Neste caderno é possível buscar as informações de uma maneira lógica e saber de tudo que foi compartilhado, anexos, textos, origem do projeto em ordem cronológica. Também é possível imprimir o caderno para eventuais usos.
 
-#### 1.3 Definições, Acrônimos e Abreviações
- //todo
-
-#### 1.4 Referencias
-
-#### 1.5 Visão Geral
+#### 1.3 Visão Geral
 O documento de visão contém alguns resumos dos usuários, dos envolvidos no projeto, das utilidades do produto, dos problemas de criação que poderão ser encontrados, dentre eles o período de tempo, a análise das concorrentes do software e o impacto social que a inovação do projeto poderia ter.
 
 ### 2. Posicionamento
@@ -99,7 +94,7 @@ No estado atual, a organização de ideias no instituto de artes é feita manual
 | o problema de | Organização dos materiais físicos que compõem o processo criativo de um projeto.|
 | afeta | Todos os envolvidos no processo de criação do caderno. |
 | cujo impacto é | Com o grande número de materiais físicos, existe dificuldade de manipulação e armazenamento. |
-| uma boa solução seria | Uma solução em software que possibilitasse o upload de arquivos e anotações para que grande parte do material fosse digitalizada. |
+| uma boa solução seria | Uma solução em software que possibilitasse o upload de arquivos e anotações para que grande parte do material possa ser digitalizado. |
 
 #### 2.3 Sentença de Posição do Produto
 | Para  |  Instituto de Artes UnB    |
@@ -121,8 +116,7 @@ No estado atual, a organização de ideias no instituto de artes é feita manual
 ### 3. Descrição dos envolvidos e dos usuários
 O software atende a comunidade acadêmica a fim de tornar mais prático o compartilhamento de projetos artísticos, assegurando que seus clientes, professores, alunos do instituto de artes possam se conectar e mostrar seus trabalhos construídos ou em construção.
 Os usuários são os próprios clientes com perfil de tornar seus projetos uma vitrine para projetos posteriores contendo um acervo de anexos e relatos de sua construção.
-O software possui duas equipes de envolvidos, todos alunos da Universidade de Brasília, que se separam em uma equipe de desenvolvimento, trabalham na programação do software, documentação de uma maneira mais sintética do software. Equipe de gestão gere artefatos, controla o andamento do projeto e guia áreas da equipe de desenvolvimento.
-
+O software possui duas equipes de envolvidos, todos alunos da Universidade de Brasília, que se dividem em: Equipe de desenvolvimento, trabalha na programação do software e na documentação de uma maneira mais sintética. Equipe de gestão, que gere os artefatos, controla o andamento do projeto e guia áreas da equipe de desenvolvimento.
 #### 3.1 Demografia dos mercados
 A necessidade de proporcionar a funcionalidade transdisciplinar com o intuito de trazer a facilidade de organizar arquivos como fotos, músicas, iluminação, dentre outros requisitos necessários que um projeto necessita. Além disso,  devido a necessidade que o mercado da música, artes plásticas, visuais dentre outras necessitam, pois esse mercado necessita de um software que ajude na organização em tempo cronológico, possibilitando assim uma visão mais abrangente do que está sendo realizado.
 #### 3.2 Resumo dos envolvidos
@@ -241,8 +235,17 @@ Quanto a capacidade do servidor, podemos afirmar que o tipo de dado que será ar
 #### 4.4 Custos e Preços
 
 Pelo escopo inicial do projeto, o custo que terá o aplicativo será no âmbito de desenvolvimento, onde estão inclusos o tempo de produção, o material utilizado para desenvolvimento do software,  lançamento na store, que seria  na  Google Play(25 dólares), manutenção dentre outros, sendo que para os usuários não terá custo para usufruir do software, futuramente poderão vir novos custos como o do banco de dados, segundo dados da Microsoft Azure para manter um banco de dados com 156 gigas é preciso pagar 12 reais por hora, para armazenar a demanda de projetos e ideias, o que até poderá mudar a decisão de tornar grátis o app.
-####  4.5 Licenciamento e Instalação
- //todo
+
+#### 4.5 Licenciamento e Instalação
+
+A licença de Software adotada para o desenvolvimento do projeto é GPL 3.0.
+De modo geral, a licença GPL tem como base 4 liberdades que se encaixam no contexto do projeto:
+* A liberdade de executar o programa, para qualquer propósito (liberdade nº 0)
+* A liberdade de estudar como o programa funciona e adaptá-lo às suas necessidades (liberdade nº 1). O acesso ao código-fonte é um pré-requisito para esta liberdade.
+* A liberdade de redistribuir cópias de modo que você possa ajudar ao seu próximo (liberdade nº 2).
+* A liberdade de aperfeiçoar o programa e liberar os seus aperfeiçoamentos, de modo que toda a comunidade beneficie deles (liberdade nº 3).
+
+O acesso ao código-fonte é um pré-requisito para esta liberdade. Se trata de uma licença recíproca total cuja principal característica diz que qualquer trabalho derivado do original deve ser redistribuído e disponibilizado sob os mesmos termos da licença original. Seus termos podem ser conferidos no arquivo [License](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/blob/homolog/license)
 
 ### 5. Recursos do Produto
 
@@ -255,13 +258,10 @@ Criação e gestão de tarefas dentro de uma atividade existente. A tarefa, comp
 #### 5.3 Geração de um caderno
 Criação de um caderno referente a um projeto. No caderno, devem estar listados as atividade existentes. As informações do caderno devem estar separadas em capítulos. Cada capítulo contém as tarefas de uma atividade específica dispostas em ordem cronológica para facilitar interpretação dos dados em momento posterior à finalização do projeto.
 
-### 6. Restrições
- //todo
+### 6. Intervalos de Qualidade
 
-### 7. Intervalos de Qualidade
- //todo
 
-### 8. Precedência e Prioridade
+### 7. Precedência e Prioridade
 Em ordem de prioridade, temos:
 
 1. Gestão de projeto, para que seja possível formar os subprojetos;
@@ -269,32 +269,3 @@ Em ordem de prioridade, temos:
 3. Gestão de tarefas, para que seja possível organizar e documentar o processo criativo no Caderno;
 4. Geração de Caderno;
 
-### 9. Outros Requisitos do Produto
-  //todo
-
-#### 9.1 Padrões Aplicáveis
- //todo
-
-#### 9.2 Requisitos do Sistema
- //todo
-
-#### 9.3 Requisitos de Desempenho
-  //todo
-
-#### 9.4 Requisitos Ambientais
-  //todo
-
-### 10. Requisitos de Documentação
- //todo
-
-#### 10.1            Manual do Usuário
-//todo
-
-#### 10.2            Ajuda On-line
-//todo
-
-#### 10.3            Guias de Instalação e de Configuração, e Arquivo Leiame
-//todo
-
-#### 10.4            Rotulação e Embalagem
-//todo

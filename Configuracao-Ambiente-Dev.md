@@ -7,6 +7,7 @@
 | 21/03/2017 | 0.1.0  | Passo a passo ambiente de desenvolvimento | Fábio Teixeira |
 | 23/03/2017 | 0.1.1  | Instalação do virtualbox 5 | Fábio Teixeira |
 | 23/03/2017 | 0.1.2  | Instalação do vagrant | Fábio Teixeira |
+| 18/04/2017 | 1.0.0  | Atualização do Vagrantfile | Fábio Teixeira |
 
 ## Summary
 
@@ -87,7 +88,7 @@ sudo dkpg -i NOME_DO_PACOTE_BAIXADO.db
 
 ## Box vagrant
 
-Uma box com Ruby on Rails 5.0.2 e Nodejs 7.x foi criada e está disponível. Bastando apenas ter o virtualbox e o vagrant instalados.
+Uma com o ambiente Ruby on Rails 5.0.2 já está configurada, bastando apenas ter o virtualbox e o vagrant instalados.
 
 ## Instalação da box pronta para uso
 
@@ -96,11 +97,11 @@ Uma box com Ruby on Rails 5.0.2 e Nodejs 7.x foi criada e está disponível. Bas
 mkdir vagrant_folder
 ```
 
-### Entre na sua pasta do vagrant e baixe o nosso [Vagrantfile](#https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Cadernos-API/ambiente/Vagrantfile):
+### Entre na sua pasta do vagrant e baixe o nosso [Vagrantfile](#https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Cadernos-API/homolog/Vagrantfile):
 
 ```bash
 cd vagrant_folder
-wget https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Cadernos-API/ambiente/Vagrantfile
+wget https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Cadernos-API/homolog/Vagrantfile
 ```
 
 ### Inicie o vagrant

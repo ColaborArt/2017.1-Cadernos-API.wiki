@@ -6,6 +6,7 @@
  | 29/03/2017 | 0.0.2  | Introdução              | Fábio Teixeira |
  | 30/03/2017 | 0.0.3  | Métricas                | Fábio Teixeira |
  | 31/03/2017 | 0.0.4  | Métricas                | Fábio Teixeira |
+ | 18/04/2017 | 0.0.5  | Métricas                | Fábio Teixeira |
 
 ***
 
@@ -35,7 +36,7 @@ Sommerville (2008) divide as métricas de produtos em duas classes:
 
 ### Monitoramento e Controle
 
-O monitoramento será feito a través de ferramentas que calculam indicadores e geram relatórios da evolução da qualidade do software, tais como: Code Climate, RSpec, Jest, RuboCop, Simplecov e Coveralls.
+O monitoramento será feito a través de ferramentas que calculam indicadores e geram relatórios da evolução da qualidade do software, tais como: Code Climate, RSpec, Jest, RuboCop, Simplecov, Coveralls, Travis, Heroku e Github.
 
 | Ferramenta   | Descrição |
 |:------------:|:----------|
@@ -45,7 +46,9 @@ O monitoramento será feito a través de ferramentas que calculam indicadores e 
 | Simplecov    | Ferramenta de analise de cobertura de código para Ruby on Rails. |
 | RuboCop      | Um analisador de código estático Ruby, baseado no guia de estilo da comunidade Ruby |
 | Coveralls    | Analisador de cobertura de código integrado ao ambiente de integração continua |
-
+| Travis       | Ferramenta de integração contínua que executa todos os testes da aplicação a fim de garantir que novas adições não provoquem uma falha na aplicação. |
+| Heroku       | Ferramenta de deploy automatico da aplicação para homologação |
+| Github       | Forge utilizado para manter o controle do desenvolvimento, por onde o Travis e o Coveralls estaram disponíbilizando feedback sobre o status das features em desenvolvimento. |
 
  Com o auxilio destas ferramentas serão coletadas as seguintes medições e seus devidos níveis de aceitação:
 
@@ -68,6 +71,8 @@ O monitoramento será feito a través de ferramentas que calculam indicadores e 
 | Duplicação de Código     | Indicativo de refatoração.                                                         | Indicador de refatoração e necessiddae de generalização de código.                                                                                                                                                                                             |
 | Cobertura de Código      | >= 30% para R1. >= 90% para R2.                                                    | Coberturas exigidas pela disciplina. Cobertura de código é importante para evitar bugs em produção que podem comprometer o software como um todo.                                                                                                              |
 |                          |                                                                                    |                                                                                                                                                                                                                                                                |
+
+
 
 ## Referências
 
