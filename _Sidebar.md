@@ -63,3 +63,6 @@
 ## Protótipo
 
 * :white_check_mark: [Alta fidelidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Protótipo)
+
+## Cliente
+* :white_check_mark: [Modelagem do processo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Modelagem-de-processo-do-cliente)
