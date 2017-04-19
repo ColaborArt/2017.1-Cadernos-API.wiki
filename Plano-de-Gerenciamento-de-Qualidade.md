@@ -6,7 +6,7 @@
  | 29/03/2017 | 0.0.2  | Introdução              | Fábio Teixeira |
  | 30/03/2017 | 0.0.3  | Métricas                | Fábio Teixeira |
  | 31/03/2017 | 0.0.4  | Métricas                | Fábio Teixeira |
- | 18/04/2017 | 0.0.5  | Métricas                | Fábio Teixeira |
+ | 18/04/2017 | 1.0.0  | Métricas                | Fábio Teixeira |
 
 ***
 
