@@ -117,7 +117,6 @@ No estado atual, a organização de ideias no instituto de artes é feita manual
 O software atende a comunidade acadêmica a fim de tornar mais prático o compartilhamento de projetos artísticos, assegurando que seus clientes, professores, alunos do instituto de artes possam se conectar e mostrar seus trabalhos construídos ou em construção.
 Os usuários são os próprios clientes com perfil de tornar seus projetos uma vitrine para projetos posteriores contendo um acervo de anexos e relatos de sua construção.
 O software possui duas equipes de envolvidos, todos alunos da Universidade de Brasília, que se separam em uma equipe de desenvolvimento, trabalham na programação do software, documentação de uma maneira mais sintética do software. Equipe de gestão gere artefatos, controla o andamento do projeto e guia áreas da equipe de desenvolvimento.
-
 #### 3.1 Demografia dos mercados
 A necessidade de proporcionar a funcionalidade transdisciplinar com o intuito de trazer a facilidade de organizar arquivos como fotos, músicas, iluminação, dentre outros requisitos necessários que um projeto necessita. Além disso,  devido a necessidade que o mercado da música, artes plásticas, visuais dentre outras necessitam, pois esse mercado necessita de um software que ajude na organização em tempo cronológico, possibilitando assim uma visão mais abrangente do que está sendo realizado.
 #### 3.2 Resumo dos envolvidos
@@ -236,8 +235,16 @@ Quanto a capacidade do servidor, podemos afirmar que o tipo de dado que será ar
 #### 4.4 Custos e Preços
 
 Pelo escopo inicial do projeto, o custo que terá o aplicativo será no âmbito de desenvolvimento, onde estão inclusos o tempo de produção, o material utilizado para desenvolvimento do software,  lançamento na store, que seria  na  Google Play(25 dólares), manutenção dentre outros, sendo que para os usuários não terá custo para usufruir do software, futuramente poderão vir novos custos como o do banco de dados, segundo dados da Microsoft Azure para manter um banco de dados com 156 gigas é preciso pagar 12 reais por hora, para armazenar a demanda de projetos e ideias, o que até poderá mudar a decisão de tornar grátis o app.
-####  4.5 Licenciamento e Instalação
- //todo
+
+#### 4.5 Licenciamento e Instalação
+
+A licença de Software adotada para o desenvolvimento do projeto é GPL 3.0.
+De modo geral, a licença GPL tem como base 4 liberdades que se encaixam no contexto do projeto:
+* A liberdade de executar o programa, para qualquer propósito (liberdade nº 0)
+* A liberdade de estudar como o programa funciona e adaptá-lo às suas necessidades (liberdade nº 1). O acesso ao código-fonte é um pré-requisito para esta liberdade.
+* A liberdade de redistribuir cópias de modo que você possa ajudar ao seu próximo (liberdade nº 2).
+* A liberdade de aperfeiçoar o programa e liberar os seus aperfeiçoamentos, de modo que toda a comunidade beneficie deles (liberdade nº 3). O acesso ao código-fonte é um pré-requisito para esta liberdade
+Se trata de uma licença recíproca total cuja principal característica diz que qualquer trabalho derivado do original deve ser redistribuído e disponibilizado sob os mesmos termos da licença original. Seus termos podem ser conferidos no arquivo [License](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/blob/homolog/README.md)
 
 ### 5. Recursos do Produto
 
