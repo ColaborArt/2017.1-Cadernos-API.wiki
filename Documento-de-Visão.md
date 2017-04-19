@@ -244,6 +244,7 @@ De modo geral, a licença GPL tem como base 4 liberdades que se encaixam no cont
 * A liberdade de estudar como o programa funciona e adaptá-lo às suas necessidades (liberdade nº 1). O acesso ao código-fonte é um pré-requisito para esta liberdade.
 * A liberdade de redistribuir cópias de modo que você possa ajudar ao seu próximo (liberdade nº 2).
 * A liberdade de aperfeiçoar o programa e liberar os seus aperfeiçoamentos, de modo que toda a comunidade beneficie deles (liberdade nº 3).
+
 O acesso ao código-fonte é um pré-requisito para esta liberdade
 Se trata de uma licença recíproca total cuja principal característica diz que qualquer trabalho derivado do original deve ser redistribuído e disponibilizado sob os mesmos termos da licença original. Seus termos podem ser conferidos no arquivo [License](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/blob/homolog/README.md)
 
