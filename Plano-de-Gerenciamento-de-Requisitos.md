@@ -90,6 +90,9 @@ A matriz de rastrabilidade de requisitos é uma tabela que liga os requisitos de
 ### 4.1 Versão 1
 ![Primeira matriz de rastreabilidade](./images/rast01.png)
 
+### 4.2 Versão 2
+![Segunda matriz de rastreabilidade](./images/rast02.png)
+
 ### 5. Gerenciamento de Mudanças de Requisitos
 Como em qualquer artefato, os requisitos do projeto podem mudar, para tal deve-se tomar algumas medidas para controlar bem
 essas mudanças. Primeiramente, será mantida a Baseline da matriz de rastreabilidade nos tópicos acima, de forma que seja possível mostrar grandes mudanças em interdependências dos requisitos. 

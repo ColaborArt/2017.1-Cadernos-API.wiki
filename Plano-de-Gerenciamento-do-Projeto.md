@@ -8,7 +8,7 @@
 | 19/03/2017 | 0.1.0  | Adição de Ciclo de Vida e Planos de Gerenciamento | Fábio Teixeira |
 | 20/03/2017 | 0.1.1  | Adição de baseline | Fábio Teixeira |
 | 23/03/2017 | 0.1.2  | Links para os planos | Fábio Teixeira |
-
+| 23/03/2017 | 0.1.3  | Links para os planos | Gabriel Araújo |
 
 ***
 
@@ -67,17 +67,22 @@ Dentre as boas práticas do XP, estão:
 * O cliente defini testes de aceitação na fase inicial do projeto.
 * Testar continuamente.
 
-## 3. Base Line
+## 3. Baseline
 
  O projeto Caderno terá um foco maior em dispositivos móveis, mas já planejando o seu crescimento e uma possível plataforma web e/ou desktop para o mesmo, este utilizara de uma API que irá possibilitar o seu crescimento independente de plataforma. Devido ao tempo dado durante as disciplinas de GPP/MDS será dado um maior foco na API e uma aplicação mobile.
 
-### 3.1 Cronograma do projeto
+### 3.1 Tempo
 
-O cronograma do projeto está disponível no seguinte link: [Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Cronograma)
+O artefato central para gerenciamento de prazos, é o cronograma do projeto que está disponível no seguinte link: [Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Cronograma).
 
-### 3.2 Estrutura Analítica do Projeto
+### 3.2 Escopo
 
-Todas as versões podem ser encontradas no seguinte link: [Estrutura Analítica de Projeto (EAP)](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Estrutura-Anal%C3%ADtica-de-Projeto-(EAP))
+O escopo, gerenciado conforme o plano de gerenciamento de escopo, é mantido nos casos de uso, de maneira mais macro ele se encontra como entregas na [Estrutura Analítica de Projeto (EAP)](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Estrutura-Anal%C3%ADtica-de-Projeto-(EAP)). Os tópicos que derivam os casos de uso de uma maneira mais completa, estão presentes no documento de visão, alguns são rastreados na [Matriz de rastreabilidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Requisitos#4-matriz-de-rastreabilidade).
+
+### 3.3 Custos
+
+Os custos são gerenciados dentro de uma tabela de custos, que calcula valor agregado, valor real, valor planejado, indices de desempenho e variações. Essa tabela tem atividades definidas no [Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Cronograma).
+
 
 ## 4. Planos de Gerenciamento
 
@@ -85,17 +90,12 @@ Os planos de gerenciamento que serão utilizados nesse projeto são:
 
 * [Plano de gerenciamento de escopo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
 * [Plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Risco)
-* Plano de gerenciamento de custos
+* [Plano de gerenciamento de custos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Custos)
 * [Plano de gerenciamento de requisitos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Requisitos)
-* Plano de gerenciamento de comunicação
-* Plano de gerenciamento das partes interessadas
+* [Plano de gerenciamento de comunicação](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Comunicação)
 * [Plano de gerenciamento de qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Qualidade)
 * [Plano de gerenciamento de configuração de software](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-gerenciamento-de-configura%C3%A7%C3%A3o-de-software)
-* Plano de gerenciamento de recursos humanos
-* Plano de gerenciamento de aquisições
-
 
 ## 5. Referências
 - Rational Unified Process. Disponível em:<http://www.funpar.ufpr.br:8080/rup/process/ovu_proc.htm>
 - Extreme Programming – Conceitos e Práticas. Disponível em:<http://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498>
-

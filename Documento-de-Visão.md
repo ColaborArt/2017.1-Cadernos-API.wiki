@@ -40,8 +40,8 @@
 	4. Custos e preços
 	5. Licenciamento e instalação
 5. Recursos do produto
-	1. Criação de projetos
-	2. Criação de subprojetos
+	1. Criação de cadernos
+	2. Criação de subcadernos
 	3. Criação de tarefas
 	4. Geração de um caderno
 6. Restrições
@@ -62,30 +62,25 @@
 O documento tem como objetivo compartilhar e organizar detalhes da produção de um trabalho artístico. Com o intuito de levantar os requisitos tanto funcionais como não funcionais a serem considerados nos processos do projeto, tendo em vista uma visão mais ampla sobre as definições, acrônimos e abreviações durante todo o projeto.
 
 #### 1.1 Finalidade
-Uma aplicação multiplataforma com foco na facilidade de uso em plataforma mobile, capaz de organizar de forma cronológica todas as etapas de elaboração de um projeto artístico, sendo possível o compartilhamento de imagens, vídeos, arquivos de áudio e texto para que no final se gere um caderno de projeto que mostre como surgiu a idéia, os passos que levaram a sua concretização e todos os envolvidos no projeto. Este caderno seria um resumo organizado e didático do projeto que auxiliaria na divulgação dos envolvidos e do próprio projeto.
+Uma aplicação multiplataforma com foco na facilidade de uso em plataforma mobile, capaz de organizar de forma cronológica todas as etapas de elaboração de um projeto artístico, sendo possível o compartilhamento de imagens, vídeos, arquivos de áudio e texto para que no final se gere um caderno de projeto que mostre como surgiu a idéia, os passos que levaram a sua concretização e todos os envolvidos no caderno. Este caderno seria um resumo organizado e didático do projeto que auxiliaria na divulgação dos envolvidos e do próprio projeto.
 
 #### 1.2 Escopo
-O sistema permite a interação entre pessoas atrelados a construção de um projeto no meio artístico, compartilhando documentos, imagens, áudios, vídeos e texto.
-O usuário cria subtemas de um projeto e compartilha com demais colaboradores em ordem cronológica de uma maneira viável capaz de buscar e encontrar cenários capazes de enriquecer sua explanação.
-Após o término do projeto, todos os subtemas, tarefas e adendos são postos em um caderno de projetos onde se autorizado pelo líder, é acessível para a comunidade. Neste caderno é possível buscar as informações de uma maneira lógica e saber de tudo que foi compartilhado, anexos, textos, origem do projeto em ordem cronológica.
+O sistema permite a interação entre pessoas atreladas à construção de um caderno no meio artístico, compartilhando documentos, imagens, áudios, vídeos e texto.
+O usuário cria um tema e compartilha com demais colaboradores em ordem cronológica de uma maneira viável capaz de buscar e encontrar cenários capazes de enriquecer sua explanação.
+Neste caderno é possível buscar as informações de uma maneira lógica e saber de tudo que foi compartilhado, anexos, textos, origem do projeto em ordem cronológica. Também é possível imprimir o caderno para eventuais usos.
 
-#### 1.3 Definições, Acrônimos e Abreviações
- //todo
-
-#### 1.4 Referencias
-
-#### 1.5 Visão Geral
+#### 1.3 Visão Geral
 O documento de visão contém alguns resumos dos usuários, dos envolvidos no projeto, das utilidades do produto, dos problemas de criação que poderão ser encontrados, dentre eles o período de tempo, a análise das concorrentes do software e o impacto social que a inovação do projeto poderia ter.
 
 ### 2. Posicionamento
 
 #### 2.1 Oportunidade de negócios
-No estado atual, a organização de projetos no instituto de artes é feita manualmente, por meio de várias folhas soltas e cadernos, e cabe ao líder do projeto, normalmente um professor, organizar tudo e posteriormente colocá-los em ordem cronológica dos acontecimento. Assim o sistema, vem como solução para agilizar o processo de organização de projetos artísticos, evitando problemas que ocorrem, como perda de dados, ou necessidade de enorme espaço físico para guardar dados de vários projetos.
+No estado atual, a organização de ideias no instituto de artes é feita manualmente, por meio de várias folhas soltas e cadernos, e cabe ao líder do caderno, normalmente um professor, organizar tudo e posteriormente colocá-los em ordem cronológica dos acontecimentos. Assim o sistema, vem como solução para agilizar o processo de organização de cadernos artísticos, evitando problemas que ocorrem, como perda de dados, ou necessidade de enorme espaço físico para guardar dados de vários cadernos.
 
 #### 2.2 Descrição do problema
 |    O problema de      | Dificuldade em encontrar uma plataforma de desenvolvimento artístico colaborativo.    |
 | :--------------: |:------:|
-| afeta  | Todos os envolvidos no projeto    |
+| afeta  | Todos os envolvidos no processo de criação do caderno.    |
 | cujo impacto é  | Dificuldade de comunicação entre os envolvidos no projeto pode resultar em inconsistências no produto final.    |
 | uma boa solução seria | Uma solução em software que pudesse unir os integrantes de um projeto em um ambiente digital.     |
 
@@ -93,13 +88,13 @@ No estado atual, a organização de projetos no instituto de artes é feita manu
 
 | O problema de  |  Organização dos materiais digitais que compõem o processo criativo de um projeto.    |
 | :--------------: |:------:|
-| afeta | Todos os envolvidos no projeto |
+| afeta | Todos os envolvidos no processo de criação do caderno. |
 | cujo impacto é | Ao final do projeto, há falta de rastreabilidade das ideias que originaram o produto final. |
 | uma boa solução seria | Uma solução em software que pudesse organizar os materiais, possibilitando futura consulta em ordem cronológica. |
 | o problema de | Organização dos materiais físicos que compõem o processo criativo de um projeto.|
-| afeta | Todos os projetos |
+| afeta | Todos os envolvidos no processo de criação do caderno. |
 | cujo impacto é | Com o grande número de materiais físicos, existe dificuldade de manipulação e armazenamento. |
-| uma boa solução seria | Uma solução em software que possibilitasse o upload de arquivos e anotações para que grande parte do material fosse digitalizada. |
+| uma boa solução seria | Uma solução em software que possibilitasse o upload de arquivos e anotações para que grande parte do material possa ser digitalizado. |
 
 #### 2.3 Sentença de Posição do Produto
 | Para  |  Instituto de Artes UnB    |
@@ -121,8 +116,7 @@ No estado atual, a organização de projetos no instituto de artes é feita manu
 ### 3. Descrição dos envolvidos e dos usuários
 O software atende a comunidade acadêmica a fim de tornar mais prático o compartilhamento de projetos artísticos, assegurando que seus clientes, professores, alunos do instituto de artes possam se conectar e mostrar seus trabalhos construídos ou em construção.
 Os usuários são os próprios clientes com perfil de tornar seus projetos uma vitrine para projetos posteriores contendo um acervo de anexos e relatos de sua construção.
-O software possui duas equipes de envolvidos, todos alunos da Universidade de Brasília, que se separam em uma equipe de desenvolvimento, trabalham na programação do software, documentação de uma maneira mais sintética do software. Equipe de gestão gere artefatos, controla o andamento do projeto e guia áreas da equipe de desenvolvimento.
-
+O software possui duas equipes de envolvidos, todos alunos da Universidade de Brasília, que se dividem em: Equipe de desenvolvimento, trabalha na programação do software e na documentação de uma maneira mais sintética. Equipe de gestão, que gere os artefatos, controla o andamento do projeto e guia áreas da equipe de desenvolvimento.
 #### 3.1 Demografia dos mercados
 A necessidade de proporcionar a funcionalidade transdisciplinar com o intuito de trazer a facilidade de organizar arquivos como fotos, músicas, iluminação, dentre outros requisitos necessários que um projeto necessita. Além disso,  devido a necessidade que o mercado da música, artes plásticas, visuais dentre outras necessitam, pois esse mercado necessita de um software que ajude na organização em tempo cronológico, possibilitando assim uma visão mais abrangente do que está sendo realizado.
 #### 3.2 Resumo dos envolvidos
@@ -141,7 +135,8 @@ A necessidade de proporcionar a funcionalidade transdisciplinar com o intuito de
 | Gerente do projeto transdiciplinar | Pessoas que tem a necessidade de acompanhar o projeto e gerar seu caderno de ao final do produto. |
 
 #### 3.4 Ambiente do usuário
-O ambiente será mobile com intuito de compartilhamento de projetos artísticos. O usuário definirá subtemas no seu projeto e seus documentos onde a equipe responsável anexará qualquer artefato que achar válido para aquele tema, contendo uma ordem cronológica de envio de seus contribuidores. O número de participantes é a designar para cada projeto, onde estarão em completo compartilhamento de trabalhos feitos, programação de de idéias e documentos que lhe acharem válidos.
+O ambiente será _mobile_ com intuito de compartilhamento de projetos artísticos. O usuário definirá subtemas no seu projeto e seus documentos onde a equipe responsável anexará qualquer artefato que achar válido para aquele tema, contendo uma ordem cronológica de envio de seus contribuidores. O número de participantes está a designar para cada caderno, onde cada participante terá o compartilhamento de trabalhos feitos, programação de idéias e documentos.
+
 
 #### 3.5 Perfil dos envolvidos
 
@@ -211,10 +206,11 @@ O Deviantart, app utilizado para divulgar trabalhos artísticos, concorre com no
 
  ### 4. Visão Geral do Produto
 
-A perspectiva é de que o produto seja um app com capacidade de organizar produções artísticas, com ordem cronológica e que aumente a comunicação entre as várias áreas que um projeto requer.
+A perspectiva é de que o produto seja um app com capacidade de organizar produções artísticas, com ordem cronológica e que aumente a comunicação entre as várias áreas de conhecimento.
+
 #### 4.1 Perspectiva do Produto
 
-O aplicativo faz parte de um sistema maior, no qual será um meio de organização para o fim de uma produção artística, visando facilitar e organizar todos os processos que envolvem uma produção. A outros produtos parecidos, como o trello, só que o aplicativo a ser produzido é bem mais voltado a área das artes.
+O aplicativo faz parte de um sistema maior, no qual será um meio de organização para o fim de uma produção artística, visando facilitar e organizar todos os processos que envolvem uma produção.
 
 #### 4.2 Resumo dos recursos
 | Benefício para o Cliente                                                                                                | Recursos de suporte                                                                                                                                                                                           |
@@ -239,32 +235,33 @@ Quanto a capacidade do servidor, podemos afirmar que o tipo de dado que será ar
 #### 4.4 Custos e Preços
 
 Pelo escopo inicial do projeto, o custo que terá o aplicativo será no âmbito de desenvolvimento, onde estão inclusos o tempo de produção, o material utilizado para desenvolvimento do software,  lançamento na store, que seria  na  Google Play(25 dólares), manutenção dentre outros, sendo que para os usuários não terá custo para usufruir do software, futuramente poderão vir novos custos como o do banco de dados, segundo dados da Microsoft Azure para manter um banco de dados com 156 gigas é preciso pagar 12 reais por hora, para armazenar a demanda de projetos e ideias, o que até poderá mudar a decisão de tornar grátis o app.
-####  4.5 Licenciamento e Instalação
- //todo
+
+#### 4.5 Licenciamento e Instalação
+
+A licença de Software adotada para o desenvolvimento do projeto é GPL 3.0.
+De modo geral, a licença GPL tem como base 4 liberdades que se encaixam no contexto do projeto:
+* A liberdade de executar o programa, para qualquer propósito (liberdade nº 0)
+* A liberdade de estudar como o programa funciona e adaptá-lo às suas necessidades (liberdade nº 1). O acesso ao código-fonte é um pré-requisito para esta liberdade.
+* A liberdade de redistribuir cópias de modo que você possa ajudar ao seu próximo (liberdade nº 2).
+* A liberdade de aperfeiçoar o programa e liberar os seus aperfeiçoamentos, de modo que toda a comunidade beneficie deles (liberdade nº 3).
+
+O acesso ao código-fonte é um pré-requisito para esta liberdade. Se trata de uma licença recíproca total cuja principal característica diz que qualquer trabalho derivado do original deve ser redistribuído e disponibilizado sob os mesmos termos da licença original. Seus termos podem ser conferidos no arquivo [License](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/blob/homolog/license)
 
 ### 5. Recursos do Produto
 
 #### 5.1 Gestão de projetos
 Criação e gestão dos projetos principais, compostos por subprojetos. O projeto deve poder ser criado, deletado, ter seus atributos modificados e ser exportado para um Caderno.
 
-#### 5.2 Gestão de subprojetos
-Criação e gestão de subprojetos dentro de um projeto já existente. O subprojeto, compondo um projeto, deve poder ser criado, deletado e ter seus atributos modificados.
+#### 5.2 Gestão de tarefas
+Criação e gestão de tarefas dentro de uma atividade existente. A tarefa, compondo uma atividade, deve poder ser criada, deletada e ter seus atributos modificados. A sua data de criação é de grande importância para a aplicação pois, a partir dela, será feita a organização dos documentos e materiais em ordem cronológica.
 
-#### 5.3 Gestão de tarefas
-Criação e gestão de tarefas dentro de um subprojeto já existente. A tarefa, compondo um subprojeto, deve poder ser criada, deletada e ter seus atributos modificados. A sua data de criação é de grande importância para a aplicação pois, a partir dela, será feita a organização dos documentos e materiais em ordem cronológica.
+#### 5.3 Geração de um caderno
+Criação de um caderno referente a um projeto. No caderno, devem estar listados as atividade existentes. As informações do caderno devem estar separadas em capítulos. Cada capítulo contém as tarefas de uma atividade específica dispostas em ordem cronológica para facilitar interpretação dos dados em momento posterior à finalização do projeto.
+
+### 6. Intervalos de Qualidade
 
 
-
-#### 5.4 Geração de um caderno
-Criação de um caderno referente a um projeto. No caderno, devem estar listados os subprojetos existentes assim como suas respectivas tarefas. As informações do caderno devem estar separadas em capítulos. Cada capítulo contém as tarefas de um subprojeto específico dispostas em ordem cronológica para facilitar interpretação dos dados em momento posterior à finalização do projeto.
-
-### 6. Restrições
- //todo
-
-### 7. Intervalos de Qualidade
- //todo
-
-### 8. Precedência e Prioridade
+### 7. Precedência e Prioridade
 Em ordem de prioridade, temos:
 
 1. Gestão de projeto, para que seja possível formar os subprojetos;
@@ -272,32 +269,3 @@ Em ordem de prioridade, temos:
 3. Gestão de tarefas, para que seja possível organizar e documentar o processo criativo no Caderno;
 4. Geração de Caderno;
 
-### 9. Outros Requisitos do Produto
-  //todo
-
-#### 9.1 Padrões Aplicáveis
- //todo
-
-#### 9.2 Requisitos do Sistema
- //todo
-
-#### 9.3 Requisitos de Desempenho
-  //todo
-
-#### 9.4 Requisitos Ambientais
-  //todo
-
-### 10. Requisitos de Documentação
- //todo
-
-#### 10.1            Manual do Usuário
-//todo
-
-#### 10.2            Ajuda On-line
-//todo
-
-#### 10.3            Guias de Instalação e de Configuração, e Arquivo Leiame
-//todo
-
-#### 10.4            Rotulação e Embalagem
-//todo

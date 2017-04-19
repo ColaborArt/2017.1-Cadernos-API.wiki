@@ -21,7 +21,7 @@ O escopo do projeto _Cadernos_ tem como base as funcionalidades primordiais para
 
 ### 5.1 Premissas do Projeto
 
-A seguir são apresentadas as premissas do projeto Cidade Democrática:
+A seguir são apresentadas as premissas do projeto Cadernos:
 
 * A plataforma _Cadernos_ tornará a organização do processo criativo do LTM mais fácil, organizado e de reprodução com uma curva de aprendizado menor.
 * A plataforma _Cadernos_ trará uma visão geral dos projetos desenvolvidos pelo LTM.
