@@ -6,17 +6,15 @@
     1. Breve Descrição     
 2. Fluxo de Eventos
     1. Fluxo Básico
-    2. Fluxos alternativos
         1. Editar Usuário
-    3. Fluxo de exceção
-        1. Campos preenchidos incorretamente
+    2. Fluxo de exceção
+        1. Atividades inexistentes no caderno
 3. Condições prévias
     1. Condições prévias do fluxo básico
     2. Condições prévias do fluxo alternativo
 4. Condições posteriores
     1. Condição posterior ao fluxo básico
 5. Mensagens
-6. Regras do negócio
 
 # Especificação de caso de uso - Gerar E-Book
 
