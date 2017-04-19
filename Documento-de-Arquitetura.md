@@ -106,7 +106,7 @@ As Views são os Subscribers que observam as mudanças na Store(Publisher) e sã
 - Disponibilidade: O sistema deve funcionar em 99% do tempo.
 
 ### 4. Visão de Casos de uso
-![Model Use Case](https://github.com/lucasmidlhey/ImageCadernoAPI/blob/master/caso_de_uso.png)
+![Model Use Case](https://github.com/victorcmoura/CadernosImageRepository/blob/master/UseCase%20DiagramCadernos2.jpg)
 
 #### 4.1 Atores
 - Líder: Coordena toda atividade proposta pelo artista e gera o caderno no final.
