@@ -27,7 +27,7 @@ Este caso de uso permite ao usuário criar, deletar ou editar uma atividade que 
 O fluxo básico se dá quando o usuário cria o projeto e tem o poder de mexer nos arquivos
 1. O sistema apresenta a seguinte opção:
     1. Criar atividade
-2. O usuário solicita a criação de atividade.
+2. O usuário solicita a criação de atividade. [FE01]
 3. O usuário preenche os campos apresentados pelo sistema.
 4. O usuário solicita o envio dos dados.
 5. O sistema realiza a validação dos dados enviados.
@@ -64,12 +64,12 @@ Inicia-se com o usuário tentando editar, excluir ou adicionar uma atividade que
     1. Editar.
     2. Excluir.
     3. Alterar. 
-2. O usuário é alertado sobre as suas permissões no sistema.
+2. O usuário é alertado sobre as suas permissões no sistema. [ME03]
 3. O usuário é redirecionado à página anterior.
 #### 2.3.2 Fluxo de Exceção 02[FE02]
 Inicia-se com o usuário com permissão tentando editar ou excluir uma atividade no sistema, que não existe.
 1. O usuário solicita a exclusão de uma atividade.
-2. O sistema gera uma mensagem de erro.
+2. O sistema gera uma mensagem de erro. [ME02]
 3. O usuário retorna à página anterior.
 # 3. Requisitos Especiais
 Nenhum requisito especial identificado.
@@ -82,6 +82,7 @@ Uma mensagem de Adição/Exclusão/Atualização concluída com sucesso é mostr
 
 1.  [ME01] - “Atividade gerada com sucesso”.
 2.  [ME02] - “Atividade inexistente”.
+3.  [ME03] - "Acesso negado"
 
 
 
