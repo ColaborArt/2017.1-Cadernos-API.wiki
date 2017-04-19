@@ -154,12 +154,10 @@ Esta camada está alocado todos os dados consistentes que definem uma entidade. 
 ##### 5.2.3 Controller (Controlador)
 Esta camada é responsável pela comunicação entre Model e View de modo que utiliza métodos para fazer está interação. Por exemplo quando um usuário quer acessar algum caderno pelo software ele interage acessando pela view onde há um controlador que remete para a model acessando assim ao banco de dados.
 
-### 6. Visão de processos
-### 7. Visão de implantação
-### 8. Visão de implementação
+### 6. Visão de implementação
 No pacote View ficarão todos os arquivos referentes a parte visual do software, que são os arquivos HTML e CSS e Java Script. O pacote Model faz a comunicação entre o objetos e o banco de dados, fazendo as validações vindas da controller. O pacote Controller é responsável por gerenciar os dados do usuário e enviar para os locais certos para que o dado seja tratado. Os componentes importantes são os tangíveis, que são os executáveis entregues ao cliente, e os componentes de criação de criação (como o código-fonte).  
 
-#### 8.1 Visão Geral
+#### 6.1 Visão Geral
 
 * Camada de Apresentação do aplicativo: é a página principal, onde tem a opção do usuário se cadastrar ou pesquisar projetos de outros artistas.
 
@@ -198,10 +196,10 @@ No pacote View ficarão todos os arquivos referentes a parte visual do software,
 * Camada de autenticação: A camada fará todo o tratamento para validar os dados correspondentes com o que foi enviado pelo usuário.
 
 
-### 9. Tamanho e Desempenho
+### 7. Tamanho e Desempenho
 Inicialmente o aplicativo será de uso pessoal da cliente, que demandou a criação do software, e dos colabores dela, por ela ser artista e estar engajada em vários projetos a quantidade de dados a ser tratada será grande, os bancos de dados poderão ter aumento de demanda, o desempenho pode ser definido pelo o aparelho celular que está sendo utilizado, pela conexão de internet, mas também pela qualidade do código, que seguirá certos padrões de programação para facilitar a manutenção, a aplicação híbrida tem um desempenho próximo das aplicações puramente ativas, como o aplicativo não demanda gráficos complexos a nossa estratégia de aplicação irá satisfazer os requisitos do usuário, sem causar maiores problemas.
 
 
-### 10. Qualidade
+### 8. Qualidade
 A arquitetura utilizada no sistema tem efeito direto em sua consistência, pois seguindo os padrões utilizados na arquitetura MVC que é bastante utilizada e testada, teremos um sistema mais confiável. Além disso para evitar que qualquer tipo de interceptação tenham acesso aos dados, usaremos o protocolo HTTPS, para encriptar os dados enviados, aumentando assim a segurança do usuário.
 O software suporta padrões gráficos, e fornece uma interface interativa e auto-explicativa para o usuário. Além disso, possuirá padrão de segurança que proporcionará ao usuário a privacidade de seus dados.

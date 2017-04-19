@@ -17,7 +17,7 @@
 
 * :white_check_mark: [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Cronograma)
 
-  * :ballot_box_with_check: [Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Cronograma)
+  * :white_check_mark: [Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Cronograma)
 
 * :white_check_mark: [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Custos)
 
@@ -25,14 +25,14 @@
 
 * :white_check_mark: [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Escopo)
 
-  * :ballot_box_with_check: [EAP](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Estrutura-Anal%C3%ADtica-de-Projeto-(EAP))
+  * :white_check_mark: [EAP](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Estrutura-Anal%C3%ADtica-de-Projeto-(EAP))
   * :white_check_mark: [Relatório de Mudança](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relat%C3%B3rio-de-Mudan%C3%A7a)
 
 * :white_check_mark: [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Requisitos)
 
 * :white_check_mark: [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
-   * :ballot_box_with_check: [Relatório de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relat%C3%B3rio-de-Qualidade)
+   * :white_check_mark: [Relatório de Qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relat%C3%B3rio-de-Qualidade)
 
 
 * :white_check_mark: [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Risco)
@@ -41,7 +41,7 @@
 
 ## Artefatos de Desenvolvimento
 
-* :ballot_box_with_check: [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Documento-de-Arquitetura)
+* :white_check_mark: [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Documento-de-Arquitetura)
 * :white_check_mark: [Documento de Visão](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Documento-de-Vis%C3%A3o)
 
 ## Casos de Uso
@@ -58,7 +58,7 @@
 * :white_check_mark: [TC - Gerar E-book](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste-de-Gerar-E-book)
 * :white_check_mark: [TC - Manter usuário](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste-de-Manter-Usu%C3%A1rio)
 
-* :ballot_box_with_check: [Relatório de Execução de Casos de Teste](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste)
+* :white_check_mark: [Relatório de Execução de Casos de Teste](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste)
 
 ## Protótipo
 
@@ -66,3 +66,7 @@
 
 ## Cliente
 * :white_check_mark: [Modelagem do processo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Modelagem-de-processo-do-cliente)
+
+## Legenda
+ :white_check_mark: Finalizado
+ :ballot_box_with_check: Não finalizado

@@ -3,6 +3,7 @@
 | Data       | Versão |           Modificação           | Autor          |
 | :---------:|:------:|:--------------------------------|:---------------|
 | 30/03/2017 | 0.0.1  |        Criação do documento     | Eduardo Castro |
+| 19/04/2017 | 0.0.2  |        Adicionando gráficos e planilhas     | Gabriel Araújo |
 
 ## 1. Objetivo
 
@@ -58,7 +59,11 @@ Em relação ao espaço físico utilizado para o trabalho, por se tratar de uma 
 
 ### 4.1. Total de horas trabalhadas
 
+[Planilha de Horas Trabalhadas](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planilha-de-horas-alunos.pdf)
+
 ### 4.2. Total de gastos
+
+[Planilha de gastos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planilha-de-horas-resumo.pdf)
 
 ### 4.3. Gráfico 01 (Valor Planejado, Valor Agregado e Custo Real)
 
@@ -74,4 +79,5 @@ Em relação ao espaço físico utilizado para o trabalho, por se tratar de uma 
 
 ## 5. Responsável pelo relatório
 
-Eduardo de Oliveira Castro.
+* Eduardo de Oliveira Castro.
+* Gabriel Araújo;
