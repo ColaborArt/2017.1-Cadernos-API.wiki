@@ -34,7 +34,7 @@ Descrição - Este caso de uso permite ao usuário visualizar os cadernos que fo
 
 ### 2.2               Fluxos Alternativos
 1. Fluxo Alternativo 01[FA01] -  Inicia-se quando o usuário quer visualizar o cronograma dos três tópicos unidos em ordem cronológica
-    1. O usuário acessa o caderno.
+    1. O usuário acessa o caderno. [FE01]
     2. O sistema apresenta duas opções de visualização:
         1. Visualização em tópicos divididos: Criação, teoria e experimento
         2. Visualização em ordem cronológico (os 3 tópicos unidos)
