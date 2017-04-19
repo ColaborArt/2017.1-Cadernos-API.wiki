@@ -17,7 +17,7 @@
 
 * :white_check_mark: [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Cronograma)
 
-  * :ballot_box_with_check: [Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Cronograma)
+  * :white_check_mark: [Cronograma](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Cronograma)
 
 * :white_check_mark: [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Plano-de-Gerenciamento-de-Custos)
 
