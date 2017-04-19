@@ -24,8 +24,8 @@ Este caso de uso irá permitir a criação de um perfil de usuário e a edição
 1. O sistema apresenta a seguinte opção:
 2. Criar usuário.
 3. O sistema solicita o preenchimento dos campos.
-4. O sistema solicita a confirmação de criação de usuário.
-5. O sistema realiza a validação dos dados enviados.
+4. O usuário solicita a criação de usuário. 
+5. O sistema realiza a validação dos dados enviados. [FE01]
 6. O sistema registra os dados inseridos nos campos.
 7. O sistema apresenta mensagem de confirmação de criação de novo usuário.[ME01]
 8. O caso de uso é encerrado.
@@ -35,14 +35,19 @@ Este caso de uso irá permitir a criação de um perfil de usuário e a edição
 Editar Usuário
 2. O sistema habilita a edição dos campos necessários previamente preenchidos.
 3. O cliente edita as informações desejadas e solicita confirmação de suas ações.
-4. O sistema realiza a validação dos dados preenchidos.
+4. O sistema realiza a validação dos dados preenchidos. [FE02]
 5. O sistema apresenta mensagem confirmando a edição dos dados.[ME02]
 6. O sistema sobrescreve os dados anteriores.  
-### 2.3 Fluxo de Exceção
-Esse fluxo de exceção pode ser iniciado pelo passo 2 do fluxo básico.
-O sistema identifica a solicitação de registro de dados inválidos.
-O sistema apresenta mensagem de erro notificando o usuário sobre o erro que foi encontrado.[ME03]
-O caso de uso retorna ao fluxo de origem.
+### 2.3 Fluxos de Exceção 
+#### 2.3.1 Criação de Usuário com Atributos Inválidos [FE01]
+1. O sistema identifica a solicitação de registro de dados inválidos.
+2. O sistema apresenta mensagem de erro notificando o usuário sobre o erro que foi encontrado.[ME03]
+3. O caso de uso retorna ao fluxo de origem.
+
+#### 2.3.2 Edição de Usuário com Atributos Inválidos [FE02]
+1. O sistema identifica a solicitação de registro de dados inválidos.
+2. O sistema apresenta mensagem de erro notificando o usuário sobre o erro que foi encontrado.[ME03]
+3. O caso de uso retorna ao fluxo de origem.
         
 ### 3. Condições Prévias
 ##### 3.1 Condições prévias do fluxo básico
@@ -63,7 +68,6 @@ Os dados modificados devem ter sido sobrescritos no sistema.
 ##### 5.2 [ME02] - “As alterações foram salvas”.
 ##### 5.3 [ME03] - “Dados preenchidos incorretamente”.
 
-### 6. Regras de Negócio
 
 
 
