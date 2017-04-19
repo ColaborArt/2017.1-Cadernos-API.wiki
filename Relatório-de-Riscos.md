@@ -25,6 +25,8 @@ O objetivo desse artefato consiste em descrever os resultados dos processos defi
 | RT5 | Usabilidade não satisfatória | Software não é bem ulilizável para com os clientes | Aproximação de designers para o time, construção de protótipos e feedacks constantes dos clientes | Ir em busca de designers para modelar a experiência do usuário | Alto | Alto | 
 | RT6 | Falta de domínio na padronização de documentos, códigos, etc, podendo causar atraso e problemas de qualidade, etc | Falta de treinamento e estabelecimento de padrões disponíveis de forma acessível | Treinamento e criação de documentação específica e bem detalhada | Time se junta para refatoração | Médio | Médio |  
 | RT7 | Problemas de integração de módulos | Falta de comunicação entre o time, falta de padronização de código, falta de testes e de práticas de integração contínua e testes |  Padronização, integração contínua, testes, comunicação forte entre time | Membros envolvidos se juntam para refatorar e integrar módulos conflitantes e aplicar os padrões pré-estabelecidos | Muito alto | Alto |
+| RT8 | Monitoramento de horas | Mal monitoramento de horas trabalhadas |  Incentivo a registro de horas por parte do time | Uso de planilhas de presença, delegação de responsável por monitorar horas | Alto | Alto |
+
 
 ### 3.2 Riscos não técnicos
 
