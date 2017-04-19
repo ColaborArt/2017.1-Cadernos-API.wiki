@@ -61,7 +61,7 @@
 * :white_check_mark: [Relatório de Execução de Casos de Teste](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste)
 
 ## Protótipo
-
+* :white_check_mark: [Baixa fidelidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/layouts_v1.pdf)
 * :white_check_mark: [Alta fidelidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Protótipo)
 
 ## Cliente
