@@ -59,7 +59,7 @@ Em relação ao espaço físico utilizado para o trabalho, por se tratar de uma 
 
 ### 4.1. Total de horas trabalhadas
 
-[Planilha de Horas Trabalhadas](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Relatório-de-Custos/Planilha-de-horas-alunos.pdf)
+[Planilha de Horas Trabalhadas](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planilha-de-horas-alunos.pdf)
 
 ### 4.2. Total de gastos
 
