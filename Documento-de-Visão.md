@@ -69,12 +69,7 @@ O sistema permite a interação entre pessoas atreladas à construção de um ca
 O usuário cria um tema e compartilha com demais colaboradores em ordem cronológica de uma maneira viável capaz de buscar e encontrar cenários capazes de enriquecer sua explanação.
 Neste caderno é possível buscar as informações de uma maneira lógica e saber de tudo que foi compartilhado, anexos, textos, origem do projeto em ordem cronológica. Também é possível imprimir o caderno para eventuais usos.
 
-#### 1.3 Definições, Acrônimos e Abreviações
- //todo
-
-#### 1.4 Referencias
-
-#### 1.5 Visão Geral
+#### 1.3 Visão Geral
 O documento de visão contém alguns resumos dos usuários, dos envolvidos no projeto, das utilidades do produto, dos problemas de criação que poderão ser encontrados, dentre eles o período de tempo, a análise das concorrentes do software e o impacto social que a inovação do projeto poderia ter.
 
 ### 2. Posicionamento
@@ -255,13 +250,10 @@ Criação e gestão de tarefas dentro de uma atividade existente. A tarefa, comp
 #### 5.3 Geração de um caderno
 Criação de um caderno referente a um projeto. No caderno, devem estar listados as atividade existentes. As informações do caderno devem estar separadas em capítulos. Cada capítulo contém as tarefas de uma atividade específica dispostas em ordem cronológica para facilitar interpretação dos dados em momento posterior à finalização do projeto.
 
-### 6. Restrições
+### 6. Intervalos de Qualidade
 
 
-### 7. Intervalos de Qualidade
-
-
-### 8. Precedência e Prioridade
+### 7. Precedência e Prioridade
 Em ordem de prioridade, temos:
 
 1. Gestão de projeto, para que seja possível formar os subprojetos;
