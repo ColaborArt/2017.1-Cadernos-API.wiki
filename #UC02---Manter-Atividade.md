@@ -24,65 +24,73 @@ Este caso de uso permite ao usuário criar, deletar ou editar uma atividade que 
 * Usuário Líder
 # 2. Fluxo de Eventos
 ### 2.1 Fluxo Básico
-O fluxo básico se dá quando o usuário cria o projeto e tem o poder de mexer nos arquivos
 1. O sistema apresenta a seguinte opção:
     1. Criar atividade
 2. O usuário solicita a criação de atividade. [FE01]
-3. O usuário preenche os campos apresentados pelo sistema.
+3. O usuário insere os dados solicitados.
 4. O usuário solicita o envio dos dados.
-5. O sistema realiza a validação dos dados enviados.
+5. O sistema realiza a validação dos dados enviados. [FE05]
 6. O sistema gera a atividade.
 7. O sistema apresenta mensagem confirmando o sucesso da operação.[ME01]
 8. O caso de uso é encerrado.
+
 ### 2.2 Fluxos Alternativos
-#### 2.2.1 Fluxo Alternativo 01[FA01] 
-Inicia-se com os usuários permitidos acessando a atividade para edição:
+#### 2.2.1 Edita Atividade [FA01] 
 1. O usuário seleciona uma atividade.
-2. O sistema apresenta a seguinte opção:
-    1. Editar atividade.
-3. O usuário com permissão solicita a edição da atividade.
-4. O usuário com permissão edita os campos apresentados pelo sistema.
-5. O usuário com permissão solicita o envio dos dados.
-6. O sistema realiza a validação dos dados enviados.
-7. O sistema edita a atividade.
-8. O caso de uso é encerrado.
-#### 2.2.2 Fluxo Alternativo 02[FA02]   
-Inicia-se com os usuários permitidos excluindo as atividades 
+2. O usuário solicita a edição da atividade. [FE02]
+3. O usuário edita os atributos da atividade.
+4. O usuário solicita o envio dos dados.
+5. O sistema realiza a validação dos dados enviados. [FE05]
+6. O sistema edita a atividade.
+7. O caso de uso é encerrado.
+
+#### 2.2.2 Exclui Atividade [FA02]   
 1. O usuário seleciona uma atividade.
-2. Os sistema apresenta a seguinte opção.
-    1. Excluir atividade.
-3. Os usuários com permissão solicita a exclusão da atividade.
-4. O usuário com permissão exclui os campo apresentados pelo sistema.
-5. O sistema faz a confirmação se realmente o usuário quer excluir.
-6. O usuário faz a confirmação.
-7. O sistema exclui a atividade.
-8. O caso de uso é encerrado.
+2. O usuário solicita a exclusão da atividade. [FE04] [FE03]
+3. O sistema faz a confirmação se realmente o usuário quer excluir.
+4. O usuário faz a confirmação.
+5. O sistema exclui a atividade.
+6. O caso de uso é encerrado.
+
 ### 2.3 Fluxos de Exceção
-#### 2.3.1 Fluxo de Exceção 01[FE01]
-Inicia-se com o usuário tentando editar, excluir ou adicionar uma atividade que não lhe é permitido.
-1. O usuário escolhe entre as opções : 
-    1. Editar.
-    2. Excluir.
-    3. Alterar. 
+#### 2.3.1 Usuário Solicita Criação de Atividade sem Possuir Permissão [FE01]
+1. O usuário solicita criação de uma atividade.
 2. O usuário é alertado sobre as suas permissões no sistema. [ME03]
 3. O usuário é redirecionado à página anterior.
-#### 2.3.2 Fluxo de Exceção 02[FE02]
-Inicia-se com o usuário com permissão tentando editar ou excluir uma atividade no sistema, que não existe.
+
+#### 2.3.1 Usuário Solicita Edição de Atividade sem Possuir Permissão [FE02]
+1. O usuário solicita edição de uma atividade.
+2. O usuário é alertado sobre as suas permissões no sistema. [ME03]
+3. O usuário é redirecionado à página anterior.
+
+#### 2.3.3 Usuário Solicita Exclusão de Atividade sem Possuir Permissão [FE03]
+1. O usuário solicita a exclusão de uma atividade.
+2. O sistema gera uma mensagem de erro. [ME03]
+3. O usuário retorna à página anterior.
+
+#### 2.3.4 Usuário Solicita Exclusão de Atividade Inexistente [FE04]
 1. O usuário solicita a exclusão de uma atividade.
 2. O sistema gera uma mensagem de erro. [ME02]
 3. O usuário retorna à página anterior.
+
+#### 2.3.4 Usuário Solicita Registro de Atividade com Atributos Inválidos [FE05]
+1. O usuário solicita o registro de uma atividade.
+2. O sistema gera uma mensagem de erro. [ME04]
+3. O usuário retorna à página anterior.
+
 # 3. Requisitos Especiais
 Nenhum requisito especial identificado.
 # 4. Condições Prévias
 * O usuário deve estar logado e em sessão ativa
 * Possuir permissão para um projeto já criado.
 # 5. Condições Posteriores
-Uma mensagem de Adição/Exclusão/Atualização concluída com sucesso é mostrada ao usuário.
+O usuário deve ser notificado e ocorre mudança persistente no sistema.
 # 6. Mensagens
 
 1.  [ME01] - “Atividade gerada com sucesso”.
 2.  [ME02] - “Atividade inexistente”.
 3.  [ME03] - "Acesso negado"
+3.  [ME04] - "Atributos inválidos"
 
 
 
