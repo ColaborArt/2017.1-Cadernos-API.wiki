@@ -91,7 +91,11 @@ No estado atual, a organização de ideias no instituto de artes é feita manual
 | afeta | Todos os envolvidos no processo de criação do caderno. |
 | cujo impacto é | Ao final do projeto, há falta de rastreabilidade das ideias que originaram o produto final. |
 | uma boa solução seria | Uma solução em software que pudesse organizar os materiais, possibilitando futura consulta em ordem cronológica. |
+
+#
+
 | o problema de | Organização dos materiais físicos que compõem o processo criativo de um projeto.|
+| :--------------: |:------:|
 | afeta | Todos os envolvidos no processo de criação do caderno. |
 | cujo impacto é | Com o grande número de materiais físicos, existe dificuldade de manipulação e armazenamento. |
 | uma boa solução seria | Uma solução em software que possibilitasse o upload de arquivos e anotações para que grande parte do material possa ser digitalizado. |
@@ -236,7 +240,7 @@ Quanto a capacidade do servidor, podemos afirmar que o tipo de dado que será ar
 
 Pelo escopo inicial do projeto, o custo que terá o aplicativo será no âmbito de desenvolvimento, onde estão inclusos o tempo de produção, o material utilizado para desenvolvimento do software,  lançamento na store, que seria  na  Google Play(25 dólares), manutenção dentre outros, sendo que para os usuários não terá custo para usufruir do software, futuramente poderão vir novos custos como o do banco de dados, segundo dados da Microsoft Azure para manter um banco de dados com 156 gigas é preciso pagar 12 reais por hora, para armazenar a demanda de projetos e ideias, o que até poderá mudar a decisão de tornar grátis o app.
 
-#### 4.5 Licenciamento e Instalação
+#### 4.5 Licenciamento
 
 A licença de Software adotada para o desenvolvimento do projeto é GPL 3.0.
 De modo geral, a licença GPL tem como base 4 liberdades que se encaixam no contexto do projeto:
@@ -245,7 +249,7 @@ De modo geral, a licença GPL tem como base 4 liberdades que se encaixam no cont
 * A liberdade de redistribuir cópias de modo que você possa ajudar ao seu próximo (liberdade nº 2).
 * A liberdade de aperfeiçoar o programa e liberar os seus aperfeiçoamentos, de modo que toda a comunidade beneficie deles (liberdade nº 3).
 
-O acesso ao código-fonte é um pré-requisito para esta liberdade. Se trata de uma licença recíproca total cuja principal característica diz que qualquer trabalho derivado do original deve ser redistribuído e disponibilizado sob os mesmos termos da licença original. Seus termos podem ser conferidos no arquivo [License](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/blob/homolog/license)
+O acesso ao código-fonte é um pré-requisito para esta liberdade. Se trata de uma licença recíproca total cuja principal característica diz que qualquer trabalho derivado do original deve ser redistribuído e disponibilizado sob os mesmos termos da licença original. Seus termos podem ser conferidos no arquivo [License](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/blob/homolog/LICENSE)
 
 ### 5. Recursos do Produto
 
@@ -258,10 +262,7 @@ Criação e gestão de tarefas dentro de uma atividade existente. A tarefa, comp
 #### 5.3 Geração de um caderno
 Criação de um caderno referente a um projeto. No caderno, devem estar listados as atividade existentes. As informações do caderno devem estar separadas em capítulos. Cada capítulo contém as tarefas de uma atividade específica dispostas em ordem cronológica para facilitar interpretação dos dados em momento posterior à finalização do projeto.
 
-### 6. Intervalos de Qualidade
-
-
-### 7. Precedência e Prioridade
+### 6. Precedência e Prioridade
 Em ordem de prioridade, temos:
 
 1. Gestão de projeto, para que seja possível formar os subprojetos;
