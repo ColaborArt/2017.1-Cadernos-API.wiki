@@ -67,6 +67,10 @@
 ## Cliente
 * :white_check_mark: [Modelagem do processo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Modelagem-de-processo-do-cliente)
 
+## Apresentação
+
+* :white_check_mark: [Release 1](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/apresentacao-1.pdf)
+
 ## Legenda
  :white_check_mark: Finalizado
  :ballot_box_with_check: Não finalizado
