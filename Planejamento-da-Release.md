@@ -3,7 +3,7 @@
 ### 1. Duração
 
 A release terá uma duração de 62 dias. Sendo iniciada no dia **24/04/2017** e tendo seu termino no dia **24/06/2017**
-Cada sprint terá 1(uma) semana de duração, exceto a **primeira sprint** que terá uma duração de **2(duas) semanas**, sempre começando e acabando nas segundas-feiras. A partir dessa definições, se tem o cronograma  abaixo de sprints.
+Cada sprint terá 1(uma) semana de duração, exceto a **primeira sprint(#0)** que terá uma duração de **2(duas) semanas**, sempre começando e acabando nas segundas-feiras. A partir dessa definições, se tem o cronograma  abaixo de sprints.
 
 | Número da Sprint | Início     | Término    |
 |------------------|------------|------------|
