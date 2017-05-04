@@ -6,7 +6,6 @@ Welcome to the 2017.1-Cadernos-API wiki!
 
 |              Membro             |     GitHub     |
 |:-------------------------------:|:--------------:|
-|     Eduardo Castro     |[@educastro](https://github.com/educastro)|
 |     Fabio Teixeira     |[@fabio1079](https://github.com/fabio1079)|
 |     Filipe Ribeiro     |[@filiperibeiro77](https://github.com/filiperibeiro77)|
 |     Gabriel Araújo     |[@Gabiras12](https://github.com/Gabiras12)|
