@@ -75,7 +75,7 @@
 
 ## Planejamento
 
-* [Planejamento de Release] (https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-da-Release)
+* [Planejamento de Release](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-da-Release)
 * [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Backlog-do-Produto)
 
 ## Relatórios de Sprint
