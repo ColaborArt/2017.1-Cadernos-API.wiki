@@ -7,14 +7,14 @@ Cada sprint terá 1(uma) semana de duração, exceto a **primeira sprint** que t
 
 | Número da Sprint | Início     | Término    |
 |------------------|------------|------------|
-| #1               | 24/04/2017 | 08/05/2017 |
-| #2               | 08/05/2017 | 15/05/2017 |
-| #3               | 15/05/2017 | 22/05/2017 |
-| #4               | 22/05/2017 | 29/05/2017 |
-| #5               | 29/05/2017 | 05/06/2017 |
-| #6               | 05/06/2017 | 12/06/2017 |
-| #7               | 12/06/2017 | 19/06/2017 |
-| #8               | 19/06/2017 | 24/06/2017 |
+| #0               | 24/04/2017 | 08/05/2017 |
+| #1               | 08/05/2017 | 15/05/2017 |
+| #2               | 15/05/2017 | 22/05/2017 |
+| #3               | 22/05/2017 | 29/05/2017 |
+| #4               | 29/05/2017 | 05/06/2017 |
+| #5               | 05/06/2017 | 12/06/2017 |
+| #6               | 12/06/2017 | 19/06/2017 |
+| #7               | 19/06/2017 | 24/06/2017 |
 
 A primeira sprint foi projetada para durar duas semanas pelo fator conhecimento, isto é, nessa release será desenvolvido a parte visual do projeto _Cadernos_. Uma vez que será feito em uma nova tecnologia não conhecida por boa parte da equipe, foi necessário designar um tempo extra para o aperfeiçoamento da equipe na nova tecnologia.
 
