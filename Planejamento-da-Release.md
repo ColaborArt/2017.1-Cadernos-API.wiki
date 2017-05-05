@@ -40,7 +40,16 @@ Responsável por manter contato com o cliente de forma mais frequente. Esse pape
 
 Responsável por manter os valores ágeis dentro da equipe, propondo técnicas, enfatizando a importância das metodologias e motivando a equipe para seguir os objetivos da Sprint.
 
-### 5. Comunicação 
+#### Tracker
+
+Responsável por manter a wiki atualizada em relação a todos artefatos gerados na Sprint, isso inclue planejamento e resultados da Sprint, relatório de qualidade das stories implementadas.
+
+### 5. Comunicação
+
+A partir dos resultados satisfatórios com uso do Slack na Release 01, decidiu-se continuar usando a ferramenta como principal canal de comunicação entre a equipe. 
+
+O Discord e o Hangouts serão utilizados de maneira secundária, como canais para reuniões com pautas mais imediatas.
+
 ### 6. Daily meeting
 ### 7. Reunião de produção
 ### 8. Planning
