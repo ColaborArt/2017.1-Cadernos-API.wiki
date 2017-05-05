@@ -35,9 +35,9 @@ As história de usuário e técnicas estão disponíveis no [Backlog do Produto]
 
 | Tipo de História    | Quantidade |
 |---------------------|------------|
-| História de Usuário | 22         |
-| História Técnica    | 6          |
-| Total               | 28         |
+| História de Usuário |     22     |
+| História Técnica    |      6     |
+| Total               |     28     |
 
 ### 4. Papéis
 
