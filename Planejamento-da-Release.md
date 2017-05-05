@@ -52,7 +52,9 @@ O Discord e o Hangouts serão utilizados de maneira secundária, como canais par
 
 ### 6. Daily meeting
 
-A _daily meeting_ serão realizadas todos os dias úteis da semana as 20:30 no canal de comunicação **#status-update** da ferramenta slack. Para recordar todos os integrantes do time, será utilizado uma configuração em um bot para avisar todos os integrantes do grupo que devem mantar seu status naquele momento. 
+A _daily meeting_ serão realizadas todos os dias úteis da semana as 20:30 no canal de comunicação **#status-update** da ferramenta slack. Para recordar todos os integrantes do time, será utilizado uma configuração em um bot para avisar todos os integrantes do grupo que devem mantar seu status naquele momento, conforme a image a seguir.
+
+![](images/daily-bot.png) 
 
 ### 7. Planning
 
