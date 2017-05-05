@@ -1,4 +1,4 @@
-### User Stories
+## User Stories
 
 | US  | Descrição                                                                                                                         | Pontos |
 |-----|-----------------------------------------------------------------------------------------------------------------------------------|--------|
@@ -24,3 +24,14 @@
 | #20 | Eu como lider desejo editar os dados do caderno para manter o contexto digital atualizado com o contexto real                     | 5      |
 | #21 | Eu como lider desejo excluir o meu caderno para remover conteudo descessario do sistema                                           | 5      |
 | #22 | Eu como lider desejo gerar o ebook para divulgar os trabalhos realizados                                                          | 5      |
+
+
+## Technical Stories
+| TS  | Descrição | Pontos |
+|-----|-----------|--------|
+| #01 | [Mapear as pendencia técnicas da api da R1](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/49) | 3 |
+| #02 | [Estudar JS e ReactJS](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/48) | 3 |
+| #03 | [Estudar como testar React](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/47) | 5 |
+| #04 | [Definir user stories](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/52) | 1 |
+| #05 | [Definir os papéis](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/51) | 1 |
+| #06 | [Definir Pronto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/50) | 1 |
