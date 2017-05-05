@@ -51,5 +51,9 @@ A partir dos resultados satisfatórios com uso do Slack na Release 01, decidiu-s
 O Discord e o Hangouts serão utilizados de maneira secundária, como canais para reuniões com pautas mais imediatas.
 
 ### 6. Daily meeting
-### 7. Reunião de produção
-### 8. Planning
+
+A _daily meeting_ serão realizadas todos os dias úteis da semana as 20:30 no canal de comunicação **#status-update** da ferramenta slack. Para recordar todos os integrantes do time, será utilizado uma configuração em um bot para avisar todos os integrantes do grupo que devem mantar seu status naquele momento. 
+
+### 7. Planning
+
+Para a estimativa de pontos de uma história, será utilizado a técnica de Planning Poker. Técnica que consiste em avaliar uma certa história em pontos na escala de fibonacci. Todos os indivíduos deve, privadamente, selecionar o valor na escala que acham que correspondem ao volume de trabalho da história em questão. Em seguida, todos os membros do time irão discutir os valores selecionado e concordaram com um valor.
