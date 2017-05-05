@@ -12,11 +12,11 @@
 | #08 | [Eu como artista desejo fazer o upload de uma foto para uma atividade do caderno para complentar o registro do processo criativo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/39)   | 5      |
 | #09 | [Eu como artista desejo fazer o upload de um arquivo para uma atividade do caderno para complentar o registro do processo criativo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/38) | 5      |
 | #10 | [Eu como artista desejo editar as minhas atividades do caderno para adequa-las a mudança do processo criativo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/37)                      | 5      |
-| #11 | Eu como artista desejo deslogar do aplicativo para encerrar minha sessão                                                          | 5      |
-| #12 | Eu como artista desejo criar um caderno para registrar o processo criativo                                                        | 5      |
-| #13 | Eu como artista desejo excluir as minhas atividades do caderno para remover o conteudo desnecessario                              | 5      |
-| #14 | Eu como artista desejo visualizar as atividade do caderno por categoria para categorizar o andamento do projeto                   | 5      |
-| #15 | Eu como artista desejo visualizar as atividade do caderno em uma unica timeline para ter um noção da ordem cronológica do projeto | 5      |
+| #11 | [Eu como artista desejo deslogar do aplicativo para encerrar minha sessão](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/36)                                                          | 5      |
+| #12 | [Eu como artista desejo criar um caderno para registrar o processo criativo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/35)                                                        | 5      |
+| #13 | [Eu como artista desejo excluir as minhas atividades do caderno para remover o conteúdo desnecessário](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/34)                              | 5      |
+| #14 | [Eu como artista desejo visualizar as atividade do caderno por categoria para categorizar o andamento do projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/33)                   | 5      |
+| #15 | [Eu como artista desejo visualizar as atividade do caderno em uma unica timeline para ter um noção da ordem cronológica do projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/32) | 5      |
 | #16 | Eu como lider desejo convidar outros artistas para colaborar com meu caderno                                                      | 5      |
 | #17 | Eu como lider desejo estabelecer as relações do meu caderno com outro caderno para estabeler relação de inspiração entre cadernos | 5      |
 | #18 | Eu como lider desejo adiconar novas categorias ao meu cadernos para organizar as atividades do cardeno                            | 5      |
