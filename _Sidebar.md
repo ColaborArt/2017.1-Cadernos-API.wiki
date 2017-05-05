@@ -67,6 +67,19 @@
 ## Cliente
 * :white_check_mark: [Modelagem do processo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Modelagem-de-processo-do-cliente)
 
+## Apresentação
+
+* :white_check_mark: [Release 1](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/apresentacao-1.pdf)
+
+# Release 2
+
+## Planejamento
+
+* [Planejamento de Release](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-da-Release)
+* [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Backlog-do-Produto)
+
+## Relatórios de Sprint
+
 ## Legenda
  :white_check_mark: Finalizado
  :ballot_box_with_check: Não finalizado
