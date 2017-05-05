@@ -2,16 +2,16 @@
 
 | US  | Descrição                                                                                                                         | Pontos |
 |-----|-----------------------------------------------------------------------------------------------------------------------------------|--------|
-| #01 | Eu como visitante desejo visualizar os cardenos para me informa sobre os projetos do IdA                                          | 5      |
-| #02 | Eu como visitante desejo me cadastrar para me tornar um artista                                                                   | 5      |
-| #03 | Eu como visitante desejo pesquisar entre os cadernos para obter informações sobre um projeto especifico                           | 5      |
-| #04 | Eu como visitante desejo entrar como artista para possuir os privilégios de artista                                               | 5      |
-| #05 | Eu como artista desejo pesquisar entre os cadernos para obter informações sobre um projeto especifico                             | 5      |
-| #06 | Eu como artista desejo adicionar uma atividade à um caderno a qual faço parte para registrar do processo criativo                 | 5      |
-| #07 | Eu como artista desejo editar os dados pessoais do meu usuário para deixa-los atualizados                                         | 5      |
-| #08 | Eu como artista desejo fazer o upload de uma foto para uma atividade do caderno para complentar o registro do processo criativo   | 5      |
-| #09 | Eu como artista desejo fazer o upload de um arquivo para uma atividade do caderno para complentar o registro do processo criativo | 5      |
-| #10 | Eu como artista desejo editar as minhas atividades do caderno para adequa-las a mudança do processo criativo                      | 5      |
+| #01 | [Eu como visitante desejo visualizar os cardenos para me informa sobre os projetos do IdA](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/46)                                          | 5      |
+| #02 | [Eu como visitante desejo me cadastrar para me tornar um artista](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/45)                                                                   | 5      |
+| #03 | [Eu como visitante desejo pesquisar entre os cadernos para obter informações sobre um projeto especifico](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/44)                           | 5      |
+| #04 | [Eu como visitante desejo entrar como artista para possuir os privilégios de artista](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/43)                                               | 5      |
+| #05 | [Eu como artista desejo pesquisar entre os cadernos para obter informações sobre um projeto especifico](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/42)                             | 5      |
+| #06 | [Eu como artista desejo adicionar uma atividade à um caderno a qual faço parte para registrar do processo criativo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/41)                 | 5      |
+| #07 | [Eu como artista desejo editar os dados pessoais do meu usuário para deixa-los atualizados](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/40)                                         | 5      |
+| #08 | [Eu como artista desejo fazer o upload de uma foto para uma atividade do caderno para complentar o registro do processo criativo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/39)   | 5      |
+| #09 | [Eu como artista desejo fazer o upload de um arquivo para uma atividade do caderno para complentar o registro do processo criativo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/38) | 5      |
+| #10 | [Eu como artista desejo editar as minhas atividades do caderno para adequa-las a mudança do processo criativo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/37)                      | 5      |
 | #11 | Eu como artista desejo deslogar do aplicativo para encerrar minha sessão                                                          | 5      |
 | #12 | Eu como artista desejo criar um caderno para registrar o processo criativo                                                        | 5      |
 | #13 | Eu como artista desejo excluir as minhas atividades do caderno para remover o conteudo desnecessario                              | 5      |
