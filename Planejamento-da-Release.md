@@ -39,6 +39,9 @@ As história de usuário e técnicas estão disponíveis no [Backlog do Produto]
 | História Técnica    |      6     |
 | Total               |     28     |
 
+
+#### 3.1. Roadmap
+
 ### 4. Papéis
 
 #### Project Owner Messenger - POM
