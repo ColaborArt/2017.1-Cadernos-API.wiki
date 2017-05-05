@@ -31,6 +31,15 @@ Os critérios para afirma que uma user Stories, Sprints e Release estão pronto 
 
 ### 3. Histórias De Usuários e Histórias Técnicas 
 ### 4. Papéis
+
+#### Project Owner Messenger - POM
+
+Responsável por manter contato com o cliente de forma mais frequente. Esse papel é o encarregado de manter as expectativas do Product Owner(PO) sempre alinhadas com o time na Sprint Review, uma vez que no contexto é dificil reunir todos stakeholders, vê-se necessário esse papel.
+
+#### Scrum Master
+
+Responsável por manter os valores ágeis dentro da equipe, propondo técnicas, enfatizando a importância das metodologias e motivando a equipe para seguir os objetivos da Sprint.
+
 ### 5. Comunicação 
 ### 6. Daily meeting
 ### 7. Reunião de produção
