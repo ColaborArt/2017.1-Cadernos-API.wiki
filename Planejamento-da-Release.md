@@ -30,6 +30,15 @@ Os critérios para afirma que uma user Stories, Sprints e Release estão pronto 
 | Integrado à branch homolog           |                                       |                                                                        |
 
 ### 3. Histórias De Usuários e Histórias Técnicas 
+
+As história de usuário e técnicas estão disponíveis no [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Backlog-do-Produto). Sendo a sua categorização da seguinte forma:
+
+| Tipo de História    | Quantidade |
+|---------------------|------------|
+| História de Usuário | 22         |
+| História Técnica    | 6          |
+| Total               | 28         |
+
 ### 4. Papéis
 
 #### Project Owner Messenger - POM
