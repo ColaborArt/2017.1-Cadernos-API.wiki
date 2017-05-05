@@ -17,13 +17,13 @@
 | #13 | [Eu como artista desejo excluir as minhas atividades do caderno para remover o conteúdo desnecessário](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/34)                              | 5      |
 | #14 | [Eu como artista desejo visualizar as atividade do caderno por categoria para categorizar o andamento do projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/33)                   | 5      |
 | #15 | [Eu como artista desejo visualizar as atividade do caderno em uma unica timeline para ter um noção da ordem cronológica do projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/32) | 5      |
-| #16 | Eu como lider desejo convidar outros artistas para colaborar com meu caderno                                                      | 5      |
-| #17 | Eu como lider desejo estabelecer as relações do meu caderno com outro caderno para estabeler relação de inspiração entre cadernos | 5      |
-| #18 | Eu como lider desejo adiconar novas categorias ao meu cadernos para organizar as atividades do cardeno                            | 5      |
-| #19 | Eu como lider desejo fazer um upload de uma imagem de capa do meu caderno para criar a identidade visual do caderno               | 5      |
-| #20 | Eu como lider desejo editar os dados do caderno para manter o contexto digital atualizado com o contexto real                     | 5      |
-| #21 | Eu como lider desejo excluir o meu caderno para remover conteudo descessario do sistema                                           | 5      |
-| #22 | Eu como lider desejo gerar o ebook para divulgar os trabalhos realizados                                                          | 5      |
+| #16 | [Eu como lider desejo convidar outros artistas para colaborar com meu caderno](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/31)                                                      | 5      |
+| #17 | [Eu como lider desejo estabelecer as relações do meu caderno com outro caderno para estabeler relação de inspiração entre cadernos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/30) | 5      |
+| #18 | [Eu como lider desejo adiconar novas categorias ao meu cadernos para organizar as atividades do cardeno](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/29)                            | 5      |
+| #19 | [Eu como lider desejo fazer um upload de uma imagem de capa do meu caderno para criar a identidade visual do caderno](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/28)               | 5      |
+| #20 | [Eu como lider desejo editar os dados do caderno para manter o contexto digital atualizado com o contexto real](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/27)                     | 5      |
+| #21 | [Eu como lider desejo excluir o meu caderno para remover conteudo descessario do sistema](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/26)                                           | 5      |
+| #22 | [Eu como lider desejo gerar o ebook para divulgar os trabalhos realizados](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/25)                                                          | 5      |
 
 
 ## Technical Stories
