@@ -3,7 +3,7 @@
 | US  | Descrição                                                                                                                         | Pontos |
 |-----|-----------------------------------------------------------------------------------------------------------------------------------|--------|
 | #01 | [Eu como visitante desejo visualizar os cardenos para me informa sobre os projetos do IdA](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/46)                                          | 8     |
-| #02 | [Eu como visitante desejo me cadastrar para me tornar um artista](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/45)                                                                   | 5      |
+| #02 | [Eu como visitante desejo me cadastrar para me tornar um artista](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/45)                                                                   | 8      |
 | #03 | [Eu como visitante desejo pesquisar entre os cadernos para obter informações sobre um projeto especifico](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/44)                           | 5      |
 | #04 | [Eu como visitante desejo entrar como artista para possuir os privilégios de artista](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/43)                                               | 5      |
 | #05 | [Eu como artista desejo pesquisar entre os cadernos para obter informações sobre um projeto especifico](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/42)                             | 5      |
