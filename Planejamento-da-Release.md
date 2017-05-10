@@ -30,6 +30,20 @@ Os critérios para afirma que uma user Stories, Sprints e Release estão pronto 
 | Integrado à branch homolog           |                                       |                                                                        |
 
 ### 3. Histórias De Usuários e Histórias Técnicas 
+
+As história de usuário e técnicas estão disponíveis no [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Backlog-do-Produto). Sendo a sua categorização da seguinte forma:
+
+| Tipo de História    | Quantidade |
+|---------------------|------------|
+| História de Usuário |     22     |
+| História Técnica    |      6     |
+| Total               |     28     |
+
+
+#### 3.1. Roadmap
+
+O roadmap da release pode ser encontrado no _[Board](https://github.com/fga-gpp-mds/2017.1-Cadernos-API#boards)_ do projeto (é necessario ter o [Zenhub](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd) instalado). Basta filtrar por milestone, selecionando a sprint desejada. A imagem abaixo mostra um _overview_ do roadmap.
+
 ### 4. Papéis
 
 #### Project Owner Messenger - POM
@@ -52,7 +66,9 @@ O Discord e o Hangouts serão utilizados de maneira secundária, como canais par
 
 ### 6. Daily meeting
 
-A _daily meeting_ serão realizadas todos os dias úteis da semana as 20:30 no canal de comunicação **#status-update** da ferramenta slack. Para recordar todos os integrantes do time, será utilizado uma configuração em um bot para avisar todos os integrantes do grupo que devem mantar seu status naquele momento. 
+A _daily meeting_ serão realizadas todos os dias úteis da semana as 20:30 no canal de comunicação **#status-update** da ferramenta slack. Para recordar todos os integrantes do time, será utilizado uma configuração em um bot para avisar todos os integrantes do grupo que devem mantar seu status naquele momento, conforme a image a seguir.
+
+![](images/daily-bot.png) 
 
 ### 7. Planning
 
