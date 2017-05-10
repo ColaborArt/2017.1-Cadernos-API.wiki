@@ -44,6 +44,11 @@ As história de usuário e técnicas estão disponíveis no [Backlog do Produto]
 
 O roadmap da release pode ser encontrado no _[Board](https://github.com/fga-gpp-mds/2017.1-Cadernos-API#boards)_ do projeto (é necessario ter o [Zenhub](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd) instalado). Basta filtrar por milestone, selecionando a sprint desejada. A imagem abaixo mostra um _overview_ do roadmap.
 
+![](images/roadmap.png)
+_* todas as história da sprint 0 são histórias técnicas_
+
+Vale resaltar que o projeto está em contante alteração de escopo e portanto futuras _US_ pode surgir e por isso optou-se por deixar a sprint 7 sem US. Assim a medida que novas história surgirem, teremos onde encaixar no roadmap.
+
 ### 4. Papéis
 
 #### Project Owner Messenger - POM
