@@ -27,3 +27,5 @@
 * Waysman e Geovanni - US07
 * Middley e Fabão - US12
 
+## Mudanças
+Ao longo da sprint, percebeu-se que não havia grande necessidade de alocar dois membros da equipe no papel de POM, com isso Phelipe Wener passou a também colaborar no desenvolvimento das histórias de usuário rodando entre as equipes de pareamento.
