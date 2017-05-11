@@ -1,11 +1,11 @@
 # Planejamento
 
-Data de Início: 07/05/2017
-Data de Término: 15/05/2017
-Duração: Uma semana
-Pontos Planejados: 
-Pontos Adicionados: 
-Pontos Totais: 
+- Data de Início: 07/05/2017
+- Data de Término: 15/05/2017
+- Duração: Uma semana
+- Pontos Planejados: 
+- Pontos Adicionados: 
+- Pontos Totais: 
 
 ## Papéis
 * POM
