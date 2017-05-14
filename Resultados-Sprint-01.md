@@ -7,6 +7,22 @@
 ### 1.3 _Velocity_
 
 ### 1.4 Retrospectiva
+* **Bom**                                                                             
+  * Escolha de boas historias para início                                         
+  * Colaboração entre times                                                       
+  * Pareamentos funcionaram                                                       
+  * Dedicação da equipe                                                           
+                                                                                   
+* **Ruim**                                                                            
+ * Não saber teste                                                               
+ * Dificuldade para configurar ambiente                                          
+ * Mudanças de papéis                                                            
+ * Horários                                                                      
+ * Complexidade técnica                                                          
+                                                                                 
+* **A Melhorar**
+ * Papel do Scrum master
+ * Compromisso com os horários      
 
 ### 1.5 Quadro de Conhecimento
 
