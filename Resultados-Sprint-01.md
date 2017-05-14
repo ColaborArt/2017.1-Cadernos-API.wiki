@@ -14,15 +14,15 @@
   * Dedicação da equipe                                                           
                                                                                    
 * **Ruim**                                                                            
- * Não saber teste                                                               
- * Dificuldade para configurar ambiente                                          
- * Mudanças de papéis                                                            
- * Horários                                                                      
- * Complexidade técnica                                                          
+  * Não saber teste                                                               
+  * Dificuldade para configurar ambiente                                          
+  * Mudanças de papéis                                                            
+  * Horários                                                                      
+  * Complexidade técnica                                                          
                                                                                  
 * **A Melhorar**
- * Papel do Scrum master
- * Compromisso com os horários      
+  * Papel do Scrum master
+  * Compromisso com os horários      
 
 ### 1.5 Quadro de Conhecimento
 
