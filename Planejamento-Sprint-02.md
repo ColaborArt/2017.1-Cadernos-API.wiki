@@ -24,13 +24,17 @@
 ## Pareamento da Sprint
 
 US-01 - Victor e Saraivinha
+
 US-06 - Renatinho e Daniel
+
 US-20 - Middley e Lucas XD
+
 US-19 - Waysman, Fabao
 
 ### Débitos técnicos
 
 Teste Pendentes -  Phelipe e Filipe
+
 Pendências na API -   Gabiras e Filipe
 
 ## Mudanças
