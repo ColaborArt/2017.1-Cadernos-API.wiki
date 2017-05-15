@@ -1,0 +1,27 @@
+- Data de Início: 15/05/2017
+- Data de Término: 22/05/2017
+- Duração: Uma semana
+- Pontos Planejados: 31
+- Pontos Adicionados: 0
+- Pontos Totais: 31
+
+## Papéis
+* POM
+  * Gabriel Araújo
+  * Filipe Ribeiro
+* Scrum Master
+  * Phelipe Wener
+
+## Histórias da Sprint
+  * [US-01](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/46) - Eu como visitante desejo visualizar os cadernos para me informa sobre os projetos do IdA - **5 Pontos**
+
+  * [US 06](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/41) - Eu como artista desejo adicionar uma atividade à um caderno a qual faço parte para registrar do processo criativo - **8 Pontos**
+
+  * [US 19](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/28) - Eu como lider desejo fazer um upload de uma imagem de capa do meu caderno para criar a identidade visual do caderno - **13 Pontos**
+
+  * [US 20](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/27) - Eu como lider desejo editar os dados do caderno para manter o contexto digital atualizado com o contexto real. - **5 Pontos**
+ 
+## Pareamento da Sprint
+...
+## Mudanças
+...
