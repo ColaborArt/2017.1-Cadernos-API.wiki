@@ -20,8 +20,18 @@
   * [US 19](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/28) - Eu como lider desejo fazer um upload de uma imagem de capa do meu caderno para criar a identidade visual do caderno - **13 Pontos**
 
   * [US 20](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/27) - Eu como lider desejo editar os dados do caderno para manter o contexto digital atualizado com o contexto real. - **5 Pontos**
- 
+
 ## Pareamento da Sprint
-...
+
+US-01 - Victor e Saraivinha
+US-06 - Renatinho e Daniel
+US-20 - Middley e Lucas XD
+US-19 - Waysman, Fabao
+
+### Débitos técnicos
+
+Teste Pendentes -  Phelipe e Filipe
+Pendências na API -   Gabiras e Filipe
+
 ## Mudanças
 ...
