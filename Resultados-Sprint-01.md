@@ -4,6 +4,8 @@
 
 ### 1.2 _Burndown_
 
+![](./images/burndown1.png)
+
 ### 1.3 _Velocity_
 
 ### 1.4 Retrospectiva
@@ -37,5 +39,8 @@
 ### 2.2 Análise do _Scrum Master_
 
 ## 3 EVM
+
+![](./images/evm1-1.png)
+![](./images/evm1-2.png)
 
 ### 3.1 Análise do _Scrum Master_
