@@ -26,6 +26,8 @@
 
 ### 1.5 Quadro de Conhecimento
 
+![](./images/conhecimento1.png)
+
 ### 1.6 Análise do _Scrum Master_
 
 ## 2 Indicadores de Qualidade do Código
