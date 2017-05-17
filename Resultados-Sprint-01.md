@@ -8,6 +8,8 @@
 
 ### 1.3 _Velocity_
 
+![](./images/velocity1.png)
+
 ### 1.4 Retrospectiva
 * **Bom**                                                                             
   * Escolha de boas historias para início                                         
