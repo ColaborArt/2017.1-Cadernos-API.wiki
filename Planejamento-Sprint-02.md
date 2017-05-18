@@ -35,3 +35,10 @@
 
 ## Mudanças
 ...
+
+## Tasks por US
+
+### Tasks US-19
+| Issue | Descrição | Status |
+|:-----:|-----------|:------:|
+| 60    | Adicionar imagem de capa para caderno na API | Done |
