@@ -41,4 +41,5 @@
 ### Tasks US-19
 | Issue | Descrição | Status |
 |:-----:|-----------|:------:|
-| 60    | Adicionar imagem de capa para caderno na API | Done |
+| 60    | Adicionar imagem de capa para caderno na API | :white_check_mark:  |
+| 63    | Testar decodificação de imagem base64 da capa do caderno | :white_check_mark:  |
