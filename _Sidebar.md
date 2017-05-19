@@ -82,6 +82,9 @@
   * **Sprint 01**
     * [Planejamento](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-Sprint-01)
     * [Resultados](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Resultados-Sprint-01)
+  * **Sprint 02**
+    * [Planejamento](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-Sprint-02)
+    * Resultados
 
 ## Legenda
  :white_check_mark: Finalizado

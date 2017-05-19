@@ -24,6 +24,10 @@
 | #20 | [Eu como lider desejo editar os dados do caderno para manter o contexto digital atualizado com o contexto real](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/27)                     | 5      |
 | #21 | [Eu como lider desejo excluir o meu caderno para remover conteudo descessario do sistema](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/26)                                           | 3      |
 | #22 | [Eu como lider desejo gerar o ebook para divulgar os trabalhos realizados](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/25)                                                          | 5      |
+| #23 | [Eu como líder desejo criar grupos de trabalho, afim de ficar mais fácil delegar tarefas a vários membros](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/64)                   | 5      |
+| #24 | [Eu como líder desejo gerenciar financeiramente um projeto, tal que seja possível manter meus gastos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/65)                   | 5      |
+| #25 | [ Eu como usuário desejo utilizar uma foto em meu perfil, para que possa facilitar minha identificação](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/66)                   | 5      |
+
 
 
 ## Technical Stories
