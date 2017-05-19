@@ -38,6 +38,26 @@
 
 ### 2.1 Métricas
 
+#### GPA
+
+![](./images/gpa1.png)
+
+#### Complexidade Ciclomática
+ 
+![](./images/complexidade-ciclomatica1.png)
+
+#### Churn
+
+![](./images/churn1.png)
+
+#### Duplicação
+
+![](./images/duplicacao1.png)
+
+#### Cobertura de Testes
+
+[![Coverage Status](https://coveralls.io/repos/github/fga-gpp-mds/2017.1-Cadernos-APP/badge.svg?branch=master)](https://coveralls.io/github/fga-gpp-mds/2017.1-Cadernos-APP?branch=master)
+
 ### 2.2 Análise do _Scrum Master_
 
 ## 3 EVM
