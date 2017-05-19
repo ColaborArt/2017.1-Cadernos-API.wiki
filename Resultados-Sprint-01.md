@@ -52,7 +52,7 @@
 
 #### Duplicação
 
-![](./images/duplicacao1.png)
+Não foram identificados casos de duplicação de código
 
 #### Cobertura de Testes
 
