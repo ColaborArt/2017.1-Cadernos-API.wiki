@@ -56,7 +56,7 @@ Não foram identificados casos de duplicação de código
 
 #### Cobertura de Testes
 
-[![Coverage Status](https://coveralls.io/repos/github/fga-gpp-mds/2017.1-Cadernos-APP/badge.svg?branch=master)](https://coveralls.io/github/fga-gpp-mds/2017.1-Cadernos-APP?branch=master)
+![](./images/complexidade-ciclomatica1.png)
 
 ### 2.2 Análise do _Scrum Master_
 
