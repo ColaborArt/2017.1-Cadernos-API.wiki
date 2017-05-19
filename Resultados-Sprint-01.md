@@ -56,7 +56,7 @@ Não foram identificados casos de duplicação de código
 
 #### Cobertura de Testes
 
-![](./images/complexidade-ciclomatica1.png)
+![](./images/cobertura-testes1.png)
 
 ### 2.2 Análise do _Scrum Master_
 
