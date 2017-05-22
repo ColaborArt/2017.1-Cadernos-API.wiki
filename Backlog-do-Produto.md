@@ -39,7 +39,6 @@
 | #04 | [Definir user stories](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/52) | 1 |
 | #05 | [Definir os papéis](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/51) | 1 |
 | #06 | [Definir Pronto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/50) | 1 |
-
 | #07 | [Paginar Usuários, Categorias, Cadernos, Tasks dos livros](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/79) | |
 | #08 | [Erro em /tasks/index, falta migração para referencia](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/76) | |
 | #09 | [Book não disponibiliza o seu user_id na API](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/70) | |
