@@ -1,6 +1,6 @@
 # Guia de como documentar as suas tasks
 
-## Hot to TASKS !
+## How to TASKS !
 Criem issues para as suas tasks com os labels:
 * Sprint XX
 * US YY
@@ -11,5 +11,6 @@ Criem issues para as suas tasks com os labels:
 Adicionem as suas tasks no planejamento da sprint
 ![](./images/R2-HowTo-planejamento.png)
 
-*** Viu ! você consegue ***
-[![PARABAINS](https://img.youtube.com/vi/vxE9e-GnSsE/0.jpg)](https://www.youtube.com/watch?v=vxE9e-GnSsE)
+**Viu ! você consegue **
+
+[![PARABAINS](https://img.youtube.com/vi/vxE9e-GnSsE/0.jpg)](https://www.youtube.com/watch?v=vxE9e-GnSsE "PARABAINS")
