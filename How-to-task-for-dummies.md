@@ -15,3 +15,5 @@ Adicionem as suas tasks no planejamento da sprint
 **Viu ! você consegue**
 
 [![PARABAINS](https://img.youtube.com/vi/vxE9e-GnSsE/0.jpg)](https://www.youtube.com/watch?v=vxE9e-GnSsE "PARABAINS")
+
+> Sorry pelo bullying educativo, :smile: 
