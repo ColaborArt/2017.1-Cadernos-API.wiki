@@ -36,10 +36,20 @@
 ## Mudanças
 ...
 
-## Tasks por US
+## Tasks
 
 ### Tasks US-19
 | Issue | Descrição | Status |
 |:-----:|-----------|:------:|
 | 60    | Adicionar imagem de capa para caderno na API | :white_check_mark:  |
 | 63    | Testar decodificação de imagem base64 da capa do caderno | :white_check_mark:  |
+
+## Technical Stories da Sprint
+
+* 07: Paginar Usuários, Categorias, Cadernos, Tasks dos livros
+* 08: Erro em /tasks/index, falta migração para referencia
+* 09: Book não disponibiliza o seu user_id na API
+* 10: Mudar lib de navegação para react-native-router-flux
+* 11: Quando o usuário se autentifica a API só retorna o seu token
+* 12: Alterar o tempo de expiração do token de 24 horas para 2 semanas
+ 
