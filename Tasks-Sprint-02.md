@@ -1,3 +1,7 @@
+# Descrição
+* Completa --> :white_check_mark:
+* Em andamento --> :ballot_box_with_check:  
+
 # US 01
 
 # US 06
@@ -12,5 +16,15 @@
 | 80    | Fazer testes para capa do carderno | :white_check_mark: |
 
 # US 20
+| Issue | Descrição | Status |
+|:-----:|-----------|:------:|
+| 83    | Adicionar botão para screen de editar caderno | :white_check_mark: |
+| 84    | Screen para edição de caderno | :white_check_mark: |
+| 85    | Criar container para edição do caderno | :white_check_mark: |
+| 86    | Action para editar caderno (re-uso das actions de criar caderno) | :white_check_mark: |
+| 87    | Validar o retorno da api | :white_check_mark: |
+| 88    | Atualizar o novo nome do caderno na lista de cadernos | :white_check_mark: |
+| 89    | Redirecionar o usuário para a tela do caderno | :white_check_mark: |
+| 90    | Testar actions, reducer e component do EditUser | :white_check_mark: |
 
 
