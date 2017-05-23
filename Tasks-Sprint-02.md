@@ -8,7 +8,7 @@
 | Issue | Descrição | Status |
 |:-----:|-----------|:------:|
 | 91    | Botão para screen para adicionar atividade caderno | :ballot_box_with_check: |
-| 92    | Screen para adição de atividade| :ballot_box_with_check: |
+| 92    | Screen para adição de atividade| :ballot_box_with_check:: |
 | 93    | Criar container para edição de atividade | :ballot_box_with_check: |
 | 94    | Action para adicionar atividade (re-uso das actions de criar caderno) | :ballot_box_with_check: |
 | 95    | Validar o retorno da api | :ballot_box_with_check: |
