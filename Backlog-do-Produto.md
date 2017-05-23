@@ -47,3 +47,4 @@
 | #11 | [Quando o usuário se autentifica a API só retorna o seu token](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/57) | |
 | #12 | [Alterar o tempo de expiração do token de 24 horas para 2 semanas](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/54) | |
 | #13 | [Falta configuração do image picker para IOS](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/82) | |
+| #14 | [Reduzir tamanho do APK do aplicativo](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/98) | |
