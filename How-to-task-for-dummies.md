@@ -8,7 +8,8 @@ Criem issues para as suas tasks com os labels:
 ![](./images/R2-HowTo-issues.png)
 
 
-Adicionem as suas tasks no planejamento da sprint
+Adicionem as suas tasks nas tasks da sprint(EX: [tasks sprint 02](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Tasks-Sprint-02)
+
 ![](./images/R2-HowTo-planejamento.png)
 
 ## PARABAINS !
