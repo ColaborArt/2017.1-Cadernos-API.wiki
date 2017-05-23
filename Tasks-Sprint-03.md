@@ -10,12 +10,12 @@
 
 | Issue | Descrição | Status |
 |:-----:|-----------|:------:|
-| x    | Linkar categorias com atividades na API | ☑️   |
-| x    | Criar screen para listar as atividades| ☑️   |
-| x    | Criar container para definir os props e os dispatchs necessários | ☑️ |
-| x    | Actions e reducers necessárias | ☑️ |
-| x    | Validar o retorno da API | ☑️ |
-| x    | Re-validar a história de adicionar atividade (US-06) | ☑️ |
+| x    | Linkar categorias com atividades na API | :ballot_box_with_check:   |
+| x    | Criar screen para listar as atividades| :ballot_box_with_check:   |
+| x    | Criar container para definir os props e os dispatchs necessários | :ballot_box_with_check: |
+| x    | Actions e reducers necessárias | :ballot_box_with_check: |
+| x    | Validar o retorno da API | :ballot_box_with_check: |
+| x    | Re-validar a história de adicionar atividade (US-06) | :ballot_box_with_check: |
 
 ***
 
