@@ -15,6 +15,11 @@
 
 
 # US 13
+| Issue | Descrição | Status |
+|:-----:|-----------|:------:|
+| 107    | Adicionar botão para exclusão de Atividades | :ballot_box_with_check:|
+| 109    | Validar permissão de usuário para exclusão | :ballot_box_with_check:|
+| 110    | Redirecionar usuário para home do caderno | :ballot_box_with_check:|
 
 # US 14
 
