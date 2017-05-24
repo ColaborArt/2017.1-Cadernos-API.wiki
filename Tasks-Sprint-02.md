@@ -39,14 +39,14 @@
 # US 10
 | Issue | Descrição | Status |
 |:-----:|-----------|:------:|
-| 93    | Adicionar botão para screen de editar Tarefas | :white_check_mark: |
-| 94    | Screen para edição de tarefas | :white_check_mark: |
-| 95    | Criar container para edição do tarefas | :white_check_mark: |
-| 96    | Action para editar a tarefa (re-uso das actions de criar caderno) | :white_check_mark: |
-| 97    | Validar o retorno da api | :white_check_mark: |
-| 98    | Atualizar o novo nome da tarefa na lista de tarefas (Depende da Inssue Listar tarefas) | :white_check_mark: |
-| 99    | Redirecionar o usuário para a tela de listar tarefas | :white_check_mark: |
-| 100    | Testar actions, reducer e component | :white_check_mark: |
+| 93    | Adicionar botão para screen de editar Tarefas | :ballot_box_with_check:|
+| 94    | Screen para edição de tarefas | :ballot_box_with_check:|
+| 95    | Criar container para edição do tarefas | :ballot_box_with_check: |
+| 96    | Action para editar a tarefa (re-uso das actions de criar caderno) | :ballot_box_with_check: |
+| 97    | Validar o retorno da api | :ballot_box_with_check: |
+| 98    | Atualizar o novo nome da tarefa na lista de tarefas (Depende da Inssue Listar tarefas) | :ballot_box_with_check: |
+| 99    | Redirecionar o usuário para a tela de listar tarefas | :ballot_box_with_check: |
+| 100    | Testar actions, reducer e component |:ballot_box_with_check: |
 
 
 
