@@ -3,6 +3,17 @@
 * Em andamento --> :ballot_box_with_check:  
 
 # US 10
+| Issue | Descrição | Status |
+|:-----:|-----------|:------:|
+| 93    | Adicionar botão para screen de editar Tarefas | :ballot_box_with_check:|
+| 94    | Screen para edição de tarefas | :ballot_box_with_check:|
+| 95    | Criar container para edição do tarefas | :ballot_box_with_check: |
+| 96    | Action para editar a tarefa (re-uso das actions de criar caderno) | :ballot_box_with_check: |
+| 97    | Validar o retorno da api | :ballot_box_with_check: |
+| 98    | Atualizar o novo nome da tarefa na lista de tarefas (Depende da Inssue Listar tarefas) | :ballot_box_with_check: |
+| 99    | Redirecionar o usuário para a tela de listar tarefas | :ballot_box_with_check: |
+| 100    | Testar actions, reducer e component |:ballot_box_with_check: |
+
 
 # US 13
 
