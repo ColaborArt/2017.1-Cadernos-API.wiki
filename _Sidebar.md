@@ -72,7 +72,7 @@
 * :white_check_mark: [Release 1](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/apresentacao-1.pdf)
 
 # Release 2
-* [How to task](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/How-to-task-for-dummies)
+* [How to task](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/How-to-task)
 * [Protótipos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Prot%C3%B3tipos-das-telas)
 ## Planejamento
 
