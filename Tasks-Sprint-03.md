@@ -32,6 +32,12 @@
 | x    | Validar o retorno da API | :ballot_box_with_check: |
 | x    | Re-validar a história de adicionar atividade (US-06) | :ballot_box_with_check: |
 
+## TS 13
+
+| Issue | Descrição | Status |
+|:-----:|-----------|:------:|
+| 118  | Adiciona infos na plist para upload de arquivos | :ballot_box_with_check:   |
+| 117   | Adiciona infos na plist para upload de arquivos | :ballot_box_with_check:   |
 ***
 
 ##  USs não completas de sprints passadas
