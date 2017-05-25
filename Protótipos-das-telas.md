@@ -59,10 +59,26 @@ Exceções:
 
 ### Sair colaboração
 
+O que mostrar:
+* Um alerta onde o usuário deve confirmar para sair da colaboração
+
+Exceções:
+* Não há exceções.
+
 ![](./images/prototypes/04-sair-colaboracao.png)
 
 
 ### Aba colaboradores
+
+O que mostrar:
+* Avatar, Nome e profissão de cada colaborador
+* Destacar o dono do caderno entre os colaboradores
+* Alguma forma de remover um colaborador(apenas para o dono do caderno)
+* Alguma forma de convidar colaboradores
+
+Exceções:
+* Quando o usuário for um visitante:
+  * Não mostrar: Remover colaboradores, adicionar colaboradores
 
 ![](./images/prototypes/05-colaboradores.png)
 
