@@ -43,6 +43,18 @@ Exceções:
 
 ## Ver Caderno
 
+O que mostrar:
+* Capa do caderno
+* Botão para sair da colaboração(apenas se usuário não for o criador)
+* Lista de tarefas do caderno exibidas por um filtro de categorias
+* O usuário pode marcar uma tarefa como finalizada/concluída
+* Alguma forma de adicionar mais tarefas para o caderno
+* Um menu de abas para tarefas, colaboradores e categorias
+
+Exceções:
+* Quando o usuário for um visitante:
+  * Não mostrar: sair da colaboração, adicionar tareas 
+
 ![](./images/prototypes/03-caderno.png)
 
 ### Sair colaboração
