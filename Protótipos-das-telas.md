@@ -109,21 +109,61 @@ Exceções:
 
 ### Ver tarefa
 
+O que mostrar:
+* Dados gerais da tarefa
+* Lista de imagens da tarefa
+* Alguma forma de adicionar novas imagens
+* Alguma forma de editar os dados da tarefa
+* Alguma forma de remover imagens da tarefa
+
+Exceções:
+* Quando o usuário for um visitante:
+  * Não mostrar: remover, adicionar e editar
+
+
 ![](./images/prototypes/08-ver-tarefa.png)
 
 ### Adicionar colaborador
+
+O que mostrar:
+* Lista de possíveis colaboradores(demais usuários que ainda não são colaboradores do caderno)
+* Em cada possível novo colaborador:
+  * Avatar, nome e profissão.
+* Alguma forma de convidar um colaborador
+
+Exceções:
+* Somente colaboradores de um caderno podem acessar essa tela.
 
 ![](./images/prototypes/09-add-colaborador.png)
 
 ### Remover categoria
 
+O que mostrar:
+* Um alerta de que removendo a categoria todas as suas tarefas se perderão.
+
+Exceções:
+* Somente colaboradores de um caderno podem acessar essa tela.
+
 ![](./images/prototypes/10-remover-categoria.png)
 
 ### Criar categoria
 
+O que mostrar:
+* Um formulário para criação de categoria
+
+Exceções:
+* Somente colaboradores de um caderno podem acessar essa tela.
+
 ![](./images/prototypes/11-cirar-categoria.png)
 
-## Tarefas do usuário
+## ~~Tarefas do usuário~~
+> Tela desnecessário
+
+O que mostrar:
+* Uma lista com as tarefas do usuário
+
+Exceções:
+* Somente usuários logados acessar essa tela.
 
 ![](./images/prototypes/12-minhas-tarefas.png)
 
