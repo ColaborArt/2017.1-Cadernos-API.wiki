@@ -40,3 +40,49 @@ Exceções:
   * Ter um link para o cadastro
 
 ![](./images/prototypes/02-drawer.png)
+
+## Ver Caderno
+
+![](./images/prototypes/03-caderno.png)
+
+### Sair colaboração
+
+![](./images/prototypes/04-sair-colaboracao.png)
+
+
+### Aba colaboradores
+
+![](./images/prototypes/05-colaboradores.png)
+
+
+### Aba categorias
+
+![](./images/prototypes/06-categorias.png)
+
+### Adicionar tarefa
+
+![](./images/prototypes/07-adicionar-tarefa.png)
+
+### Ver tarefa
+
+![](./images/prototypes/08-ver-tarefa.png)
+
+### Adicionar colaborador
+
+![](./images/prototypes/09-add-colaborador.png)
+
+### Remover categoria
+
+![](./images/prototypes/10-remover-categoria.png)
+
+### Criar categoria
+
+![](./images/prototypes/11-cirar-categoria.png)
+
+## Tarefas do usuário
+
+![](./images/prototypes/12-minhas-tarefas.png)
+
+## Convites do usuário
+
+![](./images/prototypes/13-covites-de-colaboracao.png)
