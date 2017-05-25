@@ -165,10 +165,20 @@ O que mostrar:
 * Uma lista com as tarefas do usuário
 
 Exceções:
-* Somente usuários logados acessar essa tela.
+* Somente usuários logados podem acessar essa tela.
 
 ![](./images/prototypes/12-minhas-tarefas.png)
 
 ## Convites do usuário
+
+O que mostrar:
+* Lista de convites contendo:
+  * Nomo do usuário que fez o convite
+  * Avatar do usuário que fez o convite
+  * Uma descrição de para qual caderno o usuário está sendo convidado
+* Alguma forma de aceitar ou recusar cada convite
+
+Exceções:
+* Somente usuários logados podem acessar essa tela.
 
 ![](./images/prototypes/13-covites-de-colaboracao.png)
