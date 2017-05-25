@@ -20,3 +20,23 @@ Exceções:
 
 ![](./images/prototypes/01-home.png)
 
+## Drawer
+
+O que mostrar:
+* Avatar do usuário
+* Nome e profissão próximos ao avatar
+* Link para cadernos do usuário
+* Link para tarefas do usuário
+* Link para convites do usuário
+* Link para editar perfil do usuário
+* Link para sair
+
+Exceções:
+* Quando o usuário for um visitante:
+  * Não mostrar links: cadernos, tarefas, convites e dição
+  * Imagem de avatar visitante
+  * Nome "Visitante"
+  * Profissão "Visitante"
+  * Ter um link para o cadastro
+
+![](./images/prototypes/02-drawer.png)
