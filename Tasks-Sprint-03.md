@@ -36,8 +36,8 @@
 
 | Issue | Descrição | Status |
 |:-----:|-----------|:------:|
-| 118  | Adiciona infos na plist para upload de arquivos | :ballot_box_with_check:   |
-| 117   | Adiciona infos na plist para upload de arquivos | :ballot_box_with_check:   |
+| 118  | Adiciona infos na plist para upload de arquivos | :white_check_mark:   |
+| 117   | Adiciona infos na plist para upload de arquivos | :white_check_mark:   |
 ***
 
 ##  USs não completas de sprints passadas
