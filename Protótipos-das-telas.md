@@ -26,7 +26,7 @@ O que mostrar:
 * Avatar do usuário
 * Nome e profissão próximos ao avatar
 * Link para cadernos do usuário
-* Link para tarefas do usuário
+* ~~Link para tarefas do usuário~~
 * Link para convites do usuário
 * Link para editar perfil do usuário
 * Link para sair
@@ -38,6 +38,8 @@ Exceções:
   * Nome "Visitante"
   * Profissão "Visitante"
   * Ter um link para o cadastro
+
+> Tela de tarefas é desnecessária
 
 ![](./images/prototypes/02-drawer.png)
 
@@ -157,7 +159,7 @@ Exceções:
 ![](./images/prototypes/11-cirar-categoria.png)
 
 ## ~~Tarefas do usuário~~
-> Tela desnecessário
+> Tela desnecessária
 
 O que mostrar:
 * Uma lista com as tarefas do usuário
