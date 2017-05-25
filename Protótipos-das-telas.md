@@ -63,7 +63,7 @@ O que mostrar:
 * Um alerta onde o usuário deve confirmar para sair da colaboração
 
 Exceções:
-* Não há exceções.
+* Somente colaboradores terão acesso a essa tela.
 
 ![](./images/prototypes/04-sair-colaboracao.png)
 
@@ -85,9 +85,25 @@ Exceções:
 
 ### Aba categorias
 
+O que mostrar:
+* Lista de categorias
+* Alguma forma de deletar uma categoria
+* Alguma forma de criar novas categorias
+
+Exceções:
+* Quando o usuário for um visitante:
+  * Não mostrar: deletar e criar categoria 
+
 ![](./images/prototypes/06-categorias.png)
 
 ### Adicionar tarefa
+
+O que mostrar:
+* Formulário de criação de tarefas
+* Alguma forma de lincar uma tarefa a uma categoria
+
+Exceções:
+* Somente colaboradores terão acesso a essa tela.
 
 ![](./images/prototypes/07-adicionar-tarefa.png)
 
