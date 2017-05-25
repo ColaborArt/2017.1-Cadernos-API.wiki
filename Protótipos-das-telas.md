@@ -158,7 +158,7 @@ Exceções:
 
 ![](./images/prototypes/11-cirar-categoria.png)
 
-## ~~Tarefas do usuário~~
+## Tarefas do usuário
 > Tela desnecessária
 
 O que mostrar:
