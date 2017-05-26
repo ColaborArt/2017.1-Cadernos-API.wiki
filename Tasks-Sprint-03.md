@@ -25,7 +25,7 @@
 
 | Issue | Descrição | Status |
 |:-----:|-----------|:------:|
-| 124   | Criar categorias iniciais na API, que não podem ser deletadas | :ballot_box_with_check: |
+| 124   | Criar categorias iniciais na API, que não podem ser deletadas | :white_check_mark: |
 | x     | Linkar categorias com atividades na API | :ballot_box_with_check:   |
 | x     | Criar screen para listar as atividades| :ballot_box_with_check:   |
 | x     | Criar container para definir os props e os dispatchs necessários | :ballot_box_with_check: |
