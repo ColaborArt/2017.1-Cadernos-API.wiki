@@ -91,6 +91,10 @@
     * Planejamento
     * [Tasks](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Tasks-Sprint-03)
     * Resultados
+  * **Sprint 04**
+    * Planejamento
+    * Tasks
+    * Resultados
 
 ## Legenda
  :white_check_mark: Finalizado
