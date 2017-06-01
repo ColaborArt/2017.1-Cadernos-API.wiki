@@ -6,3 +6,6 @@ Nessa sprint foram definidos as principais _US_, assim como: a definição de pr
 
 Os resultados dessa atividade pode ser encontrado no documento de [planejamento de release](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-da-Release) e no [backlog do produto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Backlog-do-Produto).
 
+## Conhecimento em React
+
+A maioria dos integrantes da equipe conseguiram finalizar o curso de React no code academy. Porém ainda sim não houve completo entendimento sobre a plataforma. Notou-se que a curva de aprendizagem do react e react native é elevada. De forma geral a equipe continua com deficiência para desenvolver.
