@@ -1,6 +1,6 @@
 # Descrição
 * Completa --> :white_check_mark:
-* Em andamento --> :ballot_box_with_check: th_check:  
+* Em andamento --> :ballot_box_with_check:
 
 # US 01
 
