@@ -4,7 +4,11 @@
 
 ### 1.2 _Burndown_
 
+![](./images/burndown2.png)
+
 ### 1.3 _Velocity_
+
+![](./images/velocity2.png)
 
 ### 1.4 Retrospectiva
 * **Bom**                              
