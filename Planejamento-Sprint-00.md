@@ -24,4 +24,4 @@ Sendo assim, o time precisaria recomeçar a aprender mais uma vez. Similar ao qu
 * *Mapear as pendencia técnicas da api da R1:* Levantamento do que não foi concluido na _release_ 1, _endpoints_ que ainda precisam de melhoria para serem utilizado pelo aplicativo.
 * *Estudar JS e ReactJS:* Chegamos a conclusão que treinamento não é muito efetivo. Uma vez que somos alunos e não temos muita didática e que apenas um membro da equipe de GPP domina a tecnologia. Dessa forma foi selecionado um curso online gratuito do Code Academy sobre React.
 * *Estudar como testar React*: Procurando tutoriais na internet
-* *Definir user stories*: Através de uma reunião com a presença de todos do time para levantamento das stories, papéis e definição de pronto.
+* Através de uma reunião com a presença de todos do time para levantamento das stories, papéis e definição de pronto.
