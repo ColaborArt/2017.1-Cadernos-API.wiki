@@ -2,8 +2,8 @@
 - Data de Término: 15/05/2017
 - Duração: Uma semana
 - Pontos Planejados: 23
-- Pontos Adicionados: 
-- Pontos Totais: 
+- Pontos Adicionados: 0
+- Pontos Totais: 23
 
 ## Papéis
 * POM
