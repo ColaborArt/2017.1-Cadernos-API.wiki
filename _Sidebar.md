@@ -79,7 +79,8 @@
 * [Planejamento de Release](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-da-Release)
 * [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Backlog-do-Produto)
 * Sprints
-  * [Sprint 00](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Sprint-00)
+  * **Sprint 00**
+    * [Planejamento](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Sprint-00)
   * **Sprint 01**
     * [Planejamento](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-Sprint-01)
     * [Resultados](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Resultados-Sprint-01)
