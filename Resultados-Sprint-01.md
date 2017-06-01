@@ -2,6 +2,8 @@
 
 ### 1.1 Fechamento da Sprint
 
+A sprint teve seu fechamento no dia 15/05 conforme planejado na cerimônia de de finalização/review de sprint. Nessa cerimônia ocorreu via _discord_ - aplicativo de chamada de voz. A disponibilidade de todos foi o motivo da reunião ter sido realizada de noite (22h) da segunda-feira. 
+
 ### 1.2 _Burndown_
 
 ![](./images/burndown1.png)
@@ -33,6 +35,8 @@
 ![](./images/conhecimento1.png)
 
 ### 1.6 Análise do _Scrum Master_
+
+
 
 ## 2 Indicadores de Qualidade do Código
 
