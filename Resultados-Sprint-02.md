@@ -23,13 +23,23 @@
 
 #### GPA
 
+![](./images/gpa2.png)
+
 #### Complexidade Ciclomática
  
+![](./images/complexidade-ciclomatica2.png)
+
 #### Churn
+
+![](./images/churn2.png)
 
 #### Duplicação
 
+Não foram identificados casos de duplicação de código
+
 #### Cobertura de Testes
+
+![](./images/cobertura-testes2.png)
 
 ### 2.2 Análise do _Scrum Master_
 
