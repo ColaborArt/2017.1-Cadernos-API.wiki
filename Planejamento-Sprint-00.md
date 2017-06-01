@@ -12,16 +12,20 @@ Sendo assim, o time precisaria recomeçar a aprender mais uma vez. Similar ao qu
 
 ## Objetivos da Sprint
 
-* Mapear as pendencia técnicas da api da R1
 * Estudar JS e ReactJS
 * Estudar como testar React
+* Mapear as pendencia técnicas da api da R1
 * Definir user stories	
 * Definir os papéis	
 * Definir Pronto
+* Backlog do produto
+* Roadmap do produto
+* Setup da integração continua no novo repositório
 
 ### Como alcançar os objetivos
 
 * *Mapear as pendencia técnicas da api da R1:* Levantamento do que não foi concluido na _release_ 1, _endpoints_ que ainda precisam de melhoria para serem utilizado pelo aplicativo.
 * *Estudar JS e ReactJS:* Chegamos a conclusão que treinamento não é muito efetivo. Uma vez que somos alunos e não temos muita didática e que apenas um membro da equipe de GPP domina a tecnologia. Dessa forma foi selecionado um curso online gratuito do Code Academy sobre React.
 * *Estudar como testar React*: Procurando tutoriais na internet
-* Através de uma reunião com a presença de todos do time para levantamento das stories, papéis e definição de pronto.
+* Através de uma reunião com a presença de todos do time para levantamento das stories, papéis, definição de pronto, backlog e roadmap do produto.
+* Procura e configurar a melhor ferramenta de integração continua para react e JS
