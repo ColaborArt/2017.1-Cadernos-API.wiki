@@ -76,3 +76,5 @@ O valor do GPA(média de notas) ficou em 4 de uma média máxima de 4. Em um tot
 ![](./images/evm1-2.png)
 
 ### 3.1 Análise do _Scrum Master_
+
+
