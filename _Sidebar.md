@@ -90,7 +90,7 @@
     * [Tasks](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Tasks-Sprint-02)
     * Resultados
   * **Sprint 03**
-    * Planejamento
+    * [Planejamento](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-Sprint-03)
     * [Tasks](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Tasks-Sprint-03)
     * Resultados
   * **Sprint 04**
