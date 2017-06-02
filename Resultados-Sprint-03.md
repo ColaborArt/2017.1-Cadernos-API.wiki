@@ -2,7 +2,7 @@
 
 ### 1.1 Fechamento da Sprint
 
-A sprint teve seu fechamento no dia 15/05 conforme planejado na cerimônia de de finalização/review de sprint. Nessa cerimônia ocorreu via _discord_ - aplicativo de chamada de voz. A disponibilidade de todos foi o motivo da reunião ter sido realizada de noite (22h) da segunda-feira. 
+A sprint foi abortada no dia 25/05, conforme explicado nas [mudanças](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-Sprint-03#mudan%C3%A7as) do planejamento e uma mini-sprint (3.1) foi realizada até o restante da sprint 3 com um novo objetivo. Nessa cerimônia ocorreu via discord - aplicativo de chamada de voz. A disponibilidade de todos foi o motivo da reunião ter sido realizada de noite (22h) da segunda-feira.
 
 ### 1.2 _Burndown_
 
@@ -15,10 +15,7 @@ A sprint teve seu fechamento no dia 15/05 conforme planejado na cerimônia de de
 ### 1.4 Retrospectiva
 * **Bom**                                                                             
   * Decisão de mudança de estratégia de US
-  * Colaboração entre times                                                       
-  * Pareamentos funcionaram                                                       
-  * Dedicação da equipe                                                           
-                                                                                   
+                                                                                                                                             
 * **Ruim**                                                                            
   * Seleção de US que dependiam de uma da outra causando um block geral no time
   * Compromisso do time nas reuniões de final de semana.
@@ -34,13 +31,20 @@ A sprint teve seu fechamento no dia 15/05 conforme planejado na cerimônia de de
 
 ![](./images/sprint3-conhecimento.png)
 
-### 1.6 Análise do _Scrum Master_
+### 1.6 TS realizadas na sprint 3.1
 
-Com a análise do burndown, uma vez que as entregas foram realizadas no ultimo minuto da sprint, podemos perceber que a equipe teve uma grande dificuldade em trabalhar com a nova tecnologia. Outro ponto que deve ser levado em consideração é que devido a falta de disponibilidade o time só pode se reunir para produzir no domingo. Onde percebemos a primeira entrega e assim uma dupla, que já pode adiquirir conhecimento, pode contribuir com outra dupla em outra entrega.
+As TS finalizadas na sprint 3.1 foram:
 
-Com a análise da review, temos que grande parte da equipe só conseguiu configurar o ambiente no domingo(14/05). O que gerou um atraso para o desenvolvimento da sprint. Com isso grande desmotivação sobreveio sobre o time. 
+* Tarefas Usuário
+* Drawer
+* Ver caderno Front-End
+* Home screen 
 
-Por fim, a dificuldade em desenvolver testes funcionais na plataforma react native teve grande impacto na sprint. Uma vez que nenhum integrante da equipe tinha total dominio sobre o assunto. Podemos perceber isso no quadro de conhecimento. O que levou à abertura de uma exceção em relação a definição de pronto. Caso o teste funcional fosse obrigatório nenhum _US_ seria concluida. Dessa forma esses teste não foram obrigatórios, na próxima sprint devem ser realizados e serão obrigatórios.
+Por sua natureza de Technical Story não houve alteração no burndown. 
+
+### 1.7 Análise do _Scrum Master_
+
+Um dos riscos lenvatados na _release_ 01 era o conhecimento da plataforma react native. Esse risco foi contornado na realização de um pequeno protótipo funcional em react por um integrante do grupo, mostrando assim a capacidade do grupo de realizar o aplicativo. Contudo na época da release 1 não foi contornado o risco da distribuição de conhecimento. O que produziu uma dependencia enorme desse integrante. O que vemos nessa sprint é o colapso desse fato. Onde o mesmo ficou sobrecarregado e o time não conseguiu desenvolver o esperado sem a colaboração desse membro dedivo a grende dificuldade no conhecimento da plataforma.
 
 ## 2 Indicadores de Qualidade do Código
 
