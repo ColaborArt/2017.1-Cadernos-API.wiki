@@ -86,6 +86,8 @@ Não foram identificados casos de duplicação de código
 
 ### 2.2 Análise do _Scrum Master_
 
+O valor do GPA ficou em 4 de uma média máxima de 4. O GPA nada mais é do que um conjunto de métricas, oque significa que uma vez que o mesmo apresente um valor agradável, as outras métricas estão também com bons resultados. Há um total de 78 arquivos. Isso quer dizer que a nota de cada arquivo foi A. Essa nota se baseia na nota do numero de linhas, churn e issues dentro de cada página. Uma vez que estamos utilizando um framework em JS que está em uma de suas versões iniciais, há uma dificuldade em encontrar bons exemplos de código há uma dificuldade por exemplo de diminuir a complexidade ciclomática. Os testes tem sido outro gargalo encontrado visto que há pouca documentação para criação dos mesmos. Os testes até então gerados são espelhados no react web, sendo que estamos usando o native.
+
 ## 3 EVM
 
 ### 3.1 Análise do _Scrum Master_
