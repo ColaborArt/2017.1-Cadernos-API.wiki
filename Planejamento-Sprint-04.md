@@ -20,11 +20,11 @@
 
 ## Pareamento da Sprint
 
-* US-10 - Renatinho e Saraivinha
-* US-13 - Daniel e Victor
-* US-14 - Waysman e Lucas XD
-* US-6 - Middley e Fabao
-* o POM Filipe Ribeiro ficará rodando nos pareamentos
+* [16, 18] Waysman e Saraivinha
+* [15, 21] Victor e Renatinho
+* [14, 10] Lucas XD e Daniel
+* [13, 6] Fabio e Phelipe e Middley
+* o POM Gabriel Araújo ficará rodando nos pareamentos
 
 ### Débitos técnicos
 
