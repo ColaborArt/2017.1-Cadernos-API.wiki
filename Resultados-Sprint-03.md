@@ -2,7 +2,7 @@
 
 ### 1.1 Fechamento da Sprint
 
-A sprint foi abortada no dia 25/05, conforme explicado nas [mudanças](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-Sprint-03#mudan%C3%A7as) do planejamento e uma mini-sprint (3.1) foi realizada até o restante da sprint 3 com um novo objetivo. Nessa cerimônia ocorreu via discord - aplicativo de chamada de voz. A disponibilidade de todos foi o motivo da reunião ter sido realizada de noite (22h) da segunda-feira.
+A sprint foi abortada no dia 25/05, conforme explicado nas [mudanças](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-Sprint-03#mudan%C3%A7as) do planejamento. E uma mini-sprint (3.1) foi realizada até o restante da sprint 3 com um novo objetivo. Nessa cerimônia ocorreu via discord - aplicativo de chamada de voz. A disponibilidade de todos foi o motivo da reunião ter sido realizada de noite (22h) da segunda-feira.
 
 ### 1.2 _Burndown_
 
