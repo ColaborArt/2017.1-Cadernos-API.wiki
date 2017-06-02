@@ -50,12 +50,13 @@
 
 ### Sprint 3.1
 
-No dia 25/05 (quinta-feira), devido ao conhecimento em relação à tecnologia, houve uma mudança de planejamento. A equipe apresentavá muita dificuldade em fazer uma história realizando a integração com o _backend_. A decisão que tomada foi é que a equipe como um todo focaria em uma desenvolver apenas as telas prototipadas. E as interações entre tela e usuário, sem se preocupar com a integração com o _backend_.
+No dia 25/05 (quinta-feira), devido ao conhecimento em relação à tecnologia, houve uma mudança de planejamento. A equipe apresentavá muita dificuldade em fazer uma história realizando a integração com o _backend_. A decisão que tomada foi é que a equipe como um todo focaria em desenvolver apenas as telas prototipadas. E as interações entre tela e usuário, sem se preocupar com a integração com o _backend_.
 
-Dessa formar foram abortadas as US selecionas inicialmente para a sprint 3 e foram desenvolvidas as seguintes atividades no restante da sprint 3. Esse periodo foi apelidade de sprint 3.1.
+O objetivo dessa mudança era fazer com que o time ganhasse conhecindo em como fazer uma tela utilizando react native.
 
- 
+Dessa formar foram abortadas as US selecionas inicialmente para a sprint 3 e foram desenvolvidas as seguintes TS no restante da sprint 3. Esse periodo foi apelidade de sprint 3.1.
 
-
-
-
+* [Tarefas Usuário](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/114)
+* [Drawer](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/113)
+* [Ver caderno](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/115)
+* [Home screen](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/112)
