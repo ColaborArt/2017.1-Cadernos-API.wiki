@@ -6,11 +6,11 @@ A sprint teve seu fechamento no dia 15/05 conforme planejado na cerimônia de de
 
 ### 1.2 _Burndown_
 
-![](./images/burndown1.png)
+![](./images/sprint3-burndown.png)
 
 ### 1.3 _Velocity_
 
-![](./images/velocity1.png)
+![](./images/sprint3-velocity.png)
 
 ### 1.4 Retrospectiva
 * **Bom**                                                                             
@@ -32,7 +32,7 @@ A sprint teve seu fechamento no dia 15/05 conforme planejado na cerimônia de de
 
 ### 1.5 Quadro de Conhecimento
 
-![](./images/conhecimento1.png)
+![](./images/sprint3-conhecimento.png)
 
 ### 1.6 Análise do _Scrum Master_
 
@@ -48,15 +48,11 @@ Por fim, a dificuldade em desenvolver testes funcionais na plataforma react nati
 
 #### GPA
 
-![](./images/gpa1.png)
+![](./images/sprint3-gpa.png)
 
 #### Complexidade Ciclomática
  
-![](./images/complexidade-ciclomatica1.png)
-
-#### Churn
-
-![](./images/churn1.png)
+![](./images/sprint3-complexity.png)
 
 #### Duplicação
 
@@ -64,7 +60,7 @@ Não foram identificados casos de duplicação de código
 
 #### Cobertura de Testes
 
-![](./images/cobertura-testes1.png)
+![](./images/sprint3-cobertura.png)
 
 ### 2.2 Análise do _Scrum Master_
 
