@@ -14,21 +14,21 @@ A sprint teve seu fechamento no dia 15/05 conforme planejado na cerimônia de de
 
 ### 1.4 Retrospectiva
 * **Bom**                                                                             
-  * Escolha de boas historias para início                                         
+  * Decisão de mudança de estratégia de US
   * Colaboração entre times                                                       
   * Pareamentos funcionaram                                                       
   * Dedicação da equipe                                                           
                                                                                    
 * **Ruim**                                                                            
-  * Não saber teste                                                               
-  * Dificuldade para configurar ambiente                                          
-  * Mudanças de papéis                                                            
-  * Horários                                                                      
-  * Complexidade técnica                                                          
+  * Seleção de US que dependiam de uma da outra causando um block geral no time
+  * Compromisso do time nas reuniões de final de semana.
+  * Poucos tomando a frente do projeto, outros parados.
+  * Motivação do time
+  * Falta de compromisso
                                                                                  
 * **A Melhorar**
-  * Papel do Scrum master
-  * Compromisso com os horários      
+  * Crescer em conhecimento e distribuir entre o time
+  * Balanceamento do trabalho no time
 
 ### 1.5 Quadro de Conhecimento
 
