@@ -37,14 +37,16 @@ As TS finalizadas na sprint 3.1 foram:
 
 * Tarefas Usuário
 * Drawer
-* Ver caderno Front-End
-* Home screen 
+* Ver caderno
+* Home screen
 
 Por sua natureza de Technical Story não houve alteração no burndown. 
 
 ### 1.7 Análise do _Scrum Master_
 
 Um dos riscos lenvatados na _release_ 01 era o conhecimento da plataforma react native. Esse risco foi contornado na realização de um pequeno protótipo funcional em react por um integrante do grupo, mostrando assim a capacidade do grupo de realizar o aplicativo. Contudo na época da release 1 não foi contornado o risco da distribuição de conhecimento. O que produziu uma dependencia enorme desse integrante. O que vemos nessa sprint é o colapso desse fato. Onde o mesmo ficou sobrecarregado e o time não conseguiu desenvolver o esperado sem a colaboração desse membro dedivo a grende dificuldade no conhecimento da plataforma.
+
+As atividades realizadas na sprint 3.1 foram satisfatórias, isto é, para alguns interessados o objetivo de apenas desevolver telas no react funcionou. Contúdo a outra parte não interessada do projeto não aproveitou. O desenvolvimento das telas do aplicativo foram realizadas ficando a integração ao _backend_ para a sprint 4. 
 
 ## 2 Indicadores de Qualidade do Código
 
