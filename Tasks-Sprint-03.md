@@ -5,21 +5,21 @@
 # US 10
 | Issue | Descrição | Status |
 |:-----:|-----------|:------:|
-| 102   | Adicionar botão para screen de editar Tarefas | :ballot_box_with_check:|
-| 93    | Screen para edição de tarefas | :ballot_box_with_check:|
-| 103   | Criar container para edição do tarefas | :ballot_box_with_check: |
-| 104   | Action para editar a tarefa (re-uso das actions de criar caderno) | :ballot_box_with_check: |
-| 105   | Atualizar o novo nome da tarefa na lista de tarefas (Depende da Inssue Listar tarefas) | :ballot_box_with_check: |
-| 106   | Redirecionar o usuário para a tela de listar tarefas | :ballot_box_with_check: |
+| 102   | Adicionar botão para screen de editar Tarefas | :white_check_mark: |
+| 93    | Screen para edição de tarefas | :white_check_mark: |
+| 103   | Criar container para edição do tarefas | :white_check_mark: |
+| 104   | Action para editar a tarefa (re-uso das actions de criar caderno) | :white_check_mark: |
+| 105   | Atualizar o novo nome da tarefa na lista de tarefas (Depende da Inssue Listar tarefas) | :white_check_mark: |
+| 106   | Redirecionar o usuário para a tela de listar tarefas | :white_check_mark: |
 | 108   | Testar actions, reducer e component |:ballot_box_with_check: |
 
 
 # US 13
 | Issue | Descrição | Status |
 |:-----:|-----------|:------:|
-| 107   | Adicionar botão para exclusão de Atividades | :ballot_box_with_check:|
-| 109   | Validar permissão de usuário para exclusão | :ballot_box_with_check:|
-| 110   | Redirecionar usuário para home do caderno | :ballot_box_with_check:|
+| 107   | Adicionar botão para exclusão de Atividades | :white_check_mark: |
+| 109   | Validar permissão de usuário para exclusão | :white_check_mark: |
+| 110   | Redirecionar usuário para home do caderno | :white_check_mark: |
 
 # US 14
 
@@ -27,12 +27,12 @@
 |:-----:|-----------|:------:|
 | 124   | Criar categorias iniciais na API, que não podem ser deletadas | :white_check_mark: |
 | 128   | add full detail for book in the api | :white_check_mark: |
-| x     | Linkar categorias com atividades na API | :ballot_box_with_check:   |
-| x     | Criar screen para listar as atividades| :ballot_box_with_check:   |
-| x     | Criar container para definir os props e os dispatchs necessários | :ballot_box_with_check: |
-| x     | Actions e reducers necessárias | :ballot_box_with_check: |
-| x     | Validar o retorno da API | :ballot_box_with_check: |
-| x     | Re-validar a história de adicionar atividade (US-06) | :ballot_box_with_check: | 
+| x     | Linkar categorias com atividades na API | :white_check_mark:   |
+| x     | Criar screen para listar as atividades| :white_check_mark:   |
+| x     | Criar container para definir os props e os dispatchs necessários | :white_check_mark: |
+| x     | Actions e reducers necessárias | :white_check_mark: |
+| x     | Validar o retorno da API | :white_check_mark: |
+| x     | Re-validar a história de adicionar atividade (US-06) | :white_check_mark: | 
 
 ## TS 13
 
