@@ -11,7 +11,7 @@
 | 104   | Action para editar a tarefa (re-uso das actions de criar caderno) | :white_check_mark: |
 | 105   | Atualizar o novo nome da tarefa na lista de tarefas (Depende da Inssue Listar tarefas) | :white_check_mark: |
 | 106   | Redirecionar o usuário para a tela de listar tarefas | :white_check_mark: |
-| 108   | Testar actions, reducer e component |:ballot_box_with_check: |
+| 108   | Testar actions, reducer e component |:white_check_mark: |
 
 
 # US 13
