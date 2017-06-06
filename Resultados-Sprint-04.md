@@ -12,17 +12,17 @@
 
 ### 1.4 Retrospectiva
 
-BOM
-* Dojo
-* Reunião de domingo
-* Aumento de conhecimento 
-* Gabiras conseguiu codificar
-* Wiki bem atualizada
-* Conhecimento bem
-* Remontada após a sprint passada
-* API arredondada
-* Autonomia maior de MDS
-* Maior maturidade
+* BOM
+  * Dojo
+  * Reunião de domingo
+  * Aumento de conhecimento 
+  * Gabiras conseguiu codificar
+  * Wiki bem atualizada
+  * Conhecimento bem
+  * Remontada após a sprint passada
+  * API arredondada
+  * Autonomia maior de MDS
+  * Maior maturidade
 
 * RUIM
   * Falta do Gabiras FDS
