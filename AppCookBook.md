@@ -105,4 +105,23 @@ import { Actions } from 'react-native-router-flux';
 
 Actions.Todos();
 ```
-```
+
+# Redux
+
+Redux é um State container para aplicações javascript, usado para gerenciar estados da sua aplicação. Nosso caso, combinamos ele com a biblioteca React, tendo um front-end completo. Veja abaixo como esse ecosistema se comporta:
+
+![Redux architecture](images/redux-work.png)
+
+Nessa figura as três caixas de cima: Actions, Reducers e Store trabalham de forma: 
+
+## Initial state
+
+## Action Types
+
+## Actions
+
+## Reducers
+
+## Store
+
+## Como usar
