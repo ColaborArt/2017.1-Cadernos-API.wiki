@@ -112,7 +112,7 @@ Redux é um State container para aplicações javascript, usado para gerenciar e
 
 ![Redux architecture](images/redux-work.png)
 
-Pra se entender de fato a motivação de se usar essa arquitetura é preciso entender pelo menos o conceito de [programação funcional em javascript](https://jsfiddle.net/fabio1079/q6Lcgmzv/).
+Pra se entender de fato a motivação de se usar essa arquitetura é preciso entender pelo menos o conceito de [programação funcional em javascript](https://medium.com/tableless/entendendo-programa%C3%A7%C3%A3o-funcional-em-javascript-de-uma-vez-c676489be08b).
 
 Basicamente, seguindo os conceitos de programação funcional, a única forma de se alterar o estado da aplicação na nossa arquitetura é disparando actions, essas por sua vez devem sempre receber um tipo e um playload(entenda como conteúdo). Ora, mas isso faz todo sentido! Se você quer alterar algo e para isso precisa disparar uma ação, então precisa informar que tipo de ação é essa, e qual conteúdo quer passar para modificar o estado através dessa ação. Mais abaixo mostraremos isso na prática.
 
