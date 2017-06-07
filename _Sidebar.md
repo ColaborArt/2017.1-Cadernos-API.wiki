@@ -97,6 +97,10 @@
     * [Planejamento](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-Sprint-04)
     * [Tasks](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Tasks-Sprint-04)
     * [Resultados](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Resultados-Sprint-04)
+  * **Sprint 05**
+    * [Planejamento](#)
+    * [Tasks](#)
+    * [Resultados](#)
 
 ## Legenda
  :white_check_mark: Finalizado
