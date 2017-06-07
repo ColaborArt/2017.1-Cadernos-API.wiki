@@ -112,7 +112,19 @@ Redux é um State container para aplicações javascript, usado para gerenciar e
 
 ![Redux architecture](images/redux-work.png)
 
-Nessa figura as três caixas de cima: Actions, Reducers e Store trabalham de forma: 
+Pra se entender de fato a motivação de se usar essa arquitetura é preciso entender pelo menos o conceito de [programação funcional em javascript](https://jsfiddle.net/fabio1079/q6Lcgmzv/).
+
+Basicamente, seguindo os conceitos de programação funcional, a única forma de se alterar o estado da aplicação na nossa arquitetura é disparando actions, essas por sua vez devem sempre receber um tipo e um playload(entenda como conteúdo). Ora, mas isso faz todo sentido! Se você quer alterar algo e para isso precisa disparar uma ação, então precisa informar que tipo de ação é essa, e qual conteúdo quer passar para modificar o estado através dessa ação. Mais abaixo mostraremos isso na prática.
+
+Okay, agora que entendemos por alto o que são as actions, falta entender o que são os reducers. Eles são basicamente funções que são chamadas quando uma action é disparada, elas recebem como parâmetros o state atual e a action, e devolvem um novo state. Sim, simples assim. [Os caras do redux definiram](http://redux.js.org/docs/Glossary.html#reducer) assim:
+
+```
+type Reducer<S, A> = (state: S, action: A) => S
+```
+
+Bom, agora só resta a última caixa, o Store. Esse cara é responsável por guardar o estado da nossa aplicação, no Redux isso é em uma estrutura de armazenamento de objetos única (só faz sentido existir um store ativo). Como foi dito acima, apenas as actions podem mudar o estado da aplicação, isso ocorre usando o `dispatch`, [um método do store](http://redux.js.org/docs/api/Store.html#dispatch).
+
+Abaixo será explicado a prática disso, mas não deixe dúvidas nesse esclarecimento teórico, leia as referências antes de prosseguir e pergunte qualquer dúvida ao instrutor.
 
 ## Initial state
 
