@@ -32,7 +32,7 @@
 * [US-03] -> Phelipe, Oda
 * [US-17] -> Lucas, Gabiras, Wayman
 * [US-27] -> Victor, Geovanne
-* [US-28] -> F.Ribeiro, Victor
+* [US-28] -> Victor, Geovanne, F.Ribeiro
 
 ### TS
 * [TS-16, TS-17] -> Renato, Midlhey
