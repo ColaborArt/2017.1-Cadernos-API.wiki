@@ -53,3 +53,4 @@
 | #17 | [Atualizar o DOCUMENTO DE VISÃO](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/162) | |
 | #18 | [Ocultando botões de editar e excluir cadernos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/155) | |
 | #19 | [Criar style padrão](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/126) | |
+| #20 | [Vários cadernos com o mesmo título estão podendo ser criados](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/55) | 
