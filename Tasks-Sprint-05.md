@@ -13,7 +13,6 @@
 ## US 27
 | Descrição | Status |
 |-----------|:------:|
-| Adicionar botão para remover caderno| :white_check_mark:|
 | Implementar sistema de convites na API| :white_check_mark:|
 | Implementar sistema de membros na API| :white_check_mark:|
 | Implementar validações de convites em relação a membros na API| :white_check_mark:|
