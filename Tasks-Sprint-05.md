@@ -18,7 +18,7 @@
 | Implementar validações de convites em relação a membros na API| :white_check_mark:|
 | Implementar recusa de convite no APP| :white_check_mark:|
 | Implementar aceitação de convite no APP| :white_check_mark:|
-| Implementar visualização de membros no APP| :ballot_box_with_check:|
+| Implementar visualização de membros no APP| :white_check_mark:|
 ## US 28
 | Descrição | Status |
 |-----------|:------:|
