@@ -9,6 +9,11 @@
 ## US 17
 | Descrição | Status |
 |-----------|:------:|
+| Implementar sistema de inspirações na API| :white_check_mark:|
+| Criar tela para lista de inspirações| :white_check_mark:|
+| Criar tela para listar livros disponíveis para inspirações| :white_check_mark:|
+| Criar adição e exclusão de inspirações| :white_check_mark:|
+| Criar tela para visualizar inspiração selecionada| :white_check_mark:|
 
 ## US 27
 | Descrição | Status |
