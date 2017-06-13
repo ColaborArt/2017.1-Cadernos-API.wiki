@@ -1,7 +1,8 @@
 # Guia de como documentar as suas tasks
 
 ## How to TASKS !
-Criem issues para as suas tasks com os labels:
+~Criem issues para as suas tasks com os labels:~
+> A partir da SP 4 não estamos mais criando issues para as tasks, apenas listem elas na página de tasks
 * Sprint XX
 * US YY
 
