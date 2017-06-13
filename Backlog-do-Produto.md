@@ -55,3 +55,4 @@
 | #19 | [Criar style padrão](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/126) | |
 | #20 | [Vários cadernos com o mesmo título estão podendo ser criados](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/55) |
 | #21 | [Habilitar a tradução das mensagens de erro na API](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/56) | |
+| #22 | [Corrigir search na API](https://github.com/fga-gpp-mds/2017.1-cadernos-api/issues/166) | |
