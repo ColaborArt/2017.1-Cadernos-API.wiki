@@ -16,7 +16,6 @@
   * Dojo
   * Reunião de domingo
   * Aumento de conhecimento 
-  * Gabiras conseguiu codificar
   * Wiki bem atualizada
   * Conhecimento bem
   * Remontada após a sprint passada
@@ -25,14 +24,12 @@
   * Maior maturidade
 
 * RUIM
-  * Falta do Gabiras FDS
   * Historia mal granularizada
   * Dependência do Fabio
   * Provas de outras disciplinas
   * Algumas coisas ficarm nebulosas
 
 * MELHORAR
-  * Gabiras trabalhar mais
   * Vontade de estudar
   * Desapegar do Fabio
   * Continuar ritmo do fim da sprint 
