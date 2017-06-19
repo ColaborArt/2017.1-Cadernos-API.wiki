@@ -61,6 +61,8 @@ No APP há uma notificação de complexidade, sendo ela em relação a função 
 
 O rblinter do codeclimate está dando código duplicado no arquivo schema.rb que é gerado automanticamente pelo rails. Há algumas outras notificações nos controllers, mas é coisa de 2 ou 3 linhas de código que se parecem por causa da estrutura REST, logo por não ser algo que vá impactar fortemente na qualidade do código, optamos por não mexer e manter simples.
 
+* APP
+
 ![](images/dup-sp-5-app.png)
 
 No app os problemas identificados são mais em relação ao uso de (==) e não (===) e callbacks to tipo void que logicamente não tem retorno :expressionless:, como JS não é tipado e não estamos usado o Flow(tipagem estatica do facebook para o react), não tem como o codeclimate saber que os callbacks não tem retorno.
