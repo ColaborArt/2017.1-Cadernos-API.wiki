@@ -31,10 +31,10 @@
 
 ### US
 
-*[US-08] -> Waysman e Renato e Oda
-*[US-22] -> Victor e Lucas
-*[US-25] -> Geovanne e Midlhey
-*[US-27] -> Oda e Fábio
+* [US-08] -> Waysman e Renato e Oda
+* [US-22] -> Victor e Lucas
+* [US-25] -> Geovanne e Midlhey
+* [US-27] -> Oda e Fábio
 
 ### TS
 
