@@ -21,7 +21,7 @@
   - Alguns membros com pouco commit
   - Cliente desanimado
   - Falta mais iniciativa do pessoal
-  - USs mais dificeis ainda não implementadas
+  - USs mais difíceis ainda não implementadas
 
 * MELHORAR
   - Mais pareamento
@@ -59,24 +59,24 @@ No APP há uma notificação de complexidade, sendo ela em relação a função 
 
 ![](images/dup-sp-5-api.png)
 
-O rblinter do codeclimate está dando código duplicado no arquivo schema.rb que é gerado automanticamente pelo rails. Há algumas outras notificações nos controllers, mas é coisa de 2 ou 3 linhas de código que se parecem por causa da estrutura REST, logo por não ser algo que vá impactar fortemente na qualidade do código, optamos por não mexer e manter simples.
+O rblinter do codeclimate está dando código duplicado no arquivo schema.rb que é gerado automaticamente pelo rails. Há algumas outras notificações nos controllers, mas é coisa de 2 ou 3 linhas de código que se parecem por causa da estrutura REST, logo por não ser algo que vá impactar fortemente na qualidade do código, optamos por não mexer e manter simples.
 
 * APP
 
 ![](images/dup-sp-5-app.png)
 
-No app os problemas identificados são mais em relação ao uso de (==) e não (===) e callbacks to tipo void que logicamente não tem retorno :expressionless:, como JS não é tipado e não estamos usado o Flow(tipagem estatica do facebook para o react), não tem como o codeclimate saber que os callbacks não tem retorno.
+No app os problemas identificados são mais em relação ao uso de (==) e não (===) e callbacks to tipo void que logicamente não tem retorno :expressionless:, como JS não é tipado e não estamos usado o Flow(tipagem estática do facebook para o react), não tem como o codeclimate saber que os callbacks não tem retorno.
 
 #### Cobertura de Testes
 * API
 ![](images/cobertura-sp-5-api.png)
 
-Como a API é a parte mais iimportanete do nossa arquitetura, estamos mantendo sempre uma cobertura acima de 95%.
+Como a API é a parte mais importantemente do nossa arquitetura, estamos mantendo sempre uma cobertura acima de 95%.
 
 * APP
 ![](images/cobertura-sp-5-app.png)
 
-Sobre a cobertura do aplicativo :cold_sweat: ... Estamos focando mais em actions, reducers e componentes. Mas dessa forma está ficando fora as requisições assíncronas, ou seja consirederamos que os dados foram requisitados com sucesso. Neste momento a cobertura está em 33%.
+Sobre a cobertura do aplicativo :cold_sweat: ... Estamos focando mais em actions, reducers e componentes. Mas dessa forma, está ficando de fora as requisições assíncronas, ou seja consideramos que os dados foram requisitados com sucesso.
 
 ### 2.2 Análise do _Scrum Master_
 
