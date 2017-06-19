@@ -24,7 +24,8 @@
   * [TS-19](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/126) Criar style padrão
   * [TS-20](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/55) Vários cadernos com o mesmo título estão podendo ser criados
   * [TS-22](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/166) Corrigir search na API
-  * [TS-21](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/56) Habilitar a tradução das mensagens de erro na API  
+  * [TS-21](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/56) Habilitar a tradução das mensagens de erro na API
+  * [TS-23](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/169) Aumentar cobertura de testes
   
 
 ## Pareamento da Sprint
@@ -43,6 +44,7 @@
 * [TS-17] -> F.Ribeiro
 * [TS-20] -> Gabiras
 * [TS-19] -> Phelipe
+* [TS-23] -> Fábio e Geovanne
 
 ### Débitos técnicos
 
