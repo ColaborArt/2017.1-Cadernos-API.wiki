@@ -30,14 +30,19 @@
 ## Pareamento da Sprint
 
 ### US
-* [US-03] -> Phelipe, Oda
-* [US-17] -> Lucas, Gabiras, Wayman
-* [US-27] -> Victor, Geovanne
-* [US-28] -> Victor, Geovanne, F.Ribeiro
+
+*[US-08] -> Waysman e Renato e Oda
+*[US-22] -> Victor e Lucas
+*[US-25] -> Geovanne e Midlhey
+*[US-27] -> Oda e Fábio
 
 ### TS
-* [TS-16, TS-17] -> Renato, Midlhey
-* [TS-18, TS-19, TS-20] -> Gabiras, F.Ribeiro
+
+* [TS-22] -> Phelipe
+* [TS-21] -> F.Ribeiro
+* [TS-17] -> F.Ribeiro
+* [TS-20] -> Gabiras
+* [TS-19] -> Phelipe
 
 ### Débitos técnicos
 
