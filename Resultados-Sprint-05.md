@@ -2,6 +2,8 @@
 
 ### 1.1 Fechamento da Sprint
 
+![](images/US-TS-sp-5.png)
+
 ### 1.2 _Burndown_
 ![](images/Burndown-sp-5.png)
 
