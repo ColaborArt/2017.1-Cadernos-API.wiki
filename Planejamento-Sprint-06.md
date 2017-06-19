@@ -14,7 +14,7 @@
 
 ## Histórias da Sprint
 ### US
-  * [US-25](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/66) Eu como usuário desejo utilizar uma foto em meu perfil, para que possa facilitar minha identificação ** 8 **
+  * [US-25](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/66) Eu como usuário desejo utilizar uma foto em meu perfil, para que possa facilitar minha identificação **8**
   * [US-08](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/39) Eu como artista desejo fazer o upload de uma foto para uma atividade do caderno para complentar o registro do processo criativo **8**
   * [US-27](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/130) Eu como usuário desejo visualizar as atividades por categoria para ver de forma filtrada o andamento do projeto **5**
   * [US-22](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/issues/25) Eu como lider desejo gerar o ebook para divulgar os trabalhos realizados **5**
