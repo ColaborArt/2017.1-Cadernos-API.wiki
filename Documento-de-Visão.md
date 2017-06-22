@@ -1,5 +1,5 @@
 # Cadernos Digitais - UnB (GitArt)
-## Visão - versão 1.1
+## Visão - versão 1.2
 
 ### Histórico da revisão
 | Data        | Versão | Descrição                | Autor                             |
