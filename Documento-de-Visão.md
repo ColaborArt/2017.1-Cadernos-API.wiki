@@ -6,6 +6,7 @@
 | ----------- |:------:|:------------------------:|:--------------------------------:|
 | 20/03/2017  | 1.0    | Início do documento      | Lucas M, Daniel, Victor          |
 | 21/03/2017  | 1.1    | Complemento do documento | Renato, Waysman, Victor, Geovanne|
+| 24/03/2017  | 1.2    | Correção de termos  | Renato, Waysman, Victor, Geovanne,Midlhey|
 
 ### Índice analítico
 1. Introdução
