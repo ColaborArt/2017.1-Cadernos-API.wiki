@@ -6,7 +6,7 @@
 | ----------- |:------:|:------------------------:|:--------------------------------:|
 | 20/03/2017  | 1.0    | Início do documento      | Lucas M, Daniel, Victor          |
 | 21/03/2017  | 1.1    | Complemento do documento | Renato, Waysman, Victor, Geovanne|
-| 24/03/2017  | 1.2    | Correção de termos  | Renato, Waysman, Victor, Geovanne,Midlhey|
+| 24/03/2017  | 1.2    | Correção de termos  | Renato, Waysman, Victor, Geovanne, Midlhey|
 
 ### Índice analítico
 1. Introdução
@@ -42,22 +42,13 @@
 	5. Licenciamento e instalação
 5. Recursos do produto
 	1. Criação de cadernos
-	2. Criação de subcadernos
-	3. Criação de tarefas
-	4. Geração de um caderno
-6. Restrições
-7. Intervalo de qualidade
-8. Precedência e Prioridade
-9. Outros requisitos do produto
-	1. Padrões aplicáveis
-	2. Requisitos do sistema
-	3. Requisitos de desempenho
-	4. Requisitos ambientais
-10. Requisitos de documentação
-	1. Manual do usuário
-	2. Ajuda on-line
-	3. Guias de Instalação e de Configuração, e Arquivo Leiame
-	4. Rotulagem e embalagem
+	2. Criação de tarefas
+	3. Geração de um caderno
+6. Precedência e Prioridade
+7. Esforço
+8. Risco
+9. Estabilidade
+10. Razão
 
 ### 1. Introdução
 O documento tem como objetivo compartilhar e organizar detalhes da produção de um trabalho artístico. Com o intuito de levantar os requisitos tanto funcionais como não funcionais a serem considerados nos processos do projeto, tendo em vista uma visão mais ampla sobre as definições, acrônimos e abreviações durante todo o projeto.
@@ -137,7 +128,7 @@ A necessidade de proporcionar a funcionalidade transdisciplinar com o intuito de
 |:----:|:---------:|
 | Gerador de arte | Pessoas que tem interesse em compartilhar artefatos do seu trabalho, na busca de tornar seu trabalho mais visível|
 | Apreciador de arte | Pessoas que tem interesse em aprofundar sobre o trabalho artístico proposto no aplicativo|
-| Gerente do projeto transdiciplinar | Pessoas que tem a necessidade de acompanhar o projeto e gerar seu caderno de ao final do produto. |
+| Gerente do projeto transdisciplinar | Pessoas que tem a necessidade de acompanhar o projeto e gerar seu caderno de ao final do produto. |
 
 #### 3.4 Ambiente do usuário
 O ambiente será _mobile_ com intuito de compartilhamento de projetos artísticos. O usuário definirá subtemas no seu projeto e seus documentos onde a equipe responsável anexará qualquer artefato que achar válido para aquele tema, contendo uma ordem cronológica de envio de seus contribuidores. O número de participantes está a designar para cada caderno, onde cada participante terá o compartilhamento de trabalhos feitos, programação de idéias e documentos.
@@ -191,10 +182,11 @@ O ambiente será _mobile_ com intuito de compartilhamento de projetos artístico
 | Critérios de sucesso  | Possibilidade de se documentar o processo de produção dentro de uma aplicação mobile se utilizando de fotos, vídeos, arquivos de texto e áudio.Aplicação que gere um caderno contendo tudo aquilo que foi documentado sobre o projeto em ordem cronológica. |
 | Envolvimento          | O usuário se utilizaria das ferramentas da aplicação para facilitar uma documentação organizada de fácil compartilhamento dentro do programa.                                                                                                               |
 | Produtos liberados    | Caderno contendo uma espécie de resumo dos processos, em ordem cronológica, que levaram a concepção da obra.                                                                                                                                                |
-| Comentários/Problemas | Necessidade de enorme espaço de armazenamento, tendo em vista do software documentar de forma cronológica fotos, vídeos, arquivos de áudio. Além da necessidade de organização, velocidade e facilidade necessáriaque o software deve proporcionar.         |
+| Comentários/Problemas | Necessidade de enorme espaço de armazenamento, tendo em vista do software documentar de forma cronológica fotos, vídeos, arquivos de áudio. Além da necessidade de organização, velocidade e facilidade necessária que o software deve proporcionar.         |
 
 #### 3.7      Principais Necessidades dos Usuários ou dos Envolvidos
-| Necessidade                                                                                                                                                                                                                               | Prioridade                                                                                                                | Preocupações                                                                                                                                                                                      | Solução atual                                                                                              | Soluções propostas                                                                                                                                                                                                                               |
+| Necessidade                                                                                                                                                                                                                               | Prioridade                                                                                                                | Preocupações                                                                                                                                                                                      | Solução atual                                                                                              | | 
+| Soluções propostas                                                                                                                                                                                                                               |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Conseguir ordenar ideias e etapas de uma produção artística, além de conectar todos os setores desta mesma produção                                                                                                                       | Lançar uma release estável que atenda pelo menos a primeira demanda do cliente                                            | O tempo para o projeto ficar pronto, juntamente com as metas do grupo a serem batidas, por meio do processo iterativo incremental, um modo de colaboração em paralelo                             | Otimizar a produção do software, com controle de horas e tarefas, juntamente com o suporte do grupo de GPP | criar um aplicativo que possa resolver as demandas de cronologia que foram pedidas pelo cliente, e criar classes que conversem entre si dentro do app, para que o problema de falta de comunicação seja resolvido                                |
 | Usar como base os dados dos projetos que foram criados no aplicativo para desenvolver um caderno, que divulgue os artistas que fizeram parte do trabalho e mostre como aconteceu o processo criativo, um resumo de tudo que foi produzido | A prioridade seria dada a esta extensão, quando,tivesse a,aceitação da ideia pela comunidade artística e apoio dos mesmos | O fato do projeto inicial ser para um suporte de dados pequenos, pode ser que com a popularização tenhamos que mudar o modo de otimizar o aplicativo, e criar a extensão para o design do caderno | Ainda não está em discussão uma solução para esta extensão, no modelo de release 1 e 2                     | Uma solução futura seria elaborar certas opções de edição para que o usuário criasse o caderno conforme ele quisesse, e com isso divulgasse o seu trabalho ou até compartilhasse com outras pessoas, montando uma rede de network bem interativa |
@@ -271,3 +263,15 @@ Em ordem de prioridade, temos:
 3. Gestão de tarefas, para que seja possível organizar e documentar o processo criativo no Caderno;
 4. Geração de Caderno;
 
+### 7. Esforço
+O esforço irá ser baseado no mínimo de 10 horas semanais trabalhadas, com acréscimo nas datas próximas de lançamento da release, também foi definido pelo escopo uma otimização e corte de alguns aspectos do aplicativo, para que o produto consiga estar funcionando no período de 3 meses. As horas trabalhadas também contarão como tempo de reunião, e aprendizado de certas linguagens, como Ruby on Rails, geralmente os cursos duram de 8 a 12 horas.
+
+### 8. Risco
+Risco baixo: seria um possível aumento de custo após o lançamento, quando fosse gerar um grande número de dados a serem armazenados e controlados.
+Risco Médio: atraso na programação, pois pode aparecer problemas futuros na parte de código, consequentemente iria interferir na data prazo para o cumprimento de certas metas.
+
+### 9. Estabilidade
+A estabilidade do projeto vai até o lançamento da release 2, na qual terão as seguintes funções: organizar as tarefas e produções do projeto por ordem cronológica, e criar espaços diversificados para produção artística, como luz, som e design, e ao mesmo tempo conectar ambos os setores, após essas metas serem realizadas, a idealizadora sugeriu uma expansão, que seria a criação de um caderno no qual resumiria tudo que se passou, desde o início até o fim da criação, e também serviria de divulgação para todos os envolvidos no processo criativo, onde a comunidade teria acesso a estes cadernos.
+
+### 10. Razão
+A razão do projeto foi entendida quando coletamos os requisitos do produto, no qual um integrante do nosso grupo teve uma entrevista com a idealizadora do caderno e a partir daí conseguimos dar o passo inicial para definir o escopo do projeto, os requisitos eram, um aplicativo que permitisse todos os integrantes de uma determinada produção artística acompanhar o que cada um estava fazendo, e conforme as ideias e as metas fossem lançadas conseguiríamos organizar de forma cronológica o que fosse feito, a partir dessa necessidade que levantamos os requisitos do software.
