@@ -21,3 +21,8 @@
    - Dar o gás!
    - Aparência pode melhorar.
    - Gráficos de commits a melhorar.
+
+
+![](./images/evm6-1.png)
+![](./images/evm6-2.png)
+![](./images/evm6-3.png)

@@ -85,4 +85,9 @@ Sobre a cobertura do aplicativo :cold_sweat: ... Estamos focando mais em actions
 Nessa sprint 05, eu(Fábio) fiquei como scrum master e fora do desenvolvimento, sendo que um dos pontos a melhorar da SP 04 era a dependência que o time tinha sobre minha pessoa. Mas como pode ser visto pelo burndown o time conseguiu(até para a minha surpresa) seguir com um bom ritmo de desenvolvimento. Com isso, podemos concluir que essa foi a nossa melhor sprint em termos de resultados até o momento. :blush:
 
 ## 3 EVM
+
+![](./images/evm5-1.png)
+![](./images/evm5-2.png)
+![](./images/evm5-3.png)
+
 ### 3.1 Análise do _Scrum Master_
