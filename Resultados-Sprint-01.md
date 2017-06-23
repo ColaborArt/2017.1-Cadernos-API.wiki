@@ -78,5 +78,6 @@ O valor do GPA(média de notas) ficou em 4 de uma média máxima de 4. Em um tot
 ![](./images/evm1-3.png)
 
 ### 3.1 Análise do _Scrum Master_
+Essa sprint se mostrou bem positiva no que tange os custos devido a equipe conseguir entregar tudo aquilo que foi planejado. O valor agregado e o planejado se igualaram, porém o valor acumulado ficou um pouco abaixo pois aquilo que foi entregue corresponde a uma proporção inferior ao esperado (uma vez que as sprints seguintes tendem a ter uma pontuação maior e no ideal as mesmas possuam pontuações mais homôgeneas).
 
-
+Quanto aos índices de variação, eles foram satisfatórios uma vez que o CV (_cost variance_) se manteve positivo já que o valor agregado (EV) foi superior ao custo real (AC) e o SV (_Schedule Variance_) manteve-se zerado visto que não houve variação entre o valor agregado (EV) e o planejado (PV). Já o CPI (_Cost Performance Index_) deixou um pouco a desejar por ficar abaixo de 1 e o motivo é justamente ter um custo real inferior ao que de fato foi agregado, demonstrando portanto que os recursos não foram alocados da forma mais eficiente nesse sentido. Por fim, o SPI (_Schedule Performance Index_) se manteve em 1 o que significa que o cronograma foi respeitado e que as funcionalidades foram entregues no período correto.
