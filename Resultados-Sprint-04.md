@@ -61,3 +61,8 @@
 ![](./images/evm4-3.png)
 
 ### 3.1 Análise do _Scrum Master_
+Após uma caótica sprint 3, a atual se mostrou muito boa no que se refere aos custos, mas poderia ser melhor. O ponto positivo é que todas as pendências de outras sprints foram resolvidas e o negativo é que nem todos os pontos planejados para essa sprint foram completados.O valor planejado e o agregado foram razoavelmente diferentes pelo fato da prioridade ser dada a eliminação das pendências, o que fez com que aquilo que foi de fato planejado não foi totalmente entregue.O valor acumulado também esteve próximo do agregado e planejado, ficando com a sensação de que os mesmos se encontrariam no gráfico caso os pontos planejados fossem totalmente entregues.
+
+Em relação aos índices de variação, eles foram de modo geral satisfatórios. A Variação do Custo (CV) deu uma leve caida ficando negativo pelo fato do valor agregado ser menor que o valor real, fato esse que se deu pela não conclusão dos pontos planejados para essa sprint. A variação do prazo (SV) se manteve positiva pelo fato do valor agregado ser maior que o planejado, o que indicaria que o projeto esta atrasado caso não fosse necessário ter dado um esforço a mais nessa sprint para derrubar antigas pendências.
+
+Já o CPI (Cost Performance Index) novamente ficou um pouco abaixo de 1 e o motivo é justamente ter um custo real superior ao que de fato foi agregado, dando a concluir que os recursos devem ser alocados da forma mais eficiente nas próximas sprints. Por fim, o SPI (Schedule Performance Index) deu um salto ficando superior a 2, o que levaria a crer que o projeto esta adiantado, mas pelo fato de ter uma sprint anterior tão ruim, isso só quer dizer que nessa sprint a equipe fez mais pontos do que havia planejado.
