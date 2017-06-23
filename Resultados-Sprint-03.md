@@ -76,6 +76,7 @@ Como se pode observar pelo quadro de conheciment, o time ainda se mostra defici√
 
 ## 3 EVM
 
+![](./images/custos3.png)
 ![](./images/evm3-1.png)
 ![](./images/evm3-2.png)
 ![](./images/evm3-3.png)
