@@ -86,6 +86,7 @@ Nessa sprint 05, eu(Fábio) fiquei como scrum master e fora do desenvolvimento, 
 
 ## 3 EVM
 
+![](./images/custos5.png)
 ![](./images/evm5-1.png)
 ![](./images/evm5-2.png)
 ![](./images/evm5-3.png)

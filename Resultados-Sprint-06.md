@@ -22,7 +22,7 @@
    - Aparência pode melhorar.
    - Gráficos de commits a melhorar.
 
-
+![](./images/custos6.png)
 ![](./images/evm6-1.png)
 ![](./images/evm6-2.png)
 ![](./images/evm6-3.png)
