@@ -96,7 +96,12 @@ O valor do GPA ficou em 4 de uma média máxima de 4. O GPA nada mais é do que 
 ![](./images/evm2-3.png)
 
 ### 3.1 Análise do _Scrum Master_
+Essa sprint se mostrou novamente positiva no que tange os custos devido a equipe conseguir entregar muito daquilo que foi planejado, pela não entrega de uma história, sabe-se que a sprint poderia ser melhor ainda, uma vez que essa não entrega impactou diretamente nos custos do projeto.
 
+O valor agregado e o planejado não se igualaram justamente pela não finalização de uma história, o custo real por sua vez foi maior que o esperado, o que em um contexto real significaria um prejuízo dentro do projeto, pois houve um esforço e o mesmo não se traduziu em funcionalidade entregue.
 
+Quanto aos índices de variação, novamente poderiam ser melhor uma vez que o CV (cost variance) foi negativo já que o valor agregado (EV) foi inferior ao custo real (AC) e o _Schedule Variance_ (SV) foi negativo uma vez que o planejado foi superior ao que de fato foi entregue.
 
+Já o CPI (Cost Performance Index) e o SPI (Schedule Performance Index) foram negativos pelo fato de que o valor agregado foi inferior ao custo real e a não entrega de uma história ocasionou um atraso no cronograma.
 
+Esses dados mostram que na próxima sprint acredita-se que o caminho a ser tomado é um pouco mais cauteloso, visto que decidiu-se por fazer uma sprint com uma pontuação maior pelo sucesso da sprint passada, onde acreditava-se que a equipe estava pronta para dar um passo a frente, porém percebeu-se que essa decisão foi relativamente equivocada e o passo foi maior que o que a equipe estava de fato preparada.
