@@ -2,6 +2,8 @@
 
 ### 1.1 Fechamento da Sprint
 
+A sprint teve seu fechamento no dia 05/06 conforme planejado na cerimônia de de finalização/review de sprint. Nessa cerimônia ocorreu via discord - aplicativo de chamada de voz. A disponibilidade de todos foi o motivo da reunião ter sido realizada de noite (22h) da segunda-feira.
+
 ### 1.2 _Burndown_
 
 ![](./images/burndown4.png)
