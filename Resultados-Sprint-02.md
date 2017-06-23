@@ -96,7 +96,7 @@ O valor do GPA ficou em 4 de uma média máxima de 4. O GPA nada mais é do que 
 ![](./images/evm2-3.png)
 
 ### 3.1 Análise do _Scrum Master_
-Essa sprint se mostrou novamente positiva no que tange os custos devido a equipe conseguir entregar muito daquilo que foi planejado, pela não entrega de uma história, sabe-se que a sprint poderia ser melhor ainda, uma vez que essa não entrega impactou diretamente nos custos do projeto.
+Essa sprint se mostrou de certa forma positiva no que tange os custos devido a equipe conseguir entregar muito daquilo que foi planejado, pela não entrega de uma história, sabe-se que a sprint poderia ser melhor ainda, uma vez que essa não entrega impactou diretamente nos custos do projeto.
 
 O valor agregado e o planejado não se igualaram justamente pela não finalização de uma história, o custo real por sua vez foi maior que o esperado, o que em um contexto real significaria um prejuízo dentro do projeto, pois houve um esforço e o mesmo não se traduziu em funcionalidade entregue.
 
