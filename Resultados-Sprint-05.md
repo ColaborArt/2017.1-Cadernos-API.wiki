@@ -92,3 +92,10 @@ Nessa sprint 05, eu(Fábio) fiquei como scrum master e fora do desenvolvimento, 
 ![](./images/evm5-3.png)
 
 ### 3.1 Análise do _Scrum Master_
+Essa sprint se mostrou surpreendente pelo fato de algumas pendências serem entregues e o que foi planejado foi ded fato concluído também. O valor planejado e o agregado não se igualaram pelo fato de ter entregue mais do que o previsto, uma vez que foram resolvidas pendências de sprints anteriores. 
+
+Quanto aos índices de variação, pode-se dizer que eles foram positivos exceto pelo fato que o CV (cost variance) foi negativo já que o valor agregado (EV) foi inferior ao custo real (AC)  por haver um esforço extra para acabar com pendências. O Schedule Variance (SV) foi positivo uma vez que o planejado foi inferior ao que de fato foi entregue.
+
+O CPI (Cost Performance Index) e o SPI (Schedule Performance Index) foram diferentes um do outro. Enquanto o CPI não mostrou um bom valor pelo fato do valor agregado ser menor que o valor real, o SPI foi muito bom pois tudo aquilo que foi planejado foi entregue no tempo correto, respeitando o cronograma, e ainda foram quitadas dívidas de sprints anteriores.
+
+A partir desses dados, acredita-se que a equipe encontrou a maneira ideal de trabalhar e as próximas sprints sejam mais tranquilas pela maturidade encontrada no processo enfim ser a necessária para o andamento de um projeto, inclusive pelo fato de faltarem poucas histórias a serem desenvolvidas.
