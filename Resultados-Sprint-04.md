@@ -54,4 +54,9 @@
 ### 2.2 Análise do _Scrum Master_
 
 ## 3 EVM
+
+![](./images/evm4-1.png)
+![](./images/evm4-2.png)
+![](./images/evm4-3.png)
+
 ### 3.1 Análise do _Scrum Master_

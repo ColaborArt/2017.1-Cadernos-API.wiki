@@ -75,6 +75,11 @@ O valor do GPA(média de notas) ficou em 4 de uma média máxima de 4. Em um tot
 Como se pode observar pelo quadro de conheciment, o time ainda se mostra deficiênte em conhecimento de teste. Dessa forma a cobertura de teste não aumentou em relação a sprint passada. 
 
 ## 3 EVM
+
+![](./images/evm3-1.png)
+![](./images/evm3-2.png)
+![](./images/evm3-3.png)
+
 ### 3.1 Análise do _Scrum Master_
 
 
