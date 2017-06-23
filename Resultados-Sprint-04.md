@@ -55,6 +55,8 @@ A sprint teve seu fechamento no dia 05/06 conforme planejado na cerimônia de de
 
 #### Duplicação
 
+Não foram encontrados casos de duplicação.
+
 #### Cobertura de Testes
 
 ![](./images/cobertura-testes4.png)
