@@ -45,11 +45,17 @@
 
 #### GPA
 
+![](./images/gpa4.png)
+
 #### Complexidade Ciclomática
  
+![](./images/complexidade-ciclomatica4.png)
+
 #### Duplicação
 
 #### Cobertura de Testes
+
+![](./images/cobertura-testes4.png)
 
 ### 2.2 Análise do _Scrum Master_
 
