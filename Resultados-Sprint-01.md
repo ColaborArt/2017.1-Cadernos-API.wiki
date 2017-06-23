@@ -72,6 +72,7 @@ O valor do GPA(média de notas) ficou em 4 de uma média máxima de 4. Em um tot
 
 ## 3 EVM
 
+![](./images/custos1.png)
 ![](./images/evm1-1.png)
 ![](./images/evm1-2.png)
 ![](./images/evm1-3.png)
