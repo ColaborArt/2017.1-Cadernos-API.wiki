@@ -90,6 +90,10 @@ O valor do GPA ficou em 4 de uma média máxima de 4. O GPA nada mais é do que 
 
 ## 3 EVM
 
+![](./images/evm2-1.png)
+![](./images/evm2-2.png)
+![](./images/evm2-3.png)
+
 ### 3.1 Análise do _Scrum Master_
 
 
