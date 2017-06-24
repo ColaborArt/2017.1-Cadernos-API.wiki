@@ -1,6 +1,6 @@
 ## 1. Indicadores de Qualidade do processo 
 
-## Backlog
+## Fechamento da Sprint
 ![](images/backlog-6.png)
 
 ## Burndown
