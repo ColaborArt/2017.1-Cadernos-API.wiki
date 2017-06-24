@@ -24,7 +24,7 @@
 ## 1.1 Análise do Scrum Master
 Apesar do feriado que quebrou a semana no meio, o time permaneceu ativo e presente, foi possível manter uma linearidade na produtividade.
 
-Quanto ao processo nenhuma mudança drástica se viu necessária, o time estava cada vez mais sincronizado e os grandes dilemas como gestão do conhecimento, tempo para pareamento e má estimativa do Backlog foram superados, evidencia está nessa Sprint.
+Quanto ao processo nenhuma mudança drástica se viu necessária, o time estava cada vez mais sincronizado e os grandes dilemas como distribuição do conhecimento, tempo para pareamento foram superados. Por outro lado o time ainda não conseguiu mostrar maturidade na pontuação das stories, uma vez que uma delas deixou de ser entregue.
 
 ## 2. Indicadores de Qualidade do Código
 
@@ -59,9 +59,17 @@ Os testes do app continuaram dando muito trabalho e pouco valor de segurança pa
 
 A cobertura permaneceu baixa e só foi garantido que nenhum desses testes quebrassem, tal que apenas as funcionalidades principais continuaram a ser testadas.
 
-## EVM
+## 3. EVM
 
 ![](./images/custos6.png)
 ![](./images/evm6-1.png)
 ![](./images/evm6-2.png)
 ![](./images/evm6-3.png)
+
+# 3.1 Análise do Scrum Master
+
+A sprint não finalizou o planejado, ainda que os resultados tenham sido satisfatórios pela resolução de algumas pendências técnicas. No CV evidencia é possível notar o custo desse atraso na sprint.
+
+O EV e o PV chegaram muito próximos, mostrando que a produtividade do projeto como um todo é satisfatória, isso é enfatizado pelo CPI que está em um limite bom. Entretanto é possível ver no SPI que as entregas estão atrasadas dentro do cronograma do projeto. Ou seja, estamos entregando próximo do planejado mas com certo atraso.
+
+
