@@ -50,17 +50,13 @@ Por fim, a dificuldade em desenvolver testes funcionais na plataforma react nati
  
 ![](./images/complecity-7.png)
 
-#### Churn
-
-![](./images/churn1.png)
-
 #### Duplicação
 
 Não foram identificados casos de duplicação de código
 
 #### Cobertura de Testes
 
-![](./images/cobertura-testes1.png)
+![](./images/coverage-7.png)
 
 ### 2.2 Análise do _Scrum Master_
 
