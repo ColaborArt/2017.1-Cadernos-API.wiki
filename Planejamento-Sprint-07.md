@@ -1,5 +1,5 @@
 ## Objetivos
-Uma vez que essa é a ultima sprint, o objetivo principal é a correção de todos os erros relacionado com a plataforma além de melhorias no visual e usabilidade. Visa-se também a remoção de adição de grandes funcionalidade nessa fase final para evitar qualquer inesperado após o prazo do projeto. Dessa forma pode-se entregar ao cliente um produto estável e usual.
+Uma vez que essa é a ultima sprint, o objetivo principal é a correção de todos os erros relacionado com a plataforma além de melhorias no visual e usabilidade. Visa-se também a remoção da adição de grandes funcionalidade nessa fase final para evitar qualquer inesperado após o prazo do projeto. Dessa forma pode-se entregar ao cliente um produto minimamente estável e usual.
 
 ## Informações
 
