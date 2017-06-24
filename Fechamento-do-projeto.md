@@ -25,7 +25,7 @@ Em termos de conquistas acreditamos que o conhecimento dos alunos tenha sido o m
 
 ## Objetivos Não alcançados
 
-O projeto como um todo não pode ter sido finalizado por questões maiores. O desenvolvimento do projeto é totalmente plausível e de grande potencial.
+O projeto como um todo não pode foi finalizado por questões maiores. A continuação do projeto é totalmente plausível e de grande potencial.
 
 Acredita-se ainda, que em questão de melhoras, não foi atingido o contato desejado com o cliente, para prosseguimento do projeto, seria amplamente recomendado uma forma de trazer os envolvidos para constante contato.
 
