@@ -6,11 +6,11 @@ A sprint teve seu fechamento no dia 24/06 conforme planejado na cerimônia de de
 
 ### 1.2 _Burndown_
 
-![](./images/sprint7-burn.png)
+![](./images/sprint-7-burn.png)
 
 ### 1.3 _Velocity_
 
-![](./images/sprint7-velocity.png)
+![](./images/sprint-7-velocity.png)
 
 ### 1.4 Retrospectiva
 * **Bom**                                                                             
