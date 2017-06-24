@@ -28,7 +28,7 @@ A sprint teve seu fechamento no dia 24/06 conforme planejado na cerimônia de de
 
 ### 1.5 Quadro de Conhecimento
 
-![](./images/conhecimento1.png)
+![](./images/conhecimento-7.png)
 
 ### 1.6 Análise do _Scrum Master_
 
@@ -44,11 +44,11 @@ Por fim, a dificuldade em desenvolver testes funcionais na plataforma react nati
 
 #### GPA
 
-![](./images/gpa1.png)
+![](./images/gp-7.png)
 
 #### Complexidade Ciclomática
  
-![](./images/complexidade-ciclomatica1.png)
+![](./images/complecity-7.png)
 
 #### Churn
 
