@@ -1,4 +1,4 @@
-# Retrospectiva
+## 1. Retrospectiva
 - BOM
    - Fomos bem produtivos
    - Nenhum grande defeito! 
@@ -21,6 +21,14 @@
    - Dar o gás!
    - Aparência pode melhorar.
    - Gráficos de commits a melhorar.
+
+
+## 2. Indicadores de Qualidade do Código
+
+
+
+
+## EVM
 
 ![](./images/custos6.png)
 ![](./images/evm6-1.png)
