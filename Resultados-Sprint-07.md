@@ -44,19 +44,29 @@ Contudo, o time passou por um sprint apertada no quisito de tempo devido à difi
 
 #### GPA
 
+* *APP*
 ![](./images/gpa-7.png)
+
+* *API*
+![](./images/gpa-api-7.png)
 
 #### Complexidade Ciclomática
  
+* *APP*
 ![](./images/complecity-7.png)
 
 #### Duplicação
 
-Não foram identificados casos de duplicação de código
+* *API*
+![](./images/duplicacao-api-7.png)
 
 #### Cobertura de Testes
 
+* *APP*
 ![](./images/coverage-7.png)
+
+* *API*
+![](./images/cobertura-7-api.png)
 
 ### 2.2 Análise do _Scrum Master_
 
