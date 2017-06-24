@@ -1,4 +1,13 @@
-## 1. Retrospectiva
+## 1. Indicadores de Qualidade do processo 
+
+## Backlog
+![](images/backlog-6.png)
+
+## Burndown
+
+![](images/burndown-6.png)
+
+## Retrospectiva
 - BOM
    - Fomos bem produtivos
    - Nenhum grande defeito! 
@@ -21,7 +30,7 @@
    - Aparência pode melhorar.
    - Gráficos de commits a melhorar.
 
-## 1.1 Análise do Scrum Master
+## Análise do Scrum Master
 Apesar do feriado que quebrou a semana no meio, o time permaneceu ativo e presente, foi possível manter uma linearidade na produtividade.
 
 Quanto ao processo nenhuma mudança drástica se viu necessária, o time estava cada vez mais sincronizado e os grandes dilemas como distribuição do conhecimento, tempo para pareamento foram superados. Por outro lado o time ainda não conseguiu mostrar maturidade na pontuação das stories, uma vez que uma delas deixou de ser entregue.
