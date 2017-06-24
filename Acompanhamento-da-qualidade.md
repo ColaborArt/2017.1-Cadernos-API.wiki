@@ -39,3 +39,10 @@ Dessa forma, qualidade se tornou um foco evolutivo dentro do projeto, delegamos 
 * Duplicação de Código: Partes idênticas, ou muito similares, de código identificadas em um mesmo arquivo ou arquivo diferente.
 
 * Cobertura de Código: Representa a quantidade do código que foi testada por casos de teste.
+
+## Como usar?
+
+Basicamente nosso momento qualidade acontecia em pontos específicos. Qualidade do processo era feito nas reuniões de planejamento das Sprints, o qual na retrospectiva era avaliado o que devia ser melhorado, com base principalmente na nossa produtividade, acompanhada pelo Burndown e EVM principalmente.
+
+Qualidade do produto era avaliada pelos `Pull Requests`, onde eram analisadas e discutidas as métricas ditas acima e de acordo com um consenso eram aceitas as mudanças. Nos resultados de cada Sprint é possível ver algumas conclusões nesse aspecto também.
+
