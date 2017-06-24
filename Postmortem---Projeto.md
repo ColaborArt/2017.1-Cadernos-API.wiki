@@ -12,13 +12,15 @@ Neste documento, é elicitado os pontos fontes e fracos identifiacos pela equipe
  > "Aprendi muita coisa e a experiência de trabalhar em grupo nesse projeto foi muito boa pra entender melhor o curso." Daniel Oda
 
 ### **3. Pontos Fracos**
-
- * Decisões arquiteturais realizadas de forma imatura, devido á falta de conhecimento durante à época da decisão.
- * O aplicativo está instável.
- * O código da primeira _release_ não foi devidamente refatorado.
- * Empecilho de executar os testes na integração contínua.
- * Decisões gerenciais sempre tomadas por membros de GPP.
- * A equipe nunca começava a desenvolver no primeiro dia da _sprint_.
- * Dificuldades técnicas com a ferramenta jacoco que gera a cobertura de código.
+ * Diferença de empenho e interesse gerou um _gap_ bem grande no conhecimento de programação em React
+ * Curva de aprendizado da ferramenta React-native
  * Dificuldade em testar as funcionalidades implementadas.
- * Migração da lógica arquitetural acerca do banco de dados.
+ * O aplicativo não está estavel
+ * Motivação da equipe durante todo o projeto. No começo a equipe como um todo era motiva e mostrava interesse em buscar conhecimento, porém com o passar do semestre essa motivação foi diminuindo em boa parte do integrante da equipe.
+
+## **4. Resumo do projeto**
+
+![](https://pbs.twimg.com/media/DCTusvjUMAABswX.jpg)
+
+
+
