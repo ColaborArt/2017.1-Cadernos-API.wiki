@@ -10,4 +10,6 @@ A release, conforme planejado, teve #7 sprints. Tendo seu inicio em 24/04/2017 e
 
 Dessa forma o custo da release foi de R$ 21.411,00. Para mais informações sobre o custo, acesse a página do [EVM](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Earned-Value-Management-(EVM))
 
+## Prazo
 
+As funcionalidade [planejadas](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-da-Release#31-roadmap) no para essa release foram desenvolvidas e entregues e a análise de como foi o desenvolvimento bem como a qualidade de código está presente em no resultado de da sprint.
