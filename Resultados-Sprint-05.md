@@ -31,9 +31,9 @@
   - Manter o ritmo
   - Mais commits em MDS
 
-### 1.5 Quadro de Conhecimento
-
 ### 1.7 Análise do _Scrum Master_
+
+Nessa sprint 05, eu(Fábio) fiquei como scrum master e fora do desenvolvimento, sendo que um dos pontos a melhorar da SP 04 era a dependência que o time tinha sobre minha pessoa. Mas como pode ser visto pelo burndown o time conseguiu(até para a minha surpresa) seguir com um bom ritmo de desenvolvimento. Com isso, podemos concluir que essa foi a nossa melhor sprint em termos de resultados até o momento. :blush:
 
 ## 2 Indicadores de Qualidade do Código
 
@@ -79,10 +79,6 @@ Como a API é a parte mais importantemente do nossa arquitetura, estamos mantend
 ![](images/cobertura-sp-5-app.png)
 
 Sobre a cobertura do aplicativo :cold_sweat: ... Estamos focando mais em actions, reducers e componentes. Mas dessa forma, está ficando de fora as requisições assíncronas, ou seja consideramos que os dados foram requisitados com sucesso.
-
-### 2.2 Análise do _Scrum Master_
-
-Nessa sprint 05, eu(Fábio) fiquei como scrum master e fora do desenvolvimento, sendo que um dos pontos a melhorar da SP 04 era a dependência que o time tinha sobre minha pessoa. Mas como pode ser visto pelo burndown o time conseguiu(até para a minha surpresa) seguir com um bom ritmo de desenvolvimento. Com isso, podemos concluir que essa foi a nossa melhor sprint em termos de resultados até o momento. :blush:
 
 ## 3 EVM
 
