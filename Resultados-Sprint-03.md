@@ -83,4 +83,8 @@ Como se pode observar pelo quadro de conheciment, o time ainda se mostra defici�
 
 ### 3.1 Análise do _Scrum Master_
 
+Se tratou de uma Sprint muito ruim em todos os sentidos o que acabou impactando nos custos. Os valores agregado e real foram nulos pelo fato das histórias serem abordadas para criar telas necessárias para o bom andamento do projeto.
 
+Os indicadores demonstram como ela se tornou caótica pelo não cumprimento do que foi planejado. A variação de prazo por exemplo foi muito negativa pelo fato de nada que foi planejado de fato foi entregue, enquanto que os custos não variaram pelo fato de valor agregado e real serem nulos. Em relação ao índice de desempenho de custo e de prazo, se mantiveram zerados por não agregar o que se havia planejado nessa Sprint dando uma atrasada no cronograma.
+
+Embora o resultado pareça muito negativo, a equipe reconhece que foi necessário dar esse passo atrás pra que o projeto tenha mais chances de sucesso e sabe-se que será necessário um esforço muito grande nas próximas Sprints. O cumprimento de atividades não previstas darão um melhor norteamento das próximas histórias e aumento da motivação da equipe por ela não se sentir perdida.
