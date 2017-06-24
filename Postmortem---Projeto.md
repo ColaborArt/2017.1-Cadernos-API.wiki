@@ -17,6 +17,7 @@ Neste documento, é elicitado os pontos fontes e fracos identifiacos pela equipe
  * Dificuldade em testar as funcionalidades implementadas.
  * O aplicativo não está estavel
  * Motivação da equipe durante todo o projeto. No começo a equipe como um todo era motiva e mostrava interesse em buscar conhecimento, porém com o passar do semestre essa motivação foi diminuindo em boa parte do integrante da equipe.
+ * Interação ineficiente com a parte de design do Projeto. A relação entre a equipe de desenvolvimento e o aluno do IdA responsável pelo design do produto foi realizada de maneira superficial e não produzio nenhum benefício ao projeto. O fator comunicação e compromisso com o aluno do IdA pode ser indicado como causa.
 
 ## **4. Resumo do projeto**
 
