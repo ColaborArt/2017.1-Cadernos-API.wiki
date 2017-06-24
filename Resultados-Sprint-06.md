@@ -31,6 +31,18 @@
 ### GPA do APP
 ![](./images/code-climate-app-6.png)
 
+### Duplicação de código no APP
+
+No app as chamadas de callback do redux eram vistas como replicação, quando na verdade é sempre necessário chamar o callback dessa forma.
+
+![](./images/callback-dup-6.png)
+
+### Duplicação de código no API
+
+O code climate ainda acusou algumas duplicações de código por similaridade, engano.
+
+![](./images/code-climate-issues-6.png)
+
 ## EVM
 
 ![](./images/custos6.png)
