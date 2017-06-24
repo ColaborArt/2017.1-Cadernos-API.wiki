@@ -74,12 +74,15 @@
 # Release 2
 * [How to task](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/How-to-task)
 * [Protótipos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Prot%C3%B3tipos-das-telas)
+* [Postmortem](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Postmortem---Projeto)
+
 ## Planejamento
 
 * [EVM](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Earned-Value-Management-(EVM))
 * [Planejamento de Release](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-da-Release)
 * [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Backlog-do-Produto)
 * [Acompanhamento da qualidade](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Acompanhamento-da-qualidade)
+
 * Sprints
   * **Sprint 00**
     * [Planejamento](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-Sprint-00)
