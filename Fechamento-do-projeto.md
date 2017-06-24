@@ -42,6 +42,9 @@ A equipe percebeu que trabalhar com tecnologias emergentes não é favorável ao
 
 A equipe também enfrentou grande demora para a geração de _builds_ da ferramenta de CI escolhida. Isso se deve ao fato de todos os grupo de GPP e MDS estão na mesma organização, dessa forma a ferramenta gratuita gera apenas uma fila de builds para todos esse projetos. Poderiamos contornar esse problema com a utilização de uma ferramenta de CI diferentes dos outros grupos ou utilizando uma organização diferente.
 
-
+## Projeto
+ 
+O apk do aplicativo pode ser encontrado nesse link: APK: https://www.dropbox.com/sh/9zzsp97l7z8mo2c/AACS60JFIUlgICIi6fYI0Ib_a?dl=0
+Futuramente a equipe fará o deploy para Googleplay
 
 
