@@ -106,6 +106,10 @@
     * [Planejamento](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-Sprint-06)
     * [Tasks](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Tasks-Sprint-06)
     * [Resultados](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Resultados-Sprint-06)
+  * **Sprint 07**
+    * [Planejamento](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-Sprint-07)
+    * [Tasks](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Tasks-Sprint-07)
+    * [Resultados](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Resultados-Sprint-07)
 
 ## Legenda
  :white_check_mark: Finalizado
