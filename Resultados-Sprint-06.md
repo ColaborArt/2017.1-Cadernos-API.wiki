@@ -25,8 +25,11 @@
 
 ## 2. Indicadores de Qualidade do Código
 
+### GPA da API
+![](./images/code-climate-api-6.png)
 
-
+### GPA do APP
+![](./images/code-climate-app-6.png)
 
 ## EVM
 
