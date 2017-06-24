@@ -65,9 +65,9 @@ O valor do GPA(média de notas) ficou em 4 de uma média máxima de 4. Em um tot
 ## 3 EVM
 
 ![](./images/custos1.png)
-![](./images/evm1-1.png)
-![](./images/evm1-2.png)
-![](./images/evm1-3.png)
+![](./images/evm7-1.png)
+![](./images/evm7-2.png)
+![](./images/evm7-3.png)
 
 ### 3.1 Análise do _Scrum Master_
 Essa sprint se mostrou bem positiva no que tange os custos devido a equipe conseguir entregar tudo aquilo que foi planejado. O valor agregado e o planejado se igualaram, porém o valor acumulado ficou um pouco abaixo pois aquilo que foi entregue corresponde a uma proporção inferior ao esperado (uma vez que as sprints seguintes tendem a ter uma pontuação maior e no ideal as mesmas possuam pontuações mais homôgeneas).
