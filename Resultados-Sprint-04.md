@@ -37,9 +37,11 @@ A sprint teve seu fechamento no dia 05/06 conforme planejado na cerimônia de de
   * Continuar ritmo do fim da sprint 
   * Pareamentos
 
-### 1.5 Quadro de Conhecimento
-
 ### 1.7 Análise do _Scrum Master_
+
+Após a sprint 3, a que foi abortada, a equipe mostrou mais conhecimento e mesmo medo de desenvolver funcionalidades na plataforma react-native. Como podemos ver pelo gráfico de burndown da sprint 4. A equipe continua muito dependente da reunião de produção do fim de semana, como podemos ver a US estão sendo finalizadas apenas após esse dia. 
+
+Ou ponto que podemos perceber pela pontuação das história e pela retrospectiva é a granularizada das US. Estamos elicitando grandes história o que leva à essa dependencia e US com muitos pontos. Um próximo passa para o futuro e dividir mais essas USs. 
 
 ## 2 Indicadores de Qualidade do Código
 
@@ -62,6 +64,8 @@ Não foram encontrados casos de duplicação.
 ![](./images/cobertura-testes4.png)
 
 ### 2.2 Análise do _Scrum Master_
+
+O GPA se manteve em nota máxima contudo o time está com grandes dificuldades no desenvolvimento de testes por falta de conhecimento técnico. 
 
 ## 3 EVM
 
