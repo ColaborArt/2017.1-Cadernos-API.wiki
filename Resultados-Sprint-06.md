@@ -15,13 +15,16 @@
 
 
 - MELHORAR
-   - Subir a cobertura de testes
-   - Pegar o conteúdo que não foi feito para próximas sprints
+   - Pegar o conteúdo que não foi feito para próximas sprints(pendências técnicas)
    - Fechar as TS.
    - Dar o gás!
    - Aparência pode melhorar.
    - Gráficos de commits a melhorar.
 
+## 1.1 Análise do Scrum Master
+Apesar do feriado que quebrou a semana no meio, o time permaneceu ativo e presente, foi possível manter uma linearidade na produtividade.
+
+Quanto ao processo nenhuma mudança drástica se viu necessária, o time estava cada vez mais sincronizado e os grandes dilemas como gestão do conhecimento, tempo para pareamento e má estimativa do Backlog foram superados, evidencia está nessa Sprint.
 
 ## 2. Indicadores de Qualidade do Código
 
