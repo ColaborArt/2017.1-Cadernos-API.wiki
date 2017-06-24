@@ -74,7 +74,6 @@
 # Release 2
 * [How to task](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/How-to-task)
 * [Protótipos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Prot%C3%B3tipos-das-telas)
-* [Postmortem](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Postmortem---Projeto)
 * [Fechamento da Release](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Fechamento-da-release)
 
 ## Planejamento
@@ -118,8 +117,8 @@
 * 👎 [Release 2](#)
 
 # Fechamento
-
-[Fechamento do projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Fechamento-do-projeto)
+* [Postmortem](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Postmortem---Projeto)
+* [Fechamento do projeto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Fechamento-do-projeto)
 
 
 ## Legenda
