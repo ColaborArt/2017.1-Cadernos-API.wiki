@@ -45,6 +45,12 @@ Basicamente nosso momento qualidade acontecia em pontos específicos. Qualidade 
 
 Qualidade do produto era avaliada pelos `Pull Requests`, onde eram analisadas e discutidas as métricas ditas acima e de acordo com um consenso eram aceitas as mudanças. Nos resultados de cada Sprint é possível ver algumas conclusões nesse aspecto também.
 
-Isso só foi possível devido a uma constante interação entre os membros. A ferramenta de comunicação foi o Slack e a disponibilidade de todos ao longo das Sprints foi um fator importante para dinâmica de revisões.
+## It's possible?
+
+Os resultados da equipe só foram possíveis devido a uma constante interação entre os membros. A ferramenta de comunicação foi o Slack e a disponibilidade de todos ao longo das Sprints foi um fator importante para dinâmica de revisões.
 
 ![](images/slack-uso.png)
+
+Como mostra imagem acima, o Daily Meeting foi executado sempre remotamente e não houve problemas quanto a isso. Algumas vezes um ou outro membro não participava. Através das retrospectivas foram todos sendo convencidos da importância dessa prática, sendo ela utilizada predominantemente no projeto. Perceba, (:+1:) sinaliza que a mensagem foi vista!
+
+
