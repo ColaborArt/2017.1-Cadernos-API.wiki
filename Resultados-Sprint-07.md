@@ -44,24 +44,43 @@ Contudo, o time passou por um sprint apertada no quisito de tempo devido à difi
 
 #### GPA
 
+* *APP*
+
 ![](./images/gpa-7.png)
+
+* *API*
+
+![](./images/gpa-api-7.png)
 
 #### Complexidade Ciclomática
  
+* *APP*
+
 ![](./images/complecity-7.png)
 
 #### Duplicação
 
-Não foram identificados casos de duplicação de código
+* *API*
+
+![](./images/duplicacao-api-7.png)
 
 #### Cobertura de Testes
 
+* *APP*
+
 ![](./images/coverage-7.png)
+
+* *API*
+
+![](./images/cobertura-7-api.png)
 
 ### 2.2 Análise do _Scrum Master_
 
 No APP há, em todas as sprint, uma notificação de complexidade, sendo ela em relação a função render do react, onde o código é um JSX, ou seja, a complexidade se da ao fato do jslinter não analisar de forma ideal um códifo JSX. Onde há um mixin de js com XML causando assim a complecidade.
-A cobertura de código não foi elevado no aplicativo pela grande dificuldade da equipe no apredizado da plataforma de test, como podemos ver pelo quadro de conhecimento. 
+
+A cobertura de código não foi elevado no aplicativo pela grande dificuldade da equipe no apredizado da plataforma de test, como podemos ver pelo quadro de conhecimento. Seja realizado apenas test de aceitação de funcionalidades. Em contra partida a cobertura na parte server side foi bem sucedida, onde quase todas as funcionalidades estão cobertas por teste.  
+
+Houve um duplicação encontrada na api. Contudo essa duplicação é necessaria uma vez que estão em arquivos de configuração de ambientes diferentes. A configuração é a mesma, porém devemos configurar tanto no arquivo de ambiente de desenvolvimento quando de produção.
 
 ## 3 EVM
 
