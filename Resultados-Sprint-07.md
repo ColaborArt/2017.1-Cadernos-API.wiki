@@ -4,6 +4,8 @@
 
 A sprint teve seu fechamento no dia 24/06 conforme planejado na cerimônia de de finalização/review de sprint. Além disso houve a o review da release como um todo uma vez que está é a ultima sprint.
 
+![](./images/issues-7.png)
+
 ### 1.2 _Burndown_
 
 ![](./images/sprint-7-burn.png)
