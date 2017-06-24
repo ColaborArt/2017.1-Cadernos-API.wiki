@@ -4,6 +4,8 @@
 
 A sprint teve seu fechamento no dia 24/06 conforme planejado na cerimônia de de finalização/review de sprint. Além disso houve a o review da release como um todo uma vez que está é a ultima sprint.
 
+![](./images/issues-7.png)
+
 ### 1.2 _Burndown_
 
 ![](./images/sprint-7-burn.png)
@@ -64,7 +66,7 @@ O valor do GPA(média de notas) ficou em 4 de uma média máxima de 4. Em um tot
 
 ## 3 EVM
 
-![](./images/custos7.png)
+![](./images/custo7.png)
 ![](./images/evm7-1.png)
 ![](./images/evm7-2.png)
 ![](./images/evm7-3.png)
