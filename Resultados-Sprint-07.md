@@ -44,7 +44,7 @@ Por fim, a dificuldade em desenvolver testes funcionais na plataforma react nati
 
 #### GPA
 
-![](./images/gp-7.png)
+![](./images/gpa-7.png)
 
 #### Complexidade Ciclomática
  
