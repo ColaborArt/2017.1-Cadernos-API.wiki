@@ -20,9 +20,8 @@ O escopo do projeto pode ser encontrado nos casos de uso presentes na wiki desse
 ## Objetivos alcançados
 
 A equipe conseguiu produzir um software de qualidade, tal que dentro do período proposto, se produziu muito dentro do que se tinha de recursos. Basicamente os alunos de MDS eram imaturos em termos técnicos e aos poucos ganharam muita maturidade para encarar um contexto de desenvolvimento com qualidade/produtividade sempre em jogo. Já para os alunos de GPP, foi desenvolvido o senso crítico para contornar todos os dilemas de um processo de desenvolvimento, como gerência de qualidade, custos, escopo, prazo e recursos.
-Em termos de conquistas
 
-Em termos de conquistas acreditamos que o conhecimento dos alunos tenha sido o maior marco, tal que a experiência de trabalho em grupo revelou a todos, nem que minimamente, a imensidão e complexidade que é o processo de desenvolvimento de software.
+Em termos de conquistas acreditamos que o conhecimento dos alunos tenha sido o maior marco, tal que a experiência de trabalho em grupo revelou a todos, nem que minimamente, a imensidão e complexidade que é o processo de desenvolvimento de software. Provendo a todos membros, a graça da experiência em um projeto com cliente real.
 
 ## Objetivos Não alcançados
 
