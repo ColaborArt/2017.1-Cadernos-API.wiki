@@ -33,7 +33,7 @@
 ## Análise do Scrum Master
 Apesar do feriado que quebrou a semana no meio, o time permaneceu ativo e presente, foi possível manter uma linearidade na produtividade.
 
-Quanto ao processo nenhuma mudança drástica se viu necessária, o time estava cada vez mais sincronizado e os grandes dilemas como distribuição do conhecimento, tempo para pareamento foram parcialmente superados. Por outro lado o time ainda não conseguiu mostrar maturidade na pontuação das stories, uma vez que uma delas deixou de ser entregue.
+Quanto ao processo nenhuma mudança drástica se viu necessária, o time estava cada vez mais sincronizado e os grandes dilemas como distribuição do conhecimento, tempo para pareamento foram parcialmente superados. Por outro lado o time ainda não conseguiu mostrar maturidade na pontuação das stories, uma vez que uma delas deixou de ser entregue. Entretanto existe a dúvida em relação a eficiência das pontuações no nosso meio.
 
 Nosso velocity diminuiu em relação a Sprint passada, visto que 42 pontos foram entregues na Sprint 5. A pontuação outra vez não  parece fazer sentido no nosso contexto, onde trabalhamos com tantas pendências técnicas que o valor entregue na Sprint parece ofuscado. O que reforça mais a tese de que pontos não estão sendo úteis, é a observação do nosso burndown, com oscilações assustadoras.
 
