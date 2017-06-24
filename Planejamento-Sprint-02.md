@@ -34,7 +34,9 @@
 * Pendências na API -   Gabiras e Filipe
 
 ## Mudanças
-...
+
+- Incentivar mais o uso do Slack para planning
+- Pareamentos presenciais na segunda, fixo!
 
 ***
 
