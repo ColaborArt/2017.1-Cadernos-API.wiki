@@ -77,7 +77,6 @@
 * [Postmortem](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Postmortem---Projeto)
 
 ## Planejamento
-
 * [EVM](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Earned-Value-Management-(EVM))
 * [Planejamento de Release](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Planejamento-da-Release)
 * [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Backlog-do-Produto)
