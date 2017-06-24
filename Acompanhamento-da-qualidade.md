@@ -9,7 +9,7 @@ A dinâmica da gerência de qualidade ocorreu de uma forma bem orgânica entre o
 - Diariamente diga o que fez.
 - Integração continua falhou? Métricas ruins? Discuta com os coleguinhas o porque antes de aceitar o PR.
 - A revisão humana vale mais do que qualquer ferramenta possa dizer!
-- ~~Nunca digue nunca~~(Ops, essa não é nossa...)
+- ~~Nunca diga nunca~~ (Ops, essa não é nossa...)
 
 Dessa forma, qualidade se tornou um foco evolutivo dentro do projeto, delegamos isso a constante avaliação do que era bom e ruim, relatado nos resultados da Sprints. Abaixo vamos ver alguns parâmetros que usamos para essas avaliações.
 
