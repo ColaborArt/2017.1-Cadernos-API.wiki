@@ -37,3 +37,5 @@
 
 ## Mudanças
 
+- Considerar débitos técnicos ao pontuar e criar Stories.
+- Remarcar com antecedência de 3 dias antes as reuniões
