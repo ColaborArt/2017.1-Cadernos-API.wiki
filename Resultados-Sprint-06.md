@@ -54,6 +54,8 @@ Os testes do app continuaram dando muito trabalho e pouco valor de segurança pa
 
 ![](./images/coverage-app-6.png)
 
+A cobertura permaneceu baixa e só foi garantido que nenhum desses testes quebrassem, tal que apenas as funcionalidades principais continuaram a ser testadas.
+
 ## EVM
 
 ![](./images/custos6.png)
