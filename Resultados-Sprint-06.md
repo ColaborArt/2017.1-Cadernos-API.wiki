@@ -43,6 +43,17 @@ O code climate ainda acusou algumas duplicações de código por similaridade, e
 
 ![](./images/code-climate-issues-6.png)
 
+### Cobertura da API
+A cobertura caiu na release pois algumas funcionalidades como ![](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/pull/174) não puderam ser testadas pela divergência do banco no Travis. Por isso o teste foi colocado como pendente.
+
+![](./images/coverage-api-6.png)
+
+### Cobertura da APP
+
+Os testes do app continuaram dando muito trabalho e pouco valor de segurança para o time. A conclusão minha como Scrum Master é que os testes de front-end seriam úteis apenas para evoluções futuras quando o produto estivesse mais estável, tal que esses testes serviriam como testes de regressão. Por hora, eles dispendem muito trabalho para manutenção e pouca ou nenhuma segurança de qualidade, o que os torna prejudiciais ao processo.
+
+![](./images/coverage-app-6.png)
+
 ## EVM
 
 ![](./images/custos6.png)
