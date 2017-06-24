@@ -70,6 +70,6 @@ A cobertura permaneceu baixa e só foi garantido que nenhum desses testes quebra
 
 A sprint não finalizou o planejado, ainda que os resultados tenham sido satisfatórios pela resolução de algumas pendências técnicas. No CV evidencia é possível notar o custo desse atraso na sprint.
 
-O EV e o PV chegaram muito próximos, mostrando que a produtividade do projeto como um todo é satisfatória, isso é enfatizado pelo CPI que está em um limite bom. Entretanto é possível ver no SPI que as entregas estão atrasadas dentro do cronograma do projeto. Ou seja, estamos entregando próximo do planejado mas com certo atraso.
+O EV e o AC chegaram muito próximos, mostrando que a produtividade do projeto como um todo é satisfatória, isso é enfatizado pelo CPI que está em um limite bom. Em questão de valor entregue as sprints estão quase que alinhadas com o custo real. Entretanto é possível ver no SPI que as entregas estão atrasadas dentro do cronograma do projeto. Ou seja, estamos entregando próximo do planejado mas com certo atraso.
 
 
