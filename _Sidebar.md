@@ -75,7 +75,7 @@
 * [How to task](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/How-to-task)
 * [Protótipos](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Prot%C3%B3tipos-das-telas)
 * [Fechamento da Release](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Fechamento-da-release)
-* 👎 [Apresentação](#)
+* 👎 [Apresentação](https://docs.google.com/presentation/d/1O9JGZicea_aLPEf_G7KLh-oWFsXrpq4P0uaZOMbsdRM/edit?usp=sharing)
 
 ## Planejamento
 * [EVM](https://github.com/fga-gpp-mds/2017.1-Cadernos-API/wiki/Earned-Value-Management-(EVM))
